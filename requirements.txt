@@ -1,0 +1,9 @@
+# Pinned versions are added in Phase 3.
+streamlit
+pandas
+numpy
+plotly
+openpyxl
+anthropic
+python-dotenv
+pytest
