@@ -3,7 +3,7 @@
 An AI-powered business data analytics workspace: upload company datasets, check data quality,
 explore KPIs and charts, and ask an AI Data Analyst (Claude + tool calling) questions in plain language.
 
-Built step by step in 10 phases. Current state: **Phase 5** (dashboards: KPIs, charts, filters).
+Built step by step in 10 phases. Current state: **Phase 6** (10 agent tools as safe Python functions; try `python scripts/try_tools.py`).
 
 ## Setup
 
