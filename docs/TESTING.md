@@ -15,7 +15,7 @@ free, fast and give the same result every time.
 
 | File | Tests | What it proves |
 |---|---|---|
-| `test_structure.py` | 3 | Folders and settings exist; no API key is hard-coded |
+| `test_structure.py` | 3 | Packages import, all six pages exist, storage stays inside the project |
 | `test_db.py` | 5 | Tables are created; passwords are hashed; one company can't read another's rows |
 | `test_data_processing.py` | 12 | File reading (CSV encodings, Excel), type detection, column mapping (English + Vietnamese), cleaning operations |
 | `test_dataset_service.py` | 5 | Original file stays unchanged; cleaning creates a new version; every decision is logged |
