@@ -24,7 +24,7 @@ def login_page() -> None:
         with sign_in, st.form("sign_in"):
             email = st.text_input("Email")
             password = st.text_input("Password", type="password")
-            if st.form_submit_button("Sign in", type="primary", use_container_width=True):
+            if st.form_submit_button("Sign in", type="primary", width="stretch"):
                 with get_connection() as conn:
                     user = repo.authenticate(conn, email, password)
                     if user is None:
@@ -38,7 +38,7 @@ def login_page() -> None:
             company = st.text_input("Company name")
             email = st.text_input("Admin email")
             password = st.text_input("Password (at least 8 characters)", type="password")
-            if st.form_submit_button("Create workspace", use_container_width=True):
+            if st.form_submit_button("Create workspace", width="stretch"):
                 if not company.strip() or "@" not in email or len(password) < 8:
                     st.error("Enter a company name, a valid email and a password of 8+ characters.")
                 else:

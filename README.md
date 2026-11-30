@@ -3,7 +3,7 @@
 An AI-powered business data analytics workspace: upload company datasets, check data quality,
 explore KPIs and charts, and ask an AI Data Analyst (Claude + tool calling) questions in plain language.
 
-Built step by step in 10 phases. Current state: **Phase 6** (10 agent tools as safe Python functions; try `python scripts/try_tools.py`).
+Built step by step in 10 phases. Current state: **Phase 7** (AI Data Analyst chat: Claude tool calling when `ANTHROPIC_API_KEY` is set, otherwise a free **Demo mode** that runs the same tools with keyword rules).
 
 ## Setup
 
@@ -20,7 +20,7 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 # 2. Install the exact library versions
 pip install -r requirements.txt
 
-# 3. Create your local settings file (the API key is only needed from Phase 7)
+# 3. Create your local settings file (the API key is optional: without it the AI page runs in Demo mode)
 cp .env.example .env               # Windows: copy .env.example .env
 
 # 4. Check everything and create the database

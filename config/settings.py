@@ -28,7 +28,8 @@ ALLOWED_EXTENSIONS = {".csv", ".xlsx"}
 MAX_UPLOAD_MB = 50
 
 # Claude models (used from Phase 7).
-CHAT_MODEL = os.getenv("CHAT_MODEL", "claude-sonnet-5-5")
+CHAT_MODEL = os.getenv("CHAT_MODEL", "claude-opus-5-5")
+CHAT_EFFORT = os.getenv("CHAT_EFFORT", "medium")  # low | medium | high | xhigh | max
 REPORT_MODEL = os.getenv("REPORT_MODEL", "claude-opus-5-5")
 MAX_TOOL_CALLS_PER_QUESTION = 10
 

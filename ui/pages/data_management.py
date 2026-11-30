@@ -58,7 +58,7 @@ col_c.metric("Current version", f"v{versions[-1]['version']}")
 tab_preview, tab_mapping, tab_versions = st.tabs(["Preview", "Column mapping", "Versions"])
 
 with tab_preview:
-    st.dataframe(df.head(200), use_container_width=True, hide_index=True)
+    st.dataframe(df.head(200), width="stretch", hide_index=True)
     st.caption("First 200 rows of the current version.")
 
 # ---------- Column mapping ----------
@@ -96,6 +96,6 @@ with tab_versions:
                        "Based on": f"v{v['parent_version']}" if v["parent_version"] else "original upload",
                        "Created": v["created_at"],
                        "File": v["path"].split("/")[-1]} for v in versions]),
-        use_container_width=True, hide_index=True,
+        width="stretch", hide_index=True,
     )
     st.caption("v1 is your original file and is never modified. Cleaning creates a new version.")

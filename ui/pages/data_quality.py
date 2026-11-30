@@ -44,7 +44,7 @@ st.dataframe(
         "Invalid examples": ", ".join(c["invalid_examples"]), "Unique values": c["unique"],
         "Extra spaces": "yes" if c["has_extra_spaces"] else "",
     } for c in report["column_profiles"]]),
-    use_container_width=True, hide_index=True,
+    width="stretch", hide_index=True,
 )
 
 # ---------- Cleaning with approval ----------
@@ -59,7 +59,7 @@ else:
     table = pd.DataFrame([{"Approve": False, "Operation": op.description,
                            "Rows affected": op.affected_rows} for op in proposals])
     edited = st.data_editor(
-        table, hide_index=True, use_container_width=True, key=f"ops_{dataset_id}_{version}",
+        table, hide_index=True, width="stretch", key=f"ops_{dataset_id}_{version}",
         disabled=["Operation", "Rows affected"],
         column_config={"Approve": st.column_config.CheckboxColumn(width="small")},
     )
@@ -90,4 +90,4 @@ if history:
     st.subheader("Decision history")
     st.dataframe(pd.DataFrame([{"When": h["decided_at"], "Operation": h["op_type"],
                                 "Parameters": h["params"], "Decision": h["status"]} for h in history]),
-                 use_container_width=True, hide_index=True)
+                 width="stretch", hide_index=True)

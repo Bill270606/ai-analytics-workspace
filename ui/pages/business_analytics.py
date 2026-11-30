@@ -47,14 +47,14 @@ with tab_rev:
         freq = st.segmented_control("Granularity", ["Week", "Month", "Quarter"], default="Month",
                                     key="rev_freq")
         series = revenue_over_time(df, {"Week": "W", "Month": "M", "Quarter": "Q"}[freq or "Month"])
-        st.plotly_chart(charts.line_over_time(series, "period", "revenue"), use_container_width=True)
+        st.plotly_chart(charts.line_over_time(series, "period", "revenue"), width="stretch")
         dim = st.selectbox("Break down by", list(DIMENSION_LABELS), format_func=DIMENSION_LABELS.get,
                            key="rev_dim")
         table = revenue_by(df, dim)
         left, right = st.columns([3, 2])
         left.plotly_chart(charts.horizontal_bar(table.head(15), dim, "revenue", "Revenue"),
-                          use_container_width=True)
-        right.dataframe(table, hide_index=True, use_container_width=True,
+                          width="stretch")
+        right.dataframe(table, hide_index=True, width="stretch",
                         column_config=COLUMNS)
     show(revenue_tab)
 
@@ -65,8 +65,8 @@ with tab_profit:
         table = profit_by(df, dim)
         left, right = st.columns([3, 2])
         left.plotly_chart(charts.horizontal_bar(table.head(15), dim, "margin_pct", "Profit margin",
-                                                value_format=".1f", suffix="%"), use_container_width=True)
-        right.dataframe(table, hide_index=True, use_container_width=True,
+                                                value_format=".1f", suffix="%"), width="stretch")
+        right.dataframe(table, hide_index=True, width="stretch",
                         column_config=COLUMNS)
     show(profit_tab)
 
@@ -78,8 +78,8 @@ with tab_cust:
         st.caption(f"The top {len(table)} customers bring {top:.1f}% of revenue in the selected period.")
         left, right = st.columns([3, 2])
         left.plotly_chart(charts.horizontal_bar(table, "customer_id", "revenue", "Revenue"),
-                          use_container_width=True)
-        right.dataframe(table, hide_index=True, use_container_width=True,
+                          width="stretch")
+        right.dataframe(table, hide_index=True, width="stretch",
                         column_config=COLUMNS)
     show(customers_tab)
 
@@ -90,13 +90,13 @@ with tab_prod:
         table = top_products(df, 15, by=by or "revenue")
         left, right = st.columns([3, 2])
         left.plotly_chart(charts.horizontal_bar(table, "product", by or "revenue", (by or "revenue").title()),
-                          use_container_width=True)
-        right.dataframe(table, hide_index=True, use_container_width=True,
+                          width="stretch")
+        right.dataframe(table, hide_index=True, width="stretch",
                         column_config=COLUMNS)
     show(products_tab)
 
 with tab_month:
     def monthly_tab():
-        st.dataframe(monthly_totals(df), hide_index=True, use_container_width=True,
+        st.dataframe(monthly_totals(df), hide_index=True, width="stretch",
                      column_config=COLUMNS)
     show(monthly_tab)

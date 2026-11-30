@@ -21,7 +21,7 @@ def chart_or_hint(title: str, build) -> None:
     with st.container(border=True):
         st.markdown(f"**{title}**")
         try:
-            st.plotly_chart(build(), use_container_width=True, config={"displaylogo": False})
+            st.plotly_chart(build(), width="stretch", config={"displaylogo": False})
         except MissingColumnsError as exc:
             st.caption(str(exc))
 

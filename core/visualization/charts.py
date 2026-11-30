@@ -76,3 +76,18 @@ def grouped_bars_over_time(data: pd.DataFrame, x: str, series: dict[str, str], y
                     hovertemplate=f"%{{x|%b %Y}}<br>{label}: %{{y:,.0f}}<extra></extra>")
     fig.update_layout(barmode="group", hovermode="x unified", bargroupgap=0.08)
     return _layout(fig, y_title=y_title)
+
+
+def chart_from_spec(spec: dict) -> go.Figure:
+    """Draw a chart spec returned by the agent's generate_visualization tool.
+
+    spec = {"type": "line"|"bar", "title", "x_label", "y_label", "data": [{"x": .., "y": ..}]}
+    The numbers were already computed by core.analytics; this only draws them.
+    """
+    data = pd.DataFrame(spec.get("data", []), columns=["x", "y"])
+    label = str(spec.get("y_label", "value")).replace("_", " ").capitalize()
+    if spec.get("type") == "line":
+        data["x"] = pd.to_datetime(data["x"], errors="coerce")
+        return line_over_time(data.dropna(subset=["x"]), "x", "y", label=label)
+    suffix = "%" if spec.get("y_label") == "margin_pct" else ""
+    return horizontal_bar(data, "x", "y", label=label, suffix=suffix)
