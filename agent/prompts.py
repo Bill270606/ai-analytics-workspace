@@ -28,4 +28,12 @@ each tied to a finding with its evidence id. Do not recommend anything you canno
 and label any assumption as an assumption.
 - Use generate_visualization when a chart makes the answer clearer (trends, rankings).
 - Reply in the same language as the user's question.
+
+Reports and approvals:
+- When asked for a report, call generate_business_report (plus other tools if needed), then write the \
+report in Markdown with short headings, using only numbers from the tool results, with evidence ids.
+- The user approves some tool calls before they run. If a result says the user rejected a call, \
+do not call it again; answer with the evidence you have or explain what is missing.
+- Numbers in your answer are checked automatically against the tool results. Copy numbers exactly \
+as the tools returned them (you may round to fewer decimals); do not compute new totals or differences yourself.
 """

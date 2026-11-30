@@ -176,3 +176,87 @@ def list_audit_log(conn: sqlite3.Connection, company_id: int, limit: int = 200) 
         "WHERE a.company_id = ? ORDER BY a.id DESC LIMIT ?",
         (company_id, limit),
     ).fetchall()
+
+
+# ---------- Chat history, analysis plans and reports (Phase 8) ----------
+
+def create_chat_session(conn: sqlite3.Connection, company_id: int, user_id: int,
+                        dataset_id: int | None, title: str) -> int:
+    cur = conn.execute(
+        "INSERT INTO chat_sessions (company_id, user_id, dataset_id, title) VALUES (?, ?, ?, ?)",
+        (company_id, user_id, dataset_id, title[:120]),
+    )
+    return cur.lastrowid
+
+
+def _own_session(conn: sqlite3.Connection, company_id: int, session_id: int) -> None:
+    row = conn.execute("SELECT 1 FROM chat_sessions WHERE id = ? AND company_id = ?",
+                       (session_id, company_id)).fetchone()
+    if row is None:
+        raise PermissionError("Chat session not found for this company.")
+
+
+def add_chat_message(conn: sqlite3.Connection, company_id: int, session_id: int, role: str,
+                     content: str, tool_calls_json: str | None = None) -> None:
+    _own_session(conn, company_id, session_id)
+    conn.execute(
+        "INSERT INTO chat_messages (session_id, role, content, tool_calls) VALUES (?, ?, ?, ?)",
+        (session_id, role, content, tool_calls_json),
+    )
+
+
+def list_chat_sessions(conn: sqlite3.Connection, company_id: int, limit: int = 100) -> list[sqlite3.Row]:
+    return conn.execute(
+        "SELECT s.*, u.email, d.name AS dataset_name, "
+        "(SELECT COUNT(*) FROM chat_messages m WHERE m.session_id = s.id) AS messages "
+        "FROM chat_sessions s LEFT JOIN users u ON u.id = s.user_id "
+        "LEFT JOIN datasets d ON d.id = s.dataset_id "
+        "WHERE s.company_id = ? ORDER BY s.id DESC LIMIT ?",
+        (company_id, limit),
+    ).fetchall()
+
+
+def list_chat_messages(conn: sqlite3.Connection, company_id: int, session_id: int) -> list[sqlite3.Row]:
+    return conn.execute(
+        "SELECT m.* FROM chat_messages m JOIN chat_sessions s ON s.id = m.session_id "
+        "WHERE m.session_id = ? AND s.company_id = ? ORDER BY m.id",
+        (session_id, company_id),
+    ).fetchall()
+
+
+def save_plan(conn: sqlite3.Connection, company_id: int, session_id: int, steps_json: str, status: str) -> int:
+    """Record a plan the user approved or rejected."""
+    _own_session(conn, company_id, session_id)
+    cur = conn.execute("INSERT INTO analysis_plans (session_id, steps_json, status) VALUES (?, ?, ?)",
+                       (session_id, steps_json, status))
+    return cur.lastrowid
+
+
+def list_plans(conn: sqlite3.Connection, company_id: int, limit: int = 100) -> list[sqlite3.Row]:
+    return conn.execute(
+        "SELECT p.*, s.title FROM analysis_plans p JOIN chat_sessions s ON s.id = p.session_id "
+        "WHERE s.company_id = ? ORDER BY p.id DESC LIMIT ?",
+        (company_id, limit),
+    ).fetchall()
+
+
+def save_report(conn: sqlite3.Connection, company_id: int, user_id: int | None, title: str,
+                content: str, evidence_json: str) -> int:
+    cur = conn.execute(
+        "INSERT INTO reports (company_id, created_by, title, content, evidence_json) VALUES (?, ?, ?, ?, ?)",
+        (company_id, user_id, title[:200], content, evidence_json),
+    )
+    return cur.lastrowid
+
+
+def list_reports(conn: sqlite3.Connection, company_id: int) -> list[sqlite3.Row]:
+    return conn.execute(
+        "SELECT r.id, r.title, r.created_at, u.email FROM reports r LEFT JOIN users u ON u.id = r.created_by "
+        "WHERE r.company_id = ? ORDER BY r.id DESC",
+        (company_id,),
+    ).fetchall()
+
+
+def get_report(conn: sqlite3.Connection, company_id: int, report_id: int) -> sqlite3.Row | None:
+    return conn.execute("SELECT * FROM reports WHERE id = ? AND company_id = ?",
+                        (report_id, company_id)).fetchone()

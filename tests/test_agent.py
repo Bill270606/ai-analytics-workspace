@@ -210,7 +210,7 @@ def test_demo_routing(question, first_tool):
 @pytest.mark.parametrize("question", [
     "Why did revenue decrease last month?", "Which products have the lowest profit margin?",
     "Who are our best customers?", "Which region performs best?", "What are the risks?",
-    "Recommend strategies", "Create a report", "Any anomalies?", "hello",
+    "Recommend strategies", "Any anomalies?", "hello",
 ])
 def test_demo_answers_cite_evidence(ctx, question):
     result = run_demo_agent(question, ctx)

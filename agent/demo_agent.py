@@ -10,9 +10,9 @@ fully usable for learning and demos. Add ANTHROPIC_API_KEY to switch to Claude.
 
 import unicodedata
 
-from agent.result import AgentResult, ToolCallRecord
+from agent.result import AgentResult, PendingApproval, PlanStep, ToolCallRecord
 from agent.tools.base import ToolContext
-from agent.tools.registry import execute_tool
+from agent.tools.registry import TOOLS, execute_tool
 
 
 def _plain(text: str) -> str:
@@ -63,10 +63,29 @@ def plan_tools(question: str) -> list[tuple[str, dict]]:
     return [("inspect_dataset", {}), ("analyze_revenue", {"group_by": "month", "top_n": 6})]
 
 
-def run_demo_agent(question: str, ctx: ToolContext) -> AgentResult:
-    records, charts, parts = [], [], []
+def run_demo_agent(question: str, ctx: ToolContext, review_plan: bool = False) -> AgentResult:
+    """Plan the tools, then either run them or pause for the user's approval."""
+    steps = [PlanStep(f"demo_{i}", name, tool_input) for i, (name, tool_input) in enumerate(plan_tools(question))]
+    needs_approval = any(TOOLS[s.name].requires_approval for s in steps)
+    if review_plan or needs_approval:
+        pending = PendingApproval("plan" if review_plan else "report", steps, {"engine": "demo", "question": question})
+        return AgentResult(answer="", engine="demo", stop_reason="needs_approval", pending=pending)
+    return _execute(question, steps, ctx)
+
+
+def resume_demo_agent(pending: PendingApproval, ctx: ToolContext, approved: bool, note: str = "") -> AgentResult:
+    if approved:
+        return _execute(pending.state["question"], pending.steps, ctx)
+    records = [ToolCallRecord(s.name, s.input, None, "rejected by user") for s in pending.steps]
+    answer = "You rejected the plan, so no analysis was run." + (f" Your note: _{note}_" if note else "")
+    return AgentResult(answer=answer + " Try rephrasing the question.", tool_calls=records, engine="demo")
+
+
+def _execute(question: str, steps: list[PlanStep], ctx: ToolContext) -> AgentResult:
+    records, charts, parts, reports = [], [], [], []
     worst = _has(_plain(question), "lowest", "worst", "least", "thap nhat", "kem nhat", "it nhat")
-    for name, tool_input in plan_tools(question):
+    for step in steps:
+        name, tool_input = step.name, step.input
         out = execute_tool(name, tool_input, ctx)
         records.append(ToolCallRecord(name, tool_input, out.get("evidence_id"), out.get("error")))
         if "error" in out:
@@ -75,12 +94,14 @@ def run_demo_agent(question: str, ctx: ToolContext) -> AgentResult:
         if name == "generate_visualization":
             charts.append(out["result"]["chart"])
             continue
+        if name == "generate_business_report":
+            reports.append({**out["result"], "evidence_id": out["evidence_id"]})
         parts.append(FORMATTERS[name](out["result"], f"[{out['evidence_id']}]", worst))
 
     answer = "\n\n".join(p for p in parts if p) or "I could not find an analysis for that question."
     answer += ("\n\n_Demo mode: tools were picked by keyword rules and the text is a template filled "
                "with the tool results. Add an Anthropic API key to get Claude's reasoning and recommendations._")
-    return AgentResult(answer=answer, tool_calls=records, charts=charts, engine="demo")
+    return AgentResult(answer=answer, tool_calls=records, charts=charts, engine="demo", report_drafts=reports)
 
 
 # ---------- templates: one per tool, numbers only from the result ----------
@@ -173,10 +194,30 @@ def fmt_anomalies(r, ev, _):
 
 
 def fmt_report(r, ev, _):
-    k = r["sections"]["kpis"]
-    return (f"**Draft report: {r['title']}** {ev}\n"
-            f"- Revenue {n(k['total_revenue'])}, profit {n(k['total_profit'])}, orders {n(k['total_orders'])}, "
-            f"customers {n(k['total_customers'])}\n- Status: {r['status']}")
+    """A full draft report, built only from the sections of the report tool's result."""
+    sec, k = r["sections"], r["sections"]["kpis"]
+    lines = [f"## {r['title']}", "", "### Key figures",
+             f"- Revenue {n(k['total_revenue'])}, profit {n(k['total_profit'])} "
+             f"(margin {k['profit_margin_pct']}%) {ev}",
+             f"- {n(k['total_orders'])} orders from {n(k['total_customers'])} customers, "
+             f"average order value {n(k['average_order_value'])} {ev}"]
+    if k.get("revenue_growth_pct") is not None:
+        lines.append(f"- {k['growth_period']}: revenue {k['revenue_growth_pct']:+.2f}% {ev}")
+    for key, title, dim in (("top_categories", "Revenue by category", "category"),
+                            ("top_regions", "Revenue by region", "region")):
+        rows = _rows(sec, key)
+        if rows:
+            lines += ["", f"### {title}"]
+            lines += [f"- {row[dim]}: {n(row['revenue'])} ({row['share_pct']}%) {ev}" for row in rows]
+    rows = _rows(sec, "weakest_margins")
+    if rows:
+        lines += ["", "### Weakest margins"]
+        lines += [f"- {row['category']}: margin {row['margin_pct']}% {ev}" for row in rows]
+    rows = _rows(sec, "unusual_months")
+    lines += ["", "### Unusual months"]
+    lines += ([f"- {row['period']}: {n(row['revenue'])} ({row['direction']}) {ev}" for row in rows]
+              or [f"- None found {ev}"])
+    return "\n".join(lines)
 
 
 def fmt_stats(r, ev, _):

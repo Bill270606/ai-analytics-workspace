@@ -3,7 +3,7 @@
 An AI-powered business data analytics workspace: upload company datasets, check data quality,
 explore KPIs and charts, and ask an AI Data Analyst (Claude + tool calling) questions in plain language.
 
-Built step by step in 10 phases. Current state: **Phase 7** (AI Data Analyst chat: Claude tool calling when `ANTHROPIC_API_KEY` is set, otherwise a free **Demo mode** that runs the same tools with keyword rules).
+Built step by step in 10 phases. Current state: **Phase 8** (human-in-the-loop: review the AI's plan before tools run, approve and save reports, automatic check that every number in an answer comes from a tool result; Reports & History page). Without `ANTHROPIC_API_KEY` the AI page runs in a free **Demo mode** using the same tools.
 
 ## Setup
 
