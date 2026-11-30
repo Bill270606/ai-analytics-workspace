@@ -8,7 +8,9 @@ import sqlite3
 
 import streamlit as st
 
+from config import settings
 from config.settings import APP_NAME
+from core.services import auth_service
 from db import repositories as repo
 from db.connection import get_connection
 
@@ -25,14 +27,24 @@ def login_page() -> None:
             email = st.text_input("Email")
             password = st.text_input("Password", type="password")
             if st.form_submit_button("Sign in", type="primary", width="stretch"):
-                with get_connection() as conn:
-                    user = repo.authenticate(conn, email, password)
-                    if user is None:
-                        st.error("Wrong email or password.")
-                    else:
-                        _start_session(conn, user)
-                        repo.log_action(conn, user["company_id"], user["id"], "sign_in")
-                        st.rerun()
+                wait = auth_service.seconds_locked(email)
+                if wait:
+                    st.error(f"Too many wrong passwords. Try again in {wait // 60 + 1} minute(s).")
+                else:
+                    with get_connection() as conn:
+                        user = repo.authenticate(conn, email, password)
+                        if user is None:
+                            auth_service.record_failure(email)
+                            st.error("Wrong email or password.")
+                        else:
+                            auth_service.record_success(email)
+                            _start_session(conn, user)
+                            repo.log_action(conn, user["company_id"], user["id"], "sign_in")
+                            st.rerun()
+        if settings.SEED_DEMO_DATA:
+            sign_in.info(f"Demo account: **{settings.DEMO_EMAIL}** / **{settings.DEMO_PASSWORD}**. "
+                         "Everyone using the demo shares this company, so do not upload real data to it.",
+                         icon=":material/info:")
 
         with sign_up, st.form("sign_up"):
             company = st.text_input("Company name")

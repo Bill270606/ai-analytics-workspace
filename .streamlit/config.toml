@@ -1,0 +1,15 @@
+# Streamlit server settings. Used locally, in Docker and on Streamlit Community Cloud.
+
+[server]
+headless = true
+# Same limit as MAX_UPLOAD_MB in config/settings.py (the app checks it again itself).
+maxUploadSize = 50
+enableXsrfProtection = true
+
+[client]
+# Show only the error type to users, never Python tracebacks (they can reveal internals).
+showErrorDetails = "type"
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,15 @@
+# Start with:  docker compose up -d     then open http://localhost:8501
+services:
+  app:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env          # put ANTHROPIC_API_KEY here (optional; without it Demo mode is used)
+        required: false
+    volumes:
+      - analytics-data:/app/storage   # database + uploads survive restarts and rebuilds
+    restart: unless-stopped
+
+volumes:
+  analytics-data:

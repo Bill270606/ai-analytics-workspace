@@ -9,6 +9,7 @@ import streamlit as st
 
 from config.settings import APP_NAME
 from db.connection import init_db
+from scripts.seed_demo import seed_if_empty
 from ui.auth import login_page, logout
 from ui.state import current_user
 from ui.theme import apply_theme
@@ -17,6 +18,8 @@ apply_theme()
 
 # Create the database and tables on first run (no-op afterwards).
 init_db()
+# Optional demo data for hosted demos (SEED_DEMO_DATA=true). Cached so it runs once per server.
+st.cache_resource(seed_if_empty)()
 
 user = current_user()
 if user is None:

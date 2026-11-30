@@ -18,6 +18,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env", override=False)
 
 # Runtime data (database + uploaded files). Git-ignored.
+# On a server, mount a persistent disk (Docker volume) at this folder so data survives restarts.
 STORAGE_DIR = BASE_DIR / "storage"
 DATABASE_PATH = Path(os.getenv("DATABASE_PATH", STORAGE_DIR / "app.db"))
 COMPANIES_DIR = STORAGE_DIR / "companies"
@@ -25,7 +26,18 @@ SCHEMA_PATH = BASE_DIR / "db" / "schema.sql"
 
 # Upload rules, checked in core/data/loader.py (Phase 4).
 ALLOWED_EXTENSIONS = {".csv", ".xlsx"}
-MAX_UPLOAD_MB = 50
+MAX_UPLOAD_MB = 50  # keep in sync with server.maxUploadSize in .streamlit/config.toml
+
+# Login protection: after this many wrong passwords for one email, wait LOCKOUT_MINUTES.
+MAX_LOGIN_ATTEMPTS = 5
+LOCKOUT_MINUTES = 5
+
+# Deployment helpers (Phase 10).
+# SEED_DEMO_DATA=true creates a demo company with the sample data when the database is empty.
+# Useful on free hosts whose disk is wiped on restart (e.g. Streamlit Community Cloud).
+SEED_DEMO_DATA = os.getenv("SEED_DEMO_DATA", "false").strip().lower() in ("1", "true", "yes")
+DEMO_EMAIL = "demo@example.com"
+DEMO_PASSWORD = os.getenv("DEMO_PASSWORD", "demo-password")
 
 # Claude models (used from Phase 7).
 CHAT_MODEL = os.getenv("CHAT_MODEL", "claude-opus-5-5")

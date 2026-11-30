@@ -3,7 +3,7 @@
 An AI-powered business data analytics workspace: upload company datasets, check data quality,
 explore KPIs and charts, and ask an AI Data Analyst (Claude + tool calling) questions in plain language.
 
-Built step by step in 10 phases. Current state: **Phase 9** (end-to-end tests with two sample companies, see [docs/TESTING.md](docs/TESTING.md)). Phase 8 added (human-in-the-loop: review the AI's plan before tools run, approve and save reports, automatic check that every number in an answer comes from a tool result; Reports & History page). Without `ANTHROPIC_API_KEY` the AI page runs in a free **Demo mode** using the same tools.
+Built step by step in 10 phases, all done. Phase 10 added deployment: Docker, Streamlit Community Cloud, login protection and demo data. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) and [docs/TESTING.md](docs/TESTING.md). Without `ANTHROPIC_API_KEY` the AI page runs in a free **Demo mode** that uses the same analysis tools.
 
 ## Setup
 
@@ -29,7 +29,19 @@ python scripts/check_env.py
 # 5. Run tests and the app
 pytest
 streamlit run app.py
+
+# Optional: a demo company with the sample data (sign in as demo@example.com / demo-password)
+python scripts/seed_demo.py
 ```
+
+### Run with Docker instead
+
+```bash
+docker compose up -d --build   # then open http://localhost:8501
+```
+
+Data is kept in a Docker volume. For free online hosting (Streamlit Community Cloud) and
+the security checklist, see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## Project layout
 
