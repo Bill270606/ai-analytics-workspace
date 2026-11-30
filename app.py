@@ -7,9 +7,13 @@ Each page lives in ui/pages/ and contains display code only.
 import streamlit as st
 
 from config.settings import APP_NAME
+from db.connection import init_db
 from ui.theme import apply_theme
 
 apply_theme()
+
+# Create the database and tables on first run (no-op afterwards).
+init_db()
 
 # Pages grouped into sidebar sections. st.navigation builds the sidebar menu for us.
 pages = {
