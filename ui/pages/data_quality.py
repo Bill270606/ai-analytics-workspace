@@ -3,6 +3,7 @@
 import pandas as pd
 import streamlit as st
 
+from core.data import cleaning
 from core.services import dataset_service as svc
 from db import repositories as repo
 from db.connection import get_connection
@@ -65,6 +66,10 @@ else:
     )
     approved = [op for op, ok in zip(proposals, edited["Approve"]) if ok]
     rejected = [op for op, ok in zip(proposals, edited["Approve"]) if not ok]
+    both = cleaning.conflicting_choices(approved)
+    if both:
+        st.warning(f"You picked both *fill* and *remove* for: {', '.join(both)}. Filling runs first, "
+                   "so no rows will be removed. Untick one of them.", icon=":material/warning:")
 
     @st.dialog("Apply cleaning?")
     def confirm() -> None:

@@ -153,3 +153,13 @@ def propose_operations(df: pd.DataFrame, report: dict) -> list[CleaningOperation
                                          f"Remove {col['negative']} rows with a negative '{name}'.",
                                          col["negative"]))
     return ops
+
+
+def conflicting_choices(approved: list[CleaningOperation]) -> list[str]:
+    """Columns where the user approved BOTH filling and removing empty values.
+
+    Filling runs first, so the removal would then do nothing. The UI warns about this.
+    """
+    filled = {op.params.get("column") for op in approved if op.op_type == "fill_missing"}
+    dropped = {op.params.get("column") for op in approved if op.op_type == "drop_missing_rows"}
+    return sorted(filled & dropped)

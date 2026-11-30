@@ -63,9 +63,28 @@ def plan_tools(question: str) -> list[tuple[str, dict]]:
     return [("inspect_dataset", {}), ("analyze_revenue", {"group_by": "month", "top_n": 6})]
 
 
+def without_profit(plan: list[tuple[str, dict]]) -> list[tuple[str, dict]]:
+    """Swap profit analyses for revenue ones, for datasets that have no cost/profit column."""
+    swapped = []
+    for name, tool_input in plan:
+        tool_input = dict(tool_input)
+        if name == "analyze_profit":
+            name = "analyze_revenue"
+        if tool_input.get("rank_by") == "profit":
+            tool_input["rank_by"] = "revenue"
+        if tool_input.get("metric") in ("profit", "margin_pct"):
+            tool_input["metric"] = "revenue"
+        if (name, tool_input) not in swapped:
+            swapped.append((name, tool_input))
+    return swapped
+
+
 def run_demo_agent(question: str, ctx: ToolContext, review_plan: bool = False) -> AgentResult:
     """Plan the tools, then either run them or pause for the user's approval."""
-    steps = [PlanStep(f"demo_{i}", name, tool_input) for i, (name, tool_input) in enumerate(plan_tools(question))]
+    plan = plan_tools(question)
+    if "profit" not in ctx.data.columns:
+        plan = without_profit(plan)
+    steps = [PlanStep(f"demo_{i}", name, tool_input) for i, (name, tool_input) in enumerate(plan)]
     needs_approval = any(TOOLS[s.name].requires_approval for s in steps)
     if review_plan or needs_approval:
         pending = PendingApproval("plan" if review_plan else "report", steps, {"engine": "demo", "question": question})
@@ -98,6 +117,9 @@ def _execute(question: str, steps: list[PlanStep], ctx: ToolContext) -> AgentRes
             reports.append({**out["result"], "evidence_id": out["evidence_id"]})
         parts.append(FORMATTERS[name](out["result"], f"[{out['evidence_id']}]", worst))
 
+    if "profit" not in ctx.data.columns and _has(_plain(question), "profit", "margin", "loi nhuan", "bien loi"):
+        parts.insert(0, "**Note:** this dataset has no cost or profit column, so profit cannot be measured. "
+                        "Showing revenue instead. Map a cost column on the Data Management page to analyse profit.")
     answer = "\n\n".join(p for p in parts if p) or "I could not find an analysis for that question."
     answer += ("\n\n_Demo mode: tools were picked by keyword rules and the text is a template filled "
                "with the tool results. Add an Anthropic API key to get Claude's reasoning and recommendations._")

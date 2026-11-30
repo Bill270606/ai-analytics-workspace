@@ -50,7 +50,10 @@ with left:
     chart_or_hint("Revenue over time",
                   lambda: charts.line_over_time(monthly, "month", "revenue", "Revenue"))
 with right:
-    chart_or_hint("Monthly performance: revenue and profit",
+    # Without a cost column there is no profit; say so instead of a misleading title.
+    title = ("Monthly performance: revenue and profit" if "profit" in monthly
+             else "Monthly revenue (add a cost column to see profit)")
+    chart_or_hint(title,
                   lambda: charts.grouped_bars_over_time(
                       monthly, "month",
                       {"revenue": "Revenue", **({"profit": "Profit"} if "profit" in monthly else {})},
