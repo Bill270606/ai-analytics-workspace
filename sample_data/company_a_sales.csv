@@ -1,0 +1,2021 @@
+Order ID,Order Date,Customer,Product Name,Category,Region,Qty,Sales,Cost
+ORD-10000,2026-03-28,CUST-176,Laptop Pro 14,Electronics,North,4,5144.25,3849.68
+ORD-10001,2026-11-05,CUST-287,Gel Pen Box,Office,Highlands,3,15.78,6.84
+ORD-10002,2025-12-12,CUST-148,Antivirus 1Y,Software,Highlands,3,162.8,33.61
+ORD-10003,2025-11-02,CUST-037,Gel Pen Box,Office,Central,3,14.18,6.1
+ORD-10004,2025-07-10,CUST-253,Antivirus 1Y,Software,Highlands,5,210.32,44.04
+ORD-10005,2026-09-09,CUST-304,Office Chair,Furniture,North,3,665.08,397.72
+ORD-10006,2026-01-13,CUST-062,Standing Desk,Furniture,Mekong Delta,1,466.47,317.38
+ORD-10007,2025-08-13,CUST-031,Desk Lamp,Office,Central,3,102.28,57.48
+ORD-10008,unknown,CUST-190,Standing Desk,Furniture,Central,1,425.42,274.79
+ORD-10009,2026-07-29,CUST-039,Gel Pen Box,Office,South,1,4.16,1.93
+ORD-10010,2026-08-04,CUST-155,Standing Desk,Furniture,South,5,2154.75,1350.13
+ORD-10011,2025-05-18,CUST-318,Gel Pen Box,Office,Highlands,5,18.03,8.25
+ORD-10012,2025-07-11,CUST-312,Standing Desk,Furniture,Central,4,1785.21,1118.59
+ORD-10013,2025-03-21,CUST-262,Printer Paper A4,Office,Central,2,12.4,6.24
+ORD-10014,2026-02-01,CUST-254,Laptop Pro 14,Electronics,North,4,4851.44,3709.94
+ORD-10015,2025-01-22,CUST-393,Printer Paper A4,Office,South,4,23.7,11.74
+ORD-10016,2025-01-24,CUST-094,Office Suite 1Y,Software,Mekong Delta,5,451.27,110.49
+ORD-10017,2026-04-02,CUST-202,4K Monitor,Electronics,Highlands,3,,843.8
+ORD-10018,2025-10-16,CUST-325,Standing Desk,Furniture,South,3,1260.08,785.47
+ORD-10019,2026-05-14,CUST-287,Laptop Pro 14,Electronics,North,4,4763.4,3715.84
+ORD-10020,2025-12-10,CUST-278,Office Suite 1Y,Software,North,1,122.42,30.0
+ORD-10021,2026-03-11,CUST-383,Office Chair,Furniture,North,4,816.78,471.35
+ORD-10022,2025-09-10,CUST-363,Office Chair,Furniture,Central,5,1091.94,685.9
+ORD-10023,2026-06-22,CUST-315,4K Monitor,Electronics,Central,2,792.97,557.93
+ORD-10024,2025-11-05,CUST-361,Laptop Pro 14,Electronics,Highlands,1,1486.73,1137.15
+ORD-10025,2026-02-04,CUST-185,4K Monitor,Electronics,Mekong Delta,5,1777.17,1312.64
+ORD-10026,2026-04-03,CUST-173,Standing Desk,Furniture,North,4,1845.83,1217.77
+ORD-10027,2025-02-28,CUST-314,Printer Paper A4,Office,North,4,23.6,11.79
+ORD-10028,2026-04-01,CUST-058,Wireless Mouse,Electronics,North,2,46.03,24.48
+ORD-10029,2026-10-01,CUST-179,Printer Paper A4,Office,South,2,12.19,6.15
+ORD-10030,2025-04-15,CUST-383,4K Monitor,Electronics,Central,1,378.66,261.26
+ORD-10031,2025-12-02,CUST-177,Desk Lamp,Office,Mekong Delta,2,87.34,51.02
+ORD-10032,2026-07-12,CUST-107,Printer Paper A4,Office,Central,3,17.39,8.64
+ORD-10033,2025-01-15,CUST-004,Printer Paper A4,Office,Mekong Delta,2,12.78,6.16
+ORD-10034,2025-08-06,CUST-044,Office Chair,Furniture,North,3,651.7,397.25
+ORD-10035,2026-05-17,CUST-128,4K Monitor,Electronics,North,4,1601.67,1201.18
+ORD-10036,2025-06-13,CUST-015,Office Suite 1Y,Software,Central,2,200.17,51.69
+ORD-10037,2026-07-12,CUST-081,Office Chair,Furniture,Mekong Delta,3,606.96,356.56
+ORD-10038,2026-09-17,CUST-103,Gel Pen Box,Office,North,3,13.05,5.61
+ORD-10039,2025-10-28,CUST-061,Wireless Mouse,Electronics,Mekong Delta,2,54.92,30.96
+ORD-10040,2025-06-04,CUST-357,Antivirus 1Y,Software,Central,5,200.75,41.24
+ORD-10041,2026-04-02,CUST-354,Office Chair,Furniture,North,2,409.39,251.7
+ORD-10042,2025-01-04,CUST-374,Office Chair,Furniture,North,2,398.24,246.86
+ORD-10043,2025-04-16,CUST-147,Wireless Mouse,Electronics,Central,5,116.98,66.75
+ORD-10044,2025-07-13,CUST-124,Laptop Pro 14,Electronics,South,1,1266.58,988.01
+ORD-10045,2025-04-10,CUST-070,Office Suite 1Y,Software,South,3,268.13,64.56
+ORD-10046,2026-10-31,,Laptop Pro 14,Electronics,Mekong Delta,4,4806.08,3779.15
+ORD-10047,2025-05-18,CUST-011,Gel Pen Box,Office,Highlands,3,12.73,5.87
+ORD-10048,2025-10-27,CUST-050,Antivirus 1Y,Software,North,1,43.42,8.51
+ORD-10049,2025-12-04,CUST-126,Office Chair,Furniture,Mekong Delta,1,271.05,159.16
+ORD-10050,2025-12-11,CUST-010,Office Suite 1Y,Software,North,5,625.58,150.23
+ORD-10051,2025-04-07,CUST-003,Gel Pen Box,Office,Mekong Delta,4,15.74,7.15
+ORD-10052,2026-05-25,CUST-321,Wireless Mouse,Electronics,Highlands,5,124.18,65.01
+ORD-10053,2025-03-17,CUST-100,Desk Lamp,Office,Highlands,4,149.22,84.23
+ORD-10054,2026-06-12,CUST-242,Office Chair,Furniture,Highlands,3,676.34,402.26
+ORD-10055,2025-09-16,CUST-046,Gel Pen Box,Office,Highlands,1,3.94,1.84
+ORD-10056,2026-01-02,CUST-099,4K Monitor,Electronics,Mekong Delta,3,1079.96,802.19
+ORD-10057,2025-03-14,CUST-190,Desk Lamp,Office,Central,5,159.83,89.42
+ORD-10058,2025-08-08,CUST-124,Wireless Mouse,Electronics,Mekong Delta,5,,61.72
+ORD-10059,2025-07-16,,Office Suite 1Y,Software,North,1,92.14,21.93
+ORD-10060,2025-05-15,CUST-070,Desk Lamp,Office,Central,1,31.87,18.82
+ORD-10061,2025-09-29,CUST-393,Printer Paper A4,Office,Central,5,28.91,15.0
+ORD-10062,2026-01-06,CUST-018,Desk Lamp,Office,Mekong Delta,5,163.85,92.65
+ORD-10063,2026-01-30,CUST-113,4K Monitor,Electronics,North,4,1494.54,1062.47
+ORD-10064,2026-09-09,CUST-041,Office Suite 1Y,Software,North,3,,82.57
+ORD-10065,2025-03-10,CUST-320,Laptop Pro 14,Electronics, Mekong Delta ,4,5129.83,4193.16
+ORD-10066,2026-02-04,CUST-312,Office Chair,Furniture,Highlands,5,1079.92,624.27
+ORD-10067,2026-01-05,CUST-386,Desk Lamp,Office,Mekong Delta,5,175.5,101.41
+ORD-10068,2026-04-19,CUST-256,Desk Lamp,Office,North,2,66.73,38.62
+ORD-10069,2025-10-15,CUST-135,Wireless Mouse,Electronics,South,1,23.66,12.84
+ORD-10070,2025-10-27,CUST-152,Desk Lamp,Office,South,2,72.6,44.0
+ORD-10071,2026-09-25,CUST-308,4K Monitor,Electronics,South,4,1514.2,1094.09
+ORD-10072,2025-12-04,CUST-261,Office Suite 1Y,Software,Central,5,656.42,166.29
+ORD-10073,2025-07-18,CUST-015,Printer Paper A4,Office,South,1,,3.2
+ORD-10074,2026-09-27,CUST-053,Printer Paper A4,Office,Highlands,5,30.69,15.69
+ORD-10075,2025-02-28,CUST-289,Laptop Pro 14,Electronics,North,3,3913.88,3192.91
+ORD-10076,2025-10-08,CUST-237,Wireless Mouse,Electronics,Mekong Delta,5,132.07,75.88
+ORD-10077,2025-06-24,CUST-021,Desk Lamp,Office,North,1,35.63,20.91
+ORD-10078,2025-03-31,CUST-226,Wireless Mouse,Electronics,Central,1,25.36,13.98
+ORD-10079,2026-06-12,CUST-207,Standing Desk,Furniture,Central,4,1907.73,1252.37
+ORD-10080,2026-08-07,CUST-048,Wireless Mouse,Electronics,Highlands,5,115.43,64.49
+ORD-10081,2025-10-16,CUST-084,Laptop Pro 14,Electronics,Highlands,4,5063.35,3883.71
+ORD-10082,2026-07-18,CUST-305,Desk Lamp,Office,Highlands,5,166.97,95.05
+ORD-10083,2025-04-19,CUST-035,Office Chair,Furniture,Mekong Delta,2,390.41,232.79
+ORD-10084,2025-03-30,CUST-292,Desk Lamp,Office,Mekong Delta,2,70.74,42.18
+ORD-10085,2025-11-27,CUST-261,Office Suite 1Y,Software,Mekong Delta,4,482.76,123.32
+ORD-10086,2025-10-20,CUST-048,Antivirus 1Y,Software,Mekong Delta,5,214.02,41.19
+ORD-10087,2026-02-10,CUST-218,Gel Pen Box,Office,North,3,12.45,5.58
+ORD-10088,2025-10-25,CUST-118,Desk Lamp,Office,South,5,#VALUE!,98.67
+ORD-10089,2026-09-26,CUST-218,Standing Desk,Furniture,North,3,1425.95,972.94
+ORD-10090,2026-04-18,CUST-114,Laptop Pro 14,Electronics,North,5,6404.28,5244.66
+ORD-10091,2026-04-05,CUST-249,Wireless Mouse,Electronics,North,1,25.75,14.72
+ORD-10092,2025-06-19,CUST-097,Antivirus 1Y,Software,Mekong Delta,1,37.14,7.2
+ORD-10093,2026-09-21,CUST-363,Desk Lamp,Office,North,1,36.09,19.9
+ORD-10094,2026-07-20,CUST-242,Wireless Mouse,Electronics,Mekong Delta,1,26.51,15.09
+ORD-10095,2025-02-09,CUST-387,4K Monitor,Electronics,Mekong Delta,2,805.75,595.93
+ORD-10096,2026-07-20,CUST-335,Antivirus 1Y,Software,Central,4,145.28,27.97
+ORD-10097,2025-12-15,CUST-219,4K Monitor,Electronics,Highlands,4,1993.17,1485.47
+ORD-10098,2026-07-16,CUST-294,Standing Desk,Furniture,North,1,422.37,280.3
+ORD-10099,2026-11-08,CUST-204,4K Monitor,Electronics,North,3,1456.79,1061.09
+ORD-10100,2025-06-01,CUST-353,Laptop Pro 14,Electronics,Central,1,1250.3,935.42
+ORD-10101,2025-05-07,CUST-237,Wireless Mouse,Electronics,Central,4,109.6,61.99
+ORD-10102,2026-08-26,CUST-229,4K Monitor,Electronics,South,4,1412.12,996.53
+ORD-10103,2026-02-03,CUST-103,Office Suite 1Y,Software,Highlands,3,308.87,80.62
+ORD-10104,2025-11-15,CUST-203,Wireless Mouse,Electronics,Mekong Delta,1,30.65,16.22
+ORD-10105,2025-04-03,CUST-038,Standing Desk,Furniture,South,5,2150.13,1387.51
+ORD-10106,2025-10-04,CUST-254,Desk Lamp,Office,North,4,137.53,77.51
+ORD-10107,2026-02-10,CUST-368,Standing Desk,Furniture,North,5,2167.67,1397.49
+ORD-10108,2025-04-13,CUST-091,Standing Desk,Furniture,South,3,1369.56,908.2
+ORD-10109,2026-03-24,CUST-247,Printer Paper A4,Office,South,3,18.55,9.54
+ORD-10110,2025-05-16,CUST-173,Office Chair,Furniture,Central,3,645.88,388.02
+ORD-10111,2026-05-24,CUST-052,Office Chair,Furniture,Mekong Delta,5,1131.14,678.93
+ORD-10112,2025-07-05,CUST-320,Desk Lamp,Office,Central,3,101.1,58.6
+ORD-10113,2025-03-21,CUST-347,Antivirus 1Y,Software,Mekong Delta,1,36.58,6.99
+ORD-10114,2026-01-26,CUST-134,Laptop Pro 14,Electronics,Highlands,2,2243.04,1792.03
+ORD-10115,2025-01-11,CUST-282,Office Chair,Furniture,Mekong Delta,5,1118.71,662.65
+ORD-10116,2025-06-15,CUST-240,Desk Lamp,Office,Central,1,32.34,19.62
+ORD-10117,2026-11-18,CUST-170,Office Chair,Furniture,South,1,276.79,169.19
+ORD-10118,2026-06-04,CUST-155,Wireless Mouse,Electronics,South,4,102.82,54.91
+ORD-10119,2025-12-29,CUST-284,Laptop Pro 14,Electronics,North,4,5596.5,4512.08
+ORD-10120,2026-10-24,CUST-222,Office Suite 1Y,Software,Mekong Delta,5,528.57,127.41
+ORD-10121,2025-11-06,CUST-132,Office Suite 1Y,Software,North,3,363.27,93.14
+ORD-10122,2025-11-28,CUST-188,Laptop Pro 14,Electronics,South,3,4185.61,3397.69
+ORD-10123,2025-01-31,CUST-077,Wireless Mouse,Electronics,South,5,118.32,65.01
+ORD-10124,2026-05-15,CUST-197,Office Suite 1Y,Software,South,3,272.3,70.41
+ORD-10125,2026-03-16,CUST-163,4K Monitor,Electronics,Highlands,5,1956.68,1445.85
+ORD-10126,2026-05-16,CUST-147,Gel Pen Box,Office,Mekong Delta,1,4.03,1.88
+ORD-10127,2025-11-29,CUST-275,Office Chair,Furniture,Mekong Delta,2,553.21,332.09
+ORD-10128,2025-07-30,CUST-235,Standing Desk,Furniture,South,5,2407.62,1564.77
+ORD-10129,2026-01-02,CUST-009,Office Chair,Furniture,South,5,967.05,604.45
+ORD-10130,unknown,CUST-071,Gel Pen Box,Office,South,4,15.48,6.63
+ORD-10131,2026-10-02,CUST-168,Wireless Mouse,Electronics,South,4,98.96,54.96
+ORD-10132,2025-10-14,CUST-111,Printer Paper A4,Office,Central,1,6.24,3.27
+ORD-10133,2026-03-05,CUST-393,Gel Pen Box,Office,Highlands,5,19.91,9.32
+ORD-10134,2025-07-16,CUST-385,Printer Paper A4,Office,Central,4,25.35,12.19
+ORD-10135,2026-05-21,CUST-260,Antivirus 1Y,Software,Central,3,118.56,24.08
+ORD-10136,2025-03-16,CUST-393,Standing Desk,Furniture,Mekong Delta,5,2154.7,1435.57
+ORD-10137,2025-08-28,CUST-119,Desk Lamp,Office,North,4,129.47,77.18
+ORD-10138,2026-08-27,CUST-394,Office Suite 1Y,Software,South,3,294.92,73.08
+ORD-10139,2026-07-02,CUST-089,Office Suite 1Y,Software,Central,1,90.78,23.38
+ORD-10140,2025-11-03,CUST-329,4K Monitor,Electronics,North,5,2155.06,1481.62
+ORD-10141,2025-03-17,CUST-305,Office Chair,Furniture,Highlands,2,434.73,267.98
+ORD-10142,2026-05-26,CUST-296,Laptop Pro 14,Electronics,South,5,6361.05,4829.91
+ORD-10143,2026-03-06,CUST-178,Laptop Pro 14,Electronics,North,1,1285.95,1004.51
+ORD-10144,2026-01-02,CUST-012,4K Monitor,Electronics,Highlands,4,1490.01,1091.22
+ORD-10145,2025-06-13,CUST-210,Antivirus 1Y,Software,South,2,85.64,17.73
+ORD-10146,2026-05-05,CUST-236,Office Suite 1Y,Software,North,2,193.92,50.35
+ORD-10147,2025-05-10,CUST-270,4K Monitor,Electronics,South,5,1742.23,1281.71
+ORD-10148,2026-01-04,CUST-399,Standing Desk,Furniture,Highlands,5,,1351.98
+ORD-10149,2026-02-01,CUST-342,Standing Desk,Furniture,Highlands,1,494.78,324.67
+ORD-10150,2025-12-09,CUST-366,Laptop Pro 14,Electronics,South,2,2998.15,2307.07
+ORD-10151,2025-02-16,CUST-222,Wireless Mouse,Electronics,North,1,23.51,12.87
+ORD-10152,2026-08-31,CUST-137,Office Suite 1Y,Software,Mekong Delta,4,389.69,99.88
+ORD-10153,2026-01-09,CUST-139,Office Suite 1Y,Software,Mekong Delta,3,284.2,69.17
+ORD-10154,2026-09-07,CUST-363,Printer Paper A4,Office,Mekong Delta,2,12.07,6.09
+ORD-10155,2026-03-27,CUST-341,Desk Lamp,Office,South,4,134.38,76.56
+ORD-10156,2025-08-28,CUST-349,Wireless Mouse,Electronics,North,1,23.92,13.54
+ORD-10157,2026-06-25,,Printer Paper A4,Office,Central,3,17.78,9.33
+ORD-10158,2025-06-26,CUST-326,Printer Paper A4,Office,South,4,25.93,12.56
+ORD-10159,2026-01-23,CUST-171,Desk Lamp,Office,Highlands,1,32.21,19.53
+ORD-10160,2026-10-07,CUST-173,Desk Lamp,Office,Mekong Delta,3,95.25,53.05
+ORD-10161,2025-01-29,CUST-229,Office Suite 1Y,Software,North,2,187.94,46.77
+ORD-10162,2026-06-30,CUST-125,4K Monitor,Electronics,Mekong Delta,3,1037.62,738.46
+ORD-10163,2025-02-11,CUST-180,Wireless Mouse,Electronics,South,4,103.96,56.05
+ORD-10164,2025-06-09,CUST-167,Standing Desk,Furniture,South,2,810.3,545.8
+ORD-10165,2025-01-01,CUST-110,Wireless Mouse,Electronics,Central,1,25.04,13.54
+ORD-10166,2026-01-16,CUST-312,Standing Desk,Furniture,Central,3,1442.13,920.75
+ORD-10167,2025-06-17,CUST-345,4K Monitor,Electronics,Highlands,3,1135.41,795.28
+ORD-10168,2025-06-20,CUST-372,Desk Lamp,Office,Central,2,63.68,37.72
+ORD-10169,2025-04-14,CUST-128,Standing Desk,Furniture,North,1,409.26,277.16
+ORD-10170,2026-10-06,CUST-076,Laptop Pro 14,Electronics,North,1,1087.51,858.45
+ORD-10171,2025-06-16,CUST-093,Wireless Mouse,Electronics,Central,3,76.04,43.28
+ORD-10172,2025-07-13,CUST-341,Standing Desk,Furniture,Central,1,460.72,307.64
+ORD-10173,2026-08-14,CUST-100,Wireless Mouse,Electronics,Mekong Delta,5,118.86,65.08
+ORD-10174,2026-09-20,CUST-393,Office Suite 1Y,Software,Highlands,4,385.03,94.51
+ORD-10175,2026-07-06,CUST-119,Antivirus 1Y,Software,South,3,122.42,24.27
+ORD-10176,2026-07-23,CUST-032,Gel Pen Box,Office,Highlands,2,7.25,3.11
+ORD-10177,2025-04-25,CUST-338,Office Chair,Furniture,Highlands,4,877.83,539.26
+ORD-10178,2025-03-27,CUST-356,Antivirus 1Y,Software,South,-1,81.5,15.72
+ORD-10179,2026-04-24,CUST-317,Wireless Mouse,Electronics,Central,4,93.46,53.93
+ORD-10180,2026-09-30,CUST-007,4K Monitor,Electronics,Central,1,417.47,289.36
+ORD-10181,2026-09-12,CUST-166,Printer Paper A4,Office,Central,3,19.37,9.8
+ORD-10182,2026-05-13,CUST-021,Wireless Mouse,Electronics,North,2,50.95,28.48
+ORD-10183,2026-08-01,CUST-021,4K Monitor,Electronics,Central,5,1716.9,1202.95
+ORD-10184,2026-08-02,CUST-102,Antivirus 1Y,Software,North,5,204.43,40.46
+ORD-10185,2026-04-13,CUST-305,Printer Paper A4,Office,Central,4,25.08,12.86
+ORD-10186,2025-04-14,CUST-168,Desk Lamp,Office,Mekong Delta,5,175.51,104.81
+ORD-10187,2025-12-25,CUST-375,Laptop Pro 14,Electronics,North,2,2944.78,2386.43
+ORD-10188,2025-04-21,CUST-273,Gel Pen Box,Office,South,2,7.44,3.24
+ORD-10189,2025-05-18,CUST-393,Office Suite 1Y,Software,Mekong Delta,4,424.43,103.05
+ORD-10190,2026-08-31,CUST-293,Office Chair,Furniture,Highlands,3,677.67,407.29
+ORD-10191,2026-05-27,CUST-214,Office Chair,Furniture,Highlands,1,219.71,132.75
+ORD-10192,2026-06-22,CUST-361,Standing Desk,Furniture,Mekong Delta,1,482.9,301.33
+ORD-10193,2025-05-22,CUST-182,Desk Lamp,Office,North,1,36.71,22.31
+ORD-10194,2026-07-10,CUST-288,Office Suite 1Y,Software,Highlands,2,213.35,52.37
+ORD-10195,2026-02-25,CUST-154,Office Chair,Furniture,Central,2,426.8,258.69
+ORD-10196,2025-12-14,CUST-187,Printer Paper A4,Office,South,5,35.23,17.43
+ORD-10197,2025-04-01,CUST-123,Office Chair,Furniture,Highlands,4,783.36,462.47
+ORD-10198,2026-05-17,CUST-098,Laptop Pro 14,Electronics,Central,5,5518.71,4468.61
+ORD-10199,2025-07-11,CUST-390,Desk Lamp,Office,North,2,65.83,38.27
+ORD-10200,2025-11-10,CUST-104,Laptop Pro 14,Electronics,North,3,4090.66,3337.27
+ORD-10201,2026-03-27,CUST-353,Standing Desk,Furniture,North,2,899.19,570.0
+ORD-10202,2025-08-04,CUST-306,Wireless Mouse,Electronics,Highlands,2,53.77,31.01
+ORD-10203,2026-11-09,CUST-235,Office Suite 1Y,Software,North,4,539.85,130.07
+ORD-10204,2025-06-03,CUST-221,Office Suite 1Y,Software,Mekong Delta,2,182.04,46.04
+ORD-10205,2026-01-10,CUST-033,Antivirus 1Y,Software,South,3,111.97,21.63
+ORD-10206,2025-09-16,CUST-234,Wireless Mouse,Electronics,Highlands,5,130.88,71.06
+ORD-10207,2025-10-07,CUST-013,4K Monitor,Electronics,Highlands,5,1998.81,1396.95
+ORD-10208,2025-10-09,CUST-049,Gel Pen Box,Office,Highlands,5,21.58,9.48
+ORD-10209,2026-08-08,CUST-260,Wireless Mouse,Electronics,Central,1,23.4,12.81
+ORD-10210,2026-08-30,CUST-284,Wireless Mouse,Electronics,Central,2,53.51,28.96
+ORD-10211,2026-01-02,CUST-133,Antivirus 1Y,Software,South,3,113.96,22.02
+ORD-10212,2025-02-21,CUST-355,Laptop Pro 14,Electronics,South,5,6332.83,4934.97
+ORD-10213,2026-01-01,CUST-330,Printer Paper A4,Office,Central,3,18.13,8.73
+ORD-10214,2025-05-06,CUST-380,Office Chair,Furniture,Mekong Delta,1,209.25,121.33
+ORD-10215,2026-01-18,CUST-066,Office Suite 1Y,Software,South,2,186.43,44.42
+ORD-10216,2025-04-19,CUST-366,Office Chair,Furniture,Mekong Delta,1,202.5,121.07
+ORD-10217,2025-10-04,CUST-264,Gel Pen Box,Office,North,5,20.13,9.5
+ORD-10218,2026-07-18,CUST-296,Wireless Mouse,Electronics,Mekong Delta,5,124.22,71.2
+ORD-10219,2025-08-24,CUST-372,Wireless Mouse,Electronics,South,4,91.0,51.52
+ORD-10220,2025-02-07,CUST-300,Gel Pen Box,Office,Mekong Delta,4,16.94,7.95
+ORD-10221,2025-10-30,CUST-301,4K Monitor,Electronics,North,3,#VALUE!,885.25
+ORD-10222,2026-08-29,CUST-025,4K Monitor,Electronics,Highlands,2,753.66,523.77
+ORD-10223,2026-03-13,CUST-062,Wireless Mouse,Electronics,Mekong Delta,4,97.86,52.85
+ORD-10224,2026-05-12,CUST-184,Standing Desk,Furniture,Highlands,4,1857.58,1204.14
+ORD-10225,2026-10-18,CUST-222,Printer Paper A4,Office,North,4,23.25,11.83
+ORD-10226,2026-02-07,CUST-017,Office Suite 1Y,Software,South,5,490.01,125.56
+ORD-10227,2026-11-16,CUST-300,Antivirus 1Y,Software,Highlands,2,100.63,19.73
+ORD-10228,2026-05-09,CUST-147,Office Chair,Furniture,South,5,1100.09,664.13
+ORD-10229,2026-05-12,CUST-290,Standing Desk,Furniture,Mekong Delta,1,450.8,290.66
+ORD-10230,2025-10-05,CUST-137,Wireless Mouse,Electronics,Central,4,98.16,51.97
+ORD-10231,2025-03-05,CUST-053,Standing Desk,Furniture,Highlands,5,2325.37,1536.11
+ORD-10232,2026-09-05,CUST-131,Office Chair,Furniture,North,1,197.31,122.66
+ORD-10233,2025-06-20,CUST-069,Desk Lamp,Office,North,4,144.7,82.04
+ORD-10234,2025-07-13,CUST-114,Desk Lamp,Office,Mekong Delta,1,36.22,20.38
+ORD-10235,2026-01-10,CUST-307,Office Suite 1Y,Software,Mekong Delta,5,,130.15
+ORD-10236,2025-08-01,CUST-250,Desk Lamp,Office,Highlands,2,67.49,38.75
+ORD-10237,2026-04-18,CUST-216,Office Suite 1Y,Software,Central,3,268.68,69.69
+ORD-10238,2025-09-08,CUST-178,Office Suite 1Y,Software,Mekong Delta,4,430.53,105.72
+ORD-10239,2026-01-11,CUST-177,Antivirus 1Y,Software,Highlands,5,199.59,39.26
+ORD-10240,2025-10-05,CUST-365,Antivirus 1Y,Software,South,2,86.78,18.19
+ORD-10241,2026-05-30,CUST-094,Antivirus 1Y,Software,Highlands,1,42.12,8.41
+ORD-10242,2026-04-28,CUST-096,Gel Pen Box,Office,Highlands,3,12.35,5.42
+ORD-10243,2026-02-09,CUST-115,4K Monitor,Electronics,South,3,1119.48,831.5
+ORD-10244,2026-01-29,CUST-067,4K Monitor,Electronics,North,5,1712.85,1269.94
+ORD-10245,2026-08-03,CUST-280,Office Chair,Furniture,Highlands,1,194.81,112.39
+ORD-10246,2025-11-07,CUST-399,Wireless Mouse,Electronics,Mekong Delta,2,58.66,32.01
+ORD-10247,2026-03-04,CUST-116,Wireless Mouse,Electronics,Mekong Delta,3,81.49,42.89
+ORD-10248,2026-02-11,CUST-316,Office Suite 1Y,Software,Central,1,94.46,24.0
+ORD-10249,2025-03-19,CUST-230,Antivirus 1Y,Software,North,3,127.98,25.4
+ORD-10250,2025-06-18,CUST-200,Printer Paper A4,Office,Highlands,3,18.67,9.79
+ORD-10251,2026-11-21,CUST-043,Gel Pen Box,Office,North,1,5.02,2.31
+ORD-10252,2025-08-10,CUST-128,Wireless Mouse,Electronics,North,5,124.03,65.16
+ORD-10253,2026-04-09,CUST-130,Standing Desk,Furniture,Highlands,2,873.6,586.7
+ORD-10254,2026-10-09,CUST-167,Office Suite 1Y,Software,South,5,477.33,122.93
+ORD-10255,2025-12-05,CUST-107,Desk Lamp,Office,North,1,47.19,28.41
+ORD-10256,2025-08-13,CUST-062,Office Suite 1Y,Software,South,1,99.67,23.8
+ORD-10257,2025-01-01,CUST-340,Laptop Pro 14,Electronics,Highlands,2,2369.43,1762.19
+ORD-10258,2026-05-31,CUST-329,Office Chair,Furniture,North,4,784.22,487.51
+ORD-10259,2026-07-22,CUST-182,Wireless Mouse,Electronics,Mekong Delta,2,50.39,26.59
+ORD-10260,2026-01-12,CUST-295,Standing Desk,Furniture,South,2,856.34,556.85
+ORD-10261,2026-06-02,CUST-124,Desk Lamp,Office,South,3,104.26,58.77
+ORD-10262,2026-03-24,CUST-300,Gel Pen Box,Office,Highlands,2,7.39,3.22
+ORD-10263,2025-05-01,CUST-025,Laptop Pro 14,Electronics,South,1,1277.55,1045.36
+ORD-10264,2026-11-13,CUST-261,Antivirus 1Y,Software,Mekong Delta,1,49.49,10.27
+ORD-10265,2026-11-05,CUST-182,Office Chair,Furniture,North,5,1410.38,822.6
+ORD-10266,2026-10-16,CUST-116,Standing Desk,Furniture,North,4,1884.5,1231.16
+ORD-10267,2026-07-26,CUST-186,Printer Paper A4,Office,North,2,12.51,5.97
+ORD-10268,2025-09-14,CUST-194,Office Suite 1Y,Software,South,4,377.01,96.68
+ORD-10269,2026-07-25,CUST-063,Standing Desk,Furniture,South,1,455.51,289.29
+ORD-10270,2025-04-23,CUST-126,Wireless Mouse,Electronics,Highlands,3,75.96,39.97
+ORD-10271,2025-01-01,CUST-239,Gel Pen Box,Office,Mekong Delta,2,7.54,3.44
+ORD-10272,2026-08-03,CUST-356,Desk Lamp,Office,Mekong Delta,1,34.79,21.06
+ORD-10273,2025-02-11,CUST-190,Standing Desk,Furniture,Central,3,1273.1,802.32
+ORD-10274,2025-01-19,CUST-086,Office Chair,Furniture,Central,4,772.66,460.01
+ORD-10275,2025-05-02,CUST-260,4K Monitor,Electronics,Mekong Delta,3,1056.71,747.17
+ORD-10276,2025-06-18,CUST-023,Office Chair,Furniture,South,2,408.02,247.52
+ORD-10277,2025-05-22,CUST-013,4K Monitor,Electronics,Mekong Delta,3,1228.55,849.16
+ORD-10278,2025-02-05,CUST-047,Desk Lamp,Office,Central,1,#VALUE!,21.52
+ORD-10279,2026-06-05,CUST-277,Wireless Mouse,Electronics,Central,5,133.0,76.78
+ORD-10280,2025-05-25,CUST-161,Standing Desk,Furniture,Central,1,434.15,284.37
+ORD-10281,2026-07-11,CUST-320,Office Suite 1Y,Software,Mekong Delta,5,462.36,115.57
+ORD-10282,2025-07-19,CUST-388,Printer Paper A4,Office, Highlands ,3,17.57,8.86
+ORD-10283,2025-03-30,CUST-087,Office Chair,Furniture,North,3,,350.02
+ORD-10284,2025-01-22,CUST-236,Desk Lamp,Office,Highlands,5,170.05,97.95
+ORD-10285,2026-03-13,CUST-321,Standing Desk,Furniture,Mekong Delta,5,2442.05,1570.11
+ORD-10286,2025-07-06,CUST-180,Desk Lamp,Office,South,2,70.95,41.8
+ORD-10287,2026-01-18,CUST-388,Standing Desk,Furniture,South,2,867.73,557.18
+ORD-10288,2025-07-30,CUST-067,Printer Paper A4,Office,Mekong Delta,1,6.27,3.05
+ORD-10289,2026-01-24,CUST-213,Office Chair,Furniture,South,4,882.93,547.07
+ORD-10290,2025-05-06,CUST-239,Office Suite 1Y,Software,Mekong Delta,5,511.73,133.63
+ORD-10291,2025-09-28,CUST-368,Laptop Pro 14,Electronics,Central,5,6508.68,4825.28
+ORD-10292,2026-10-08,CUST-272,Gel Pen Box,Office,North,1,4.05,1.87
+ORD-10293,2026-08-11,CUST-082,Laptop Pro 14,Electronics,Central,1,1199.14,889.07
+ORD-10294,2026-10-09,CUST-132,Printer Paper A4,Office,Mekong Delta,4,25.82,12.99
+ORD-10295,2025-07-06,CUST-174,Office Chair,Furniture,Highlands,1,195.74,117.4
+ORD-10296,2025-06-16,CUST-386,4K Monitor,Electronics,Highlands,3,1245.7,868.89
+ORD-10297,2026-02-15,CUST-232,Antivirus 1Y,Software,South,5,215.13,41.31
+ORD-10298,2025-12-15,CUST-193,Office Chair,Furniture,Highlands,5,1329.4,806.19
+ORD-10299,2025-10-21,CUST-051,Office Suite 1Y,Software,Central,5,482.13,115.93
+ORD-10300,2025-06-02,CUST-335,Antivirus 1Y,Software,Highlands,4,153.1,31.77
+ORD-10301,2025-01-17,CUST-203,Office Chair,Furniture,Central,1,210.86,128.92
+ORD-10302,2026-03-09,CUST-267,Printer Paper A4,Office,Highlands,1,5.85,2.79
+ORD-10303,2025-11-15,CUST-372,Gel Pen Box,Office,South,3,15.07,6.54
+ORD-10304,2025-12-06,CUST-138,Printer Paper A4,Office,Central,1,6.9,3.42
+ORD-10305,2026-07-13,CUST-098,Office Suite 1Y,Software,North,2,216.79,55.02
+ORD-10306,2026-09-03,CUST-254,Office Suite 1Y,Software,North,5,487.97,116.33
+ORD-10307,2026-01-04,CUST-191,Standing Desk,Furniture,Mekong Delta,2,988.84,613.21
+ORD-10308,2026-01-12,CUST-121,4K Monitor,Electronics,South,4,1642.51,1234.15
+ORD-10309,2026-08-01,CUST-113,Laptop Pro 14,Electronics,North,4,4432.8,3573.31
+ORD-10310,2026-05-14,CUST-214,Office Suite 1Y,Software,Mekong Delta,1,107.23,26.53
+ORD-10311,2025-11-04,CUST-069,Printer Paper A4,Office,Mekong Delta,4,27.38,13.43
+ORD-10312,2025-12-21,CUST-115,Desk Lamp,Office,North,1,47.81,28.75
+ORD-10313,2026-05-04,CUST-051,Laptop Pro 14,Electronics,Mekong Delta,1,1279.2,1031.92
+ORD-10314,2026-03-09,CUST-051,Office Chair,Furniture,South,5,1112.12,670.17
+ORD-10315,2026-09-13,CUST-175,Printer Paper A4,Office,Highlands,5,32.83,16.39
+ORD-10316,2026-08-19,CUST-155,Standing Desk,Furniture,North,3,1312.63,818.21
+ORD-10317,2025-02-23,CUST-290,Office Chair,Furniture,Central,4,887.02,555.13
+ORD-10318,2025-03-01,CUST-015,Antivirus 1Y,Software,Mekong Delta,4,149.04,31.23
+ORD-10319,2025-05-31,CUST-266,4K Monitor,Electronics,Mekong Delta,5,1905.99,1437.8
+ORD-10320,2026-01-24,CUST-020,Laptop Pro 14,Electronics,Mekong Delta,2,2233.73,1689.19
+ORD-10321,2026-01-28,CUST-105,Laptop Pro 14,Electronics,Central,1,1298.99,1025.98
+ORD-10322,2025-12-17,CUST-320,Desk Lamp,Office,Highlands,2,89.56,54.28
+ORD-10323,2025-08-29,CUST-189,Antivirus 1Y,Software,South,1,36.72,7.3
+ORD-10324,2026-08-10,CUST-151,Gel Pen Box,Office,North,5,21.08,9.19
+ORD-10325,2025-08-10,CUST-070,Printer Paper A4,Office,Highlands,4,24.74,12.29
+ORD-10326,2026-06-14,CUST-289,Antivirus 1Y,Software,Highlands,2,74.7,14.47
+ORD-10327,2025-03-16,CUST-212,Office Suite 1Y,Software,Central,5,494.77,123.79
+ORD-10328,2025-07-11,CUST-397,Office Suite 1Y,Software,Central,3,296.19,73.47
+ORD-10329,2025-02-16,CUST-096,Standing Desk,Furniture,South,5,2291.83,1510.19
+ORD-10330,2026-02-17,CUST-392,Gel Pen Box,Office,Central,1,3.98,1.79
+ORD-10331,2025-02-11,CUST-288,Antivirus 1Y,Software,Highlands,4,170.31,35.02
+ORD-10332,2025-11-11,CUST-255,Office Suite 1Y,Software,Highlands,3,397.7,97.91
+ORD-10333,2026-04-03,CUST-372,Gel Pen Box,Office,Mekong Delta,3,12.41,5.51
+ORD-10334,2026-03-11,CUST-325,Printer Paper A4,Office,North,3,18.02,8.97
+ORD-10335,2025-05-29,CUST-140,Desk Lamp,Office,North,3,110.15,61.96
+ORD-10336,2025-03-20,CUST-299,Office Chair,Furniture,Highlands,4,906.31,522.62
+ORD-10337,2026-10-22,CUST-113,4K Monitor,Electronics,North,1,353.74,249.38
+ORD-10338,2025-05-11,CUST-353,Office Chair,Furniture,North,3,662.83,384.78
+ORD-10339,2025-09-04,CUST-321,Desk Lamp,Office,North,4,139.4,79.02
+ORD-10340,2025-09-21,CUST-051,4K Monitor,Electronics,Mekong Delta,2,767.64,528.93
+ORD-10341,2025-11-28,CUST-233,Desk Lamp,Office,Highlands,3,138.66,82.96
+ORD-10342,2025-10-31,CUST-328,4K Monitor,Electronics,South,3,1080.89,753.05
+ORD-10343,2025-11-19,CUST-287,Office Chair,Furniture,South,2,513.67,315.96
+ORD-10344,2025-05-07,CUST-109,Wireless Mouse,Electronics,North,2,46.31,24.97
+ORD-10345,2025-09-12,CUST-216,Standing Desk,Furniture,Highlands,5,2131.2,1444.85
+ORD-10346,2026-03-10,CUST-257,Office Chair,Furniture,Highlands,3,676.26,410.36
+ORD-10347,2026-09-06,CUST-202,Office Suite 1Y,Software,Highlands,3,321.27,80.0
+ORD-10348,2026-05-06,CUST-007,Desk Lamp,Office,Central,1,34.84,20.02
+ORD-10349,2026-01-28,CUST-257,Standing Desk,Furniture,Mekong Delta,3,1364.08,851.95
+ORD-10350,2025-05-16,CUST-317,Desk Lamp,Office,Highlands,2,74.87,45.04
+ORD-10351,2026-09-07,CUST-052,Office Suite 1Y,Software,Central,1,95.32,23.28
+ORD-10352,2026-03-10,CUST-375,Antivirus 1Y,Software,Mekong Delta,4,155.03,30.37
+ORD-10353,2025-04-28,CUST-298,Printer Paper A4,Office,North,2,11.27,5.89
+ORD-10354,2025-02-10,CUST-333,Desk Lamp,Office,Highlands,3,108.81,61.06
+ORD-10355,2026-07-15,CUST-368,Wireless Mouse,Electronics,Mekong Delta,2,47.65,25.26
+ORD-10356,2026-11-21,CUST-325,4K Monitor,Electronics,Mekong Delta,4,1799.4,1355.75
+ORD-10357,2025-07-02,CUST-394,4K Monitor,Electronics,Central,3,1124.03,789.31
+ORD-10358,2026-02-24,CUST-308,Desk Lamp,Office, Mekong Delta ,4,136.59,76.95
+ORD-10359,2025-01-03,CUST-146,Antivirus 1Y,Software,Mekong Delta,4,162.28,30.96
+ORD-10360,2026-09-12,CUST-208,4K Monitor,Electronics,Highlands,2,807.11,575.03
+ORD-10361,2026-05-31,CUST-095,Laptop Pro 14,Electronics,North,2,2338.34,1768.37
+ORD-10362,2025-10-28,CUST-192,Printer Paper A4,Office,Central,3,19.3,9.83
+ORD-10363,2026-11-10,CUST-261,Gel Pen Box,Office,Central,1,4.91,2.3
+ORD-10364,2026-11-17,CUST-292,Laptop Pro 14,Electronics,Mekong Delta,2,3152.74,2451.32
+ORD-10365,2025-05-19,CUST-162,Laptop Pro 14,Electronics,Central,1,1124.49,858.63
+ORD-10366,2025-05-27,CUST-363,Wireless Mouse,Electronics,Highlands,4,106.05,57.01
+ORD-10367,2025-06-25,CUST-010,4K Monitor,Electronics,Mekong Delta,1,352.26,251.14
+ORD-10368,2025-10-05,CUST-338,Office Suite 1Y,Software,South,2,194.01,46.86
+ORD-10369,2026-03-18,CUST-065,Laptop Pro 14,Electronics,South,4,5071.59,4120.96
+ORD-10370,2025-06-21,CUST-339,Gel Pen Box,Office,Central,5,18.91,8.82
+ORD-10371,2025-07-31,CUST-215,Laptop Pro 14,Electronics,Highlands,3,3685.62,2767.93
+ORD-10372,2025-04-20,CUST-375,Wireless Mouse,Electronics,Mekong Delta,4,104.57,59.68
+ORD-10373,2025-12-30,CUST-019,Standing Desk,Furniture,Mekong Delta,1,590.04,393.09
+ORD-10374,2025-10-20,CUST-048,Gel Pen Box,Office,South,2,7.58,3.41
+ORD-10375,2026-02-07,CUST-333,Printer Paper A4,Office,Highlands,3,17.62,9.17
+ORD-10376,2026-06-19,CUST-294,Desk Lamp,Office,South,2,72.49,40.73
+ORD-10377,2026-07-03,CUST-004,Printer Paper A4,Office,Highlands,2,13.11,6.83
+ORD-10378,2025-09-28,CUST-141,Wireless Mouse,Electronics,Highlands,5,128.46,74.09
+ORD-10379,2025-03-06,CUST-246,Standing Desk,Furniture,Mekong Delta,2,884.23,562.34
+ORD-10380,2026-02-19,CUST-153,Printer Paper A4,Office, South ,4,26.3,12.89
+ORD-10381,2026-06-16,CUST-094,Antivirus 1Y,Software,Highlands,2,77.39,15.72
+ORD-10382,2026-10-17,CUST-010,Office Suite 1Y,Software,Mekong Delta,5,467.3,117.57
+ORD-10383,2025-12-08,CUST-181,Desk Lamp,Office,South,4,159.43,95.85
+ORD-10384,2026-08-04,CUST-159,Desk Lamp,Office,Mekong Delta,1,38.12,22.66
+ORD-10385,2025-06-27,CUST-090,Laptop Pro 14,Electronics,Highlands,3,3863.96,3130.14
+ORD-10386,2026-01-13,CUST-212,4K Monitor,Electronics,Highlands,2,802.45,562.21
+ORD-10387,2025-01-19,CUST-177,4K Monitor,Electronics,Highlands,3,1244.54,908.22
+ORD-10388,2026-10-03,CUST-213,Office Chair,Furniture, Highlands ,4,835.99,508.64
+ORD-10389,2025-05-20,CUST-335,Standing Desk,Furniture,Mekong Delta,2,969.85,620.92
+ORD-10390,2025-03-30,CUST-057,Office Suite 1Y,Software,North,3,325.06,84.69
+ORD-10391,2025-08-18,CUST-117,Office Suite 1Y,Software,South,5,462.24,110.82
+ORD-10392,2025-09-20,CUST-029,Wireless Mouse,Electronics,North,1,27.45,14.54
+ORD-10393,2026-07-25,CUST-034,Laptop Pro 14,Electronics,Highlands,3,3657.77,2890.41
+ORD-10394,2025-08-01,CUST-255,Standing Desk,Furniture,Mekong Delta,5,2259.96,1461.25
+ORD-10395,2025-08-27,CUST-028,Desk Lamp,Office,North,4,139.09,83.06
+ORD-10396,2025-10-19,CUST-062,Desk Lamp,Office,Highlands,2,66.45,37.89
+ORD-10397,2026-04-19,CUST-352,Antivirus 1Y,Software,North,5,214.26,43.99
+ORD-10398,2026-06-04,,4K Monitor,Electronics,Highlands,2,788.71,556.23
+ORD-10399,2026-01-28,CUST-136,Office Suite 1Y,Software,Central,5,474.19,119.99
+ORD-10400,2025-04-18,CUST-249,Standing Desk,Furniture,South,4,1668.63,1103.56
+ORD-10401,2026-04-16,CUST-300,Gel Pen Box,Office,Central,3,10.98,4.9
+ORD-10402,2026-11-19,CUST-089,Standing Desk,Furniture, Central ,1,555.86,351.81
+ORD-10403,2026-07-27,CUST-015,Desk Lamp,Office,Highlands,5,176.6,102.15
+ORD-10404,2025-02-27,CUST-248,Printer Paper A4,Office,Mekong Delta,3,19.54,9.8
+ORD-10405,2026-02-20,CUST-048,Standing Desk,Furniture,North,4,1885.51,1227.5
+ORD-10406,2025-12-22,CUST-368,Gel Pen Box,Office,Central,3,14.98,7.05
+ORD-10407,2025-11-07,CUST-170,Standing Desk,Furniture,South,3,1579.8,985.3
+ORD-10408,2026-03-22,CUST-173,Printer Paper A4,Office,Central,1,6.32,3.01
+ORD-10409,2026-01-29,CUST-043,Desk Lamp,Office,Mekong Delta,2,65.16,36.54
+ORD-10410,2025-05-15,CUST-131,Standing Desk,Furniture,South,4,1850.96,1234.36
+ORD-10411,2025-06-09,CUST-377,Standing Desk,Furniture,Central,1,486.52,324.34
+ORD-10412,2025-09-06,CUST-399,Standing Desk,Furniture,Highlands,5,2125.78,1347.27
+ORD-10413,2025-07-01,CUST-300,4K Monitor,Electronics,Mekong Delta,4,1545.06,1166.98
+ORD-10414,2025-08-24,CUST-255,Wireless Mouse,Electronics,Central,3,80.4,42.91
+ORD-10415,2025-12-31,CUST-090,Office Suite 1Y,Software,South,2,263.98,65.6
+ORD-10416,2025-11-06,CUST-394,4K Monitor,Electronics,Central,5,2567.9,1806.2
+ORD-10417,2025-08-10,CUST-033,Desk Lamp,Office,Central,1,35.33,20.5
+ORD-10418,2025-10-12,CUST-163,Printer Paper A4,Office,Mekong Delta,4,25.2,12.39
+ORD-10419,2025-03-29,CUST-213,Office Chair,Furniture,Mekong Delta,3,590.78,352.56
+ORD-10420,2025-03-14,CUST-303,Laptop Pro 14,Electronics,North,2,2425.91,1857.46
+ORD-10421,2025-05-03,CUST-356,Laptop Pro 14,Electronics,South,1,1237.41,923.19
+ORD-10422,2026-09-29,CUST-233,Laptop Pro 14,Electronics,North,1,1085.21,817.29
+ORD-10423,2026-02-23,CUST-270,Antivirus 1Y,Software,Central,3,118.67,22.72
+ORD-10424,2026-03-09,,Standing Desk,Furniture,Central,5,2029.96,1372.77
+ORD-10425,2026-01-15,CUST-359,Wireless Mouse,Electronics,South,2,46.5,25.98
+ORD-10426,2025-05-16,CUST-240,Wireless Mouse,Electronics,Mekong Delta,4,109.06,58.78
+ORD-10427,2025-11-26,CUST-296,Standing Desk,Furniture,South,5,2733.56,1696.14
+ORD-10428,2025-11-29,CUST-284,Wireless Mouse,Electronics,South,2,56.48,31.51
+ORD-10429,2026-02-26,CUST-209,Standing Desk,Furniture,Mekong Delta,2,949.8,630.44
+ORD-10430,2026-08-20,CUST-190,Laptop Pro 14,Electronics,Highlands,1,#VALUE!,911.66
+ORD-10431,2025-06-04,CUST-065,4K Monitor,Electronics,Central,5,1882.86,1311.83
+ORD-10432,2026-01-27,CUST-370,Wireless Mouse,Electronics,Highlands,5,117.53,61.52
+ORD-10433,2026-10-01,CUST-204,Office Suite 1Y,Software,North,2,215.9,55.39
+ORD-10434,2025-05-16,CUST-362,Desk Lamp,Office,North,5,191.47,106.37
+ORD-10435,2026-08-10,CUST-375,Printer Paper A4,Office,Highlands,1,6.14,3.04
+ORD-10436,2025-12-13,CUST-062,Gel Pen Box,Office,Highlands,3,15.72,7.24
+ORD-10437,2026-08-09,CUST-289,Laptop Pro 14,Electronics,Central,1,1193.39,913.36
+ORD-10438,2025-03-31,CUST-293,Office Suite 1Y,Software,Mekong Delta,5,482.03,117.13
+ORD-10439,2025-11-17,CUST-208,Wireless Mouse,Electronics,Highlands,4,136.06,72.7
+ORD-10440,2026-03-30,CUST-151,Office Suite 1Y,Software,Highlands,5,529.82,134.03
+ORD-10441,2026-10-02,CUST-038,4K Monitor,Electronics,Highlands,3,1084.8,819.12
+ORD-10442,2025-11-08,CUST-036,Printer Paper A4,Office,Mekong Delta,1,7.76,3.71
+ORD-10443,2025-11-24,CUST-056,Office Chair,Furniture,South,3,827.47,488.29
+ORD-10444,2026-05-20,CUST-208,Laptop Pro 14,Electronics,North,5,6411.28,5227.32
+ORD-10445,2026-03-26,CUST-141,Standing Desk,Furniture,Mekong Delta,2,830.86,539.48
+ORD-10446,2025-07-06,CUST-061,4K Monitor,Electronics,North,1,394.25,277.8
+ORD-10447,2025-04-07,CUST-276,Laptop Pro 14,Electronics,Central,3,3557.58,2780.98
+ORD-10448,2025-10-21,CUST-013,4K Monitor,Electronics,South,2,777.39,568.19
+ORD-10449,2025-03-16,CUST-181,Office Chair,Furniture,South,4,758.31,453.01
+ORD-10450,2026-06-12,CUST-324,Office Chair,Furniture,Mekong Delta,2,409.74,248.14
+ORD-10451,2025-01-16,CUST-302,Printer Paper A4,Office,South,1,6.02,2.99
+ORD-10452,2025-03-09,CUST-313,Desk Lamp,Office,South,1,38.1,22.32
+ORD-10453,2026-06-12,CUST-308,Laptop Pro 14,Electronics,Highlands,2,2296.71,1815.14
+ORD-10454,2026-11-10,CUST-392,4K Monitor,Electronics,South,5,2157.61,1560.78
+ORD-10455,2025-04-12,CUST-037,Standing Desk,Furniture,Mekong Delta,3,1305.8,807.71
+ORD-10456,2025-03-13,CUST-337,Laptop Pro 14,Electronics,North,3,3473.21,2838.61
+ORD-10457,2025-11-24,CUST-083,Standing Desk,Furniture,North,2,1041.96,707.44
+ORD-10458,2026-06-29,CUST-202,Office Suite 1Y,Software,Central,2,181.79,47.4
+ORD-10459,2025-12-13,CUST-389,Standing Desk,Furniture,South,4,2462.01,1601.03
+ORD-10460,2025-04-23,CUST-179,Desk Lamp,Office,Central,5,167.28,95.95
+ORD-10461,2026-01-02,CUST-091,Antivirus 1Y,Software,North,2,87.62,17.18
+ORD-10462,2025-10-06,CUST-157,Wireless Mouse,Electronics,Highlands,1,23.5,12.51
+ORD-10463,2026-04-11,CUST-203,Gel Pen Box,Office,South,3,11.43,5.07
+ORD-10464,2025-11-14,CUST-187,Office Chair,Furniture,North,4,1020.87,616.93
+ORD-10465,2025-05-28,CUST-172,Antivirus 1Y,Software,South,2,86.4,16.48
+ORD-10466,2026-01-17,CUST-050,Printer Paper A4,Office,Highlands,3,17.06,8.22
+ORD-10467,2026-07-11,CUST-091,Desk Lamp,Office,Highlands,2,76.12,45.08
+ORD-10468,2026-04-18,CUST-397,Standing Desk,Furniture,Central,4,1742.95,1135.09
+ORD-10469,2026-01-03,CUST-180,Wireless Mouse,Electronics,Highlands,5,116.95,61.2
+ORD-10470,2026-02-22,CUST-106,Laptop Pro 14,Electronics,Mekong Delta,5,5447.47,4138.66
+ORD-10471,2025-07-08,CUST-141,Wireless Mouse,Electronics,South,2,45.33,24.17
+ORD-10472,2025-10-16,CUST-154,Office Suite 1Y,Software,South,2,191.62,45.94
+ORD-10473,2025-01-18,CUST-117,Office Chair,Furniture,Highlands,4,789.96,497.24
+ORD-10474,2025-01-31,CUST-202,Office Chair,Furniture,Mekong Delta,5,1056.68,651.38
+ORD-10475,2026-06-12,CUST-192,Office Chair,Furniture,Mekong Delta,1,224.46,133.79
+ORD-10476,2026-05-08,CUST-322,Wireless Mouse,Electronics,North,4,96.17,50.75
+ORD-10477,2026-11-18,CUST-015,Office Suite 1Y,Software,North,5,652.17,165.59
+ORD-10478,2026-04-07,CUST-308,Wireless Mouse,Electronics,Mekong Delta,1,26.5,15.1
+ORD-10479,2025-03-09,CUST-391,Gel Pen Box,Office,Central,2,7.64,3.28
+ORD-10480,2025-11-16,CUST-106,Gel Pen Box,Office,Mekong Delta,3,14.68,6.86
+ORD-10481,2025-07-06,CUST-366,Standing Desk,Furniture,Central,1,485.44,310.1
+ORD-10482,2025-02-05,CUST-167,Desk Lamp,Office,South,3,99.9,55.92
+ORD-10483,2025-08-31,CUST-220,Printer Paper A4,Office,Central,4,24.32,12.55
+ORD-10484,2026-04-07,CUST-387,Office Suite 1Y,Software,Central,2,209.27,54.09
+ORD-10485,2025-04-09,CUST-223,Office Suite 1Y,Software,North,1,99.52,25.67
+ORD-10486,2025-08-07,CUST-106,Office Chair,Furniture,Mekong Delta,3,,413.1
+ORD-10487,2026-05-13,CUST-135,Wireless Mouse,Electronics,Central,2,45.59,25.87
+ORD-10488,2025-12-18,CUST-205,Laptop Pro 14,Electronics,North,1,1427.57,1071.04
+ORD-10489,2026-10-09,CUST-104,Gel Pen Box,Office,North,2,8.63,3.81
+ORD-10490,2025-08-19,CUST-287,Wireless Mouse,Electronics,Central,3,74.14,39.16
+ORD-10491,2026-11-21,CUST-126,Wireless Mouse,Electronics,Mekong Delta,4,123.88,68.01
+ORD-10492,2026-09-28,CUST-036,Desk Lamp,Office,Central,5,161.49,97.86
+ORD-10493,2025-08-06,CUST-273,Office Suite 1Y,Software,Central,2,192.26,47.66
+ORD-10494,2026-01-16,CUST-359,Office Chair,Furniture,Central,1,199.64,114.6
+ORD-10495,2025-01-27,CUST-041,Desk Lamp,Office,South,3,108.23,63.75
+ORD-10496,2026-07-06,CUST-379,Standing Desk,Furniture,Central,1,472.37,295.88
+ORD-10497,2025-08-09,CUST-347,Antivirus 1Y,Software,Central,5,194.73,38.15
+ORD-10498,2025-11-20,CUST-148,Antivirus 1Y,Software,Highlands,1,47.55,9.22
+ORD-10499,2025-06-30,CUST-132,Office Chair,Furniture,South,4,861.33,508.81
+ORD-10500,2026-11-20,CUST-308,Gel Pen Box,Office,South,3,14.64,6.9
+ORD-10501,2025-12-27,CUST-364,Printer Paper A4,Office,Highlands,2,16.23,7.76
+ORD-10502,2026-11-15,CUST-279,Desk Lamp,Office,Mekong Delta,3,144.03,80.14
+ORD-10503,2026-01-23,CUST-282,Standing Desk,Furniture,Highlands,3,1249.17,812.58
+ORD-10504,2026-07-30,CUST-347,Laptop Pro 14,Electronics,Mekong Delta,4,4923.79,3938.33
+ORD-10505,2026-08-05,CUST-018,Gel Pen Box,Office,North,3,12.89,5.83
+ORD-10506,2025-04-18,CUST-344,Desk Lamp,Office,Central,2,72.08,40.5
+ORD-10507,2025-08-22,CUST-124,Standing Desk,Furniture,South,5,2341.7,1460.24
+ORD-10508,2026-05-06,CUST-305,Standing Desk,Furniture,South,5,2114.91,1439.59
+ORD-10509,2026-05-04,CUST-086,4K Monitor,Electronics,South,1,388.4,274.03
+ORD-10510,2025-02-20,CUST-291,Gel Pen Box,Office,Mekong Delta,1,3.63,1.67
+ORD-10511,2026-10-17,CUST-085,Laptop Pro 14,Electronics,Central,5,6307.8,4913.22
+ORD-10512,2025-03-05,CUST-130,Antivirus 1Y,Software,Central,3,120.52,24.34
+ORD-10513,2026-09-12,CUST-330,Standing Desk,Furniture,North,4,1978.2,1271.0
+ORD-10514,2026-06-10,CUST-141,Laptop Pro 14,Electronics,South,1,1148.99,919.88
+ORD-10515,2025-12-09,CUST-337,Wireless Mouse,Electronics,North,5,169.35,89.11
+ORD-10516,2026-05-30,CUST-033,Laptop Pro 14,Electronics,South,3,3429.17,2596.91
+ORD-10517,2025-05-17,CUST-168,Office Suite 1Y,Software,Central,1,100.46,25.32
+ORD-10518,2025-08-04,CUST-330,Wireless Mouse,Electronics,Highlands,2,46.39,26.0
+ORD-10519,2026-08-23,CUST-222,Standing Desk,Furniture,Central,2,876.52,545.19
+ORD-10520,2026-04-27,CUST-028,Office Chair,Furniture,Mekong Delta,1,219.57,134.69
+ORD-10521,2025-02-15,CUST-283,4K Monitor,Electronics,Mekong Delta,1,407.55,281.37
+ORD-10522,2026-09-05,CUST-023,Office Chair,Furniture,Highlands,1,224.85,135.56
+ORD-10523,2025-10-22,CUST-354,4K Monitor,Electronics,Central,4,1609.84,1159.16
+ORD-10524,2025-10-04,CUST-060,Antivirus 1Y,Software,Mekong Delta,5,213.23,42.55
+ORD-10525,2026-09-04,CUST-367,Laptop Pro 14,Electronics,Highlands,1,1239.65,944.04
+ORD-10526,2025-02-12,CUST-147,Antivirus 1Y,Software,South,3,120.51,23.68
+ORD-10527,2025-07-30,CUST-346,Standing Desk,Furniture,South,4,1710.31,1072.79
+ORD-10528,2025-05-27,CUST-241,Antivirus 1Y,Software,Central,5,185.35,38.36
+ORD-10529,2025-06-13,CUST-228,Gel Pen Box,Office,North,1,3.72,1.6
+ORD-10530,2025-05-03,CUST-394,4K Monitor,Electronics,South,4,1381.64,952.19
+ORD-10531,2026-02-13,CUST-337,Desk Lamp,Office,South,5,183.96,101.48
+ORD-10532,2025-05-16,CUST-396,Office Chair,Furniture,South,3,599.46,346.15
+ORD-10533,2026-01-19,CUST-089,Wireless Mouse,Electronics,Highlands,2,50.96,28.74
+ORD-10534,2025-09-27,CUST-322,Standing Desk,Furniture,Central,5,2136.27,1360.44
+ORD-10535,2025-08-16,CUST-216,Printer Paper A4,Office,Highlands,5,32.59,17.07
+ORD-10536,2025-05-16,CUST-215,Standing Desk,Furniture,South,3,1346.52,852.19
+ORD-10537,2025-12-31,CUST-340,Wireless Mouse,Electronics, Mekong Delta ,5,142.73,75.55
+ORD-10538,2026-06-03,CUST-306,Laptop Pro 14,Electronics,North,1,1103.26,879.97
+ORD-10539,2025-02-17,CUST-338,Office Suite 1Y,Software,Highlands,1,102.8,26.36
+ORD-10540,2026-09-08,CUST-287,Laptop Pro 14,Electronics,Central,5,6103.41,4854.58
+ORD-10541,2026-10-23,CUST-077,Office Chair,Furniture,Highlands,1,213.68,127.4
+ORD-10542,2025-09-20,CUST-399,Gel Pen Box,Office,North,4,14.91,6.74
+ORD-10543,2025-11-29,CUST-024,4K Monitor,Electronics,North,2,963.6,687.15
+ORD-10544,2026-06-07,CUST-234,Antivirus 1Y,Software,Highlands,3,123.78,25.11
+ORD-10545,2026-06-30,CUST-378,Desk Lamp,Office,Central,2,71.75,42.06
+ORD-10546,2025-03-14,CUST-109,Desk Lamp,Office,Mekong Delta,1,35.19,20.78
+ORD-10547,2025-03-04,CUST-073,Antivirus 1Y,Software,South,2,81.48,16.68
+ORD-10548,2025-09-20,CUST-237,Antivirus 1Y,Software,South,5,203.65,40.51
+ORD-10549,2026-08-20,CUST-148,Office Chair,Furniture,Central,5,1096.9,649.47
+ORD-10550,2026-06-25,CUST-058,Office Chair,Furniture,North,1,197.11,123.52
+ORD-10551,2025-12-15,CUST-377,Office Chair,Furniture,North,2,497.16,293.47
+ORD-10552,2026-08-14,CUST-153,Laptop Pro 14,Electronics,Mekong Delta,5,6327.01,4743.01
+ORD-10553,2026-02-24,CUST-075,Antivirus 1Y,Software,Central,5,218.36,41.71
+ORD-10554,2026-10-05,CUST-353,Office Suite 1Y,Software,Mekong Delta,5,497.19,120.71
+ORD-10555,2026-07-20,CUST-079,Printer Paper A4,Office,North,4,23.99,12.21
+ORD-10556,2025-12-10,CUST-331,Desk Lamp,Office,Mekong Delta,5,209.0,126.56
+ORD-10557,2026-10-09,CUST-312,Laptop Pro 14,Electronics,Highlands,4,4831.12,3754.18
+ORD-10558,2026-08-25,CUST-048,Gel Pen Box,Office,Highlands,3,11.03,5.13
+ORD-10559,2025-04-11,CUST-365,4K Monitor,Electronics,Central,2,718.46,502.56
+ORD-10560,2025-10-02,CUST-225,Office Chair,Furniture,Highlands,1,204.46,127.73
+ORD-10561,2025-04-15,CUST-020,Gel Pen Box,Office,Mekong Delta,3,12.99,6.04
+ORD-10562,2026-01-07,CUST-248,4K Monitor,Electronics,Central,4,1562.32,1070.48
+ORD-10563,2026-10-24,CUST-070,Gel Pen Box,Office,Highlands,1,4.07,1.81
+ORD-10564,2026-07-11,CUST-204,Office Chair,Furniture,North,1,210.3,124.16
+ORD-10565,2025-06-22,CUST-355,Standing Desk,Furniture,South,5,2262.4,1539.67
+ORD-10566,2026-03-01,CUST-128,Standing Desk,Furniture,Central,1,431.46,280.43
+ORD-10567,2026-03-21,CUST-130,Printer Paper A4,Office,South,1,6.54,3.33
+ORD-10568,2025-06-14,CUST-105,Office Suite 1Y,Software,Mekong Delta,1,98.28,24.86
+ORD-10569,2026-04-14,CUST-100,Laptop Pro 14,Electronics,Central,4,5036.86,3969.59
+ORD-10570,2025-11-25,CUST-017,Office Chair,Furniture,Central,2,482.99,304.15
+ORD-10571,2025-01-11,CUST-256,Gel Pen Box,Office,Highlands,2,8.09,3.76
+ORD-10572,2025-04-20,CUST-248,Office Chair,Furniture,Mekong Delta,3,654.79,378.03
+ORD-10573,2026-10-02,CUST-115,Antivirus 1Y,Software,Mekong Delta,1,36.21,6.94
+ORD-10574,2025-09-01,CUST-002,Desk Lamp,Office,Mekong Delta,1,34.62,19.41
+ORD-10575,2025-11-08,CUST-342,Office Chair,Furniture,Highlands,2,514.75,320.99
+ORD-10576,2026-08-19,CUST-050,Desk Lamp,Office,Highlands,4,134.27,74.67
+ORD-10577,2025-10-08,CUST-227,Office Suite 1Y,Software,Mekong Delta,2,215.52,53.4
+ORD-10578,2025-12-27,CUST-183,Antivirus 1Y,Software,Central,4,210.14,40.53
+ORD-10579,2026-02-28,CUST-314,Laptop Pro 14,Electronics,Highlands,3,3407.44,2618.26
+ORD-10580,2026-09-28,CUST-327,Office Chair,Furniture,South,5,1048.5,614.7
+ORD-10581,2025-12-08,CUST-151,Desk Lamp,Office,Mekong Delta,1,41.1,24.61
+ORD-10582,2025-08-31,CUST-351,Office Suite 1Y,Software,South,5,540.5,140.96
+ORD-10583,2026-01-30,CUST-285,4K Monitor,Electronics,Central,5,1870.55,1325.6
+ORD-10584,2026-04-07,CUST-097,Laptop Pro 14,Electronics,Central,2,2199.57,1782.19
+ORD-10585,2026-03-11,CUST-074,Standing Desk,Furniture,Central,3,1355.66,878.04
+ORD-10586,2025-06-22,CUST-329,Gel Pen Box,Office,Highlands,2,7.52,3.47
+ORD-10587,2026-02-01,CUST-106,Desk Lamp,Office,South,5,187.7,113.02
+ORD-10588,2026-09-29,CUST-319,Office Chair,Furniture,North,4,#VALUE!,546.26
+ORD-10589,2025-10-17,CUST-158,Antivirus 1Y,Software,Highlands,1,42.51,8.46
+ORD-10590,2025-05-24,CUST-158,Office Suite 1Y,Software,Central,5,501.48,121.93
+ORD-10591,2026-08-04,CUST-365,Wireless Mouse,Electronics,South,2,48.97,26.25
+ORD-10592,2026-01-24,CUST-322,Wireless Mouse,Electronics,Highlands,3,80.93,44.84
+ORD-10593,2025-11-19,CUST-227,Laptop Pro 14,Electronics,Central,2,3068.57,2369.23
+ORD-10594,2025-08-02,CUST-233,Standing Desk,Furniture,North,3,1350.27,905.57
+ORD-10595,2026-05-30,CUST-262,Standing Desk,Furniture,Mekong Delta,4,1742.9,1172.95
+ORD-10596,2025-03-01,CUST-233,4K Monitor,Electronics,Highlands,1,363.68,255.01
+ORD-10597,2026-04-09,CUST-194,Desk Lamp,Office,Central,4,133.14,80.69
+ORD-10598,2025-02-11,CUST-350,Office Chair,Furniture,Central,2,460.9,267.3
+ORD-10599,2026-07-20,CUST-377,Antivirus 1Y,Software,South,5,181.29,37.6
+ORD-10600,2026-04-10,CUST-213,Antivirus 1Y,Software,Highlands,4,156.41,31.94
+ORD-10601,2025-11-20,CUST-125,Antivirus 1Y,Software,South,1,53.92,10.43
+ORD-10602,2026-07-07,CUST-388,Printer Paper A4,Office,South,4,22.79,10.98
+ORD-10603,2026-08-17,CUST-133,4K Monitor,Electronics,Central,1,359.21,271.33
+ORD-10604,2025-10-19,CUST-223,Standing Desk,Furniture,Mekong Delta,1,451.11,288.98
+ORD-10605,2025-10-11,CUST-102,Antivirus 1Y,Software,Highlands,4,149.37,30.72
+ORD-10606,2025-04-21,CUST-157,Office Chair,Furniture,Mekong Delta,1,226.5,133.17
+ORD-10607,2026-01-18,CUST-221,Laptop Pro 14,Electronics,South,1,1160.18,901.32
+ORD-10608,2025-02-09,CUST-212,Desk Lamp,Office,North,1,36.45,20.28
+ORD-10609,2026-08-06,CUST-086,Printer Paper A4,Office,Highlands,2,11.22,5.53
+ORD-10610,2025-05-03,CUST-083,Standing Desk,Furniture,Highlands,4,1687.2,1045.46
+ORD-10611,2025-06-05,CUST-213,Standing Desk,Furniture,Mekong Delta,5,2350.81,1463.97
+ORD-10612,2025-10-07,CUST-319,Printer Paper A4,Office,Central,5,32.22,16.39
+ORD-10613,2025-12-29,CUST-300,Gel Pen Box,Office,Mekong Delta,3,15.46,6.68
+ORD-10614,unknown,CUST-029,Printer Paper A4,Office,Central,2,13.07,6.65
+ORD-10615,2026-08-04,CUST-114,Standing Desk,Furniture,North,1,494.19,330.84
+ORD-10616,2025-04-17,CUST-020,4K Monitor,Electronics,Highlands,5,1996.55,1458.88
+ORD-10617,2025-12-21,CUST-211,Office Chair,Furniture,North,3,749.66,432.57
+ORD-10618,2025-03-05,CUST-255,Desk Lamp,Office,South,1,33.96,20.07
+ORD-10619,2026-04-19,CUST-231,4K Monitor,Electronics,Mekong Delta,2,765.95,545.16
+ORD-10620,2026-05-05,CUST-030,Printer Paper A4,Office,South,5,31.44,16.26
+ORD-10621,2026-02-04,CUST-340,Office Suite 1Y,Software,South,1,101.51,25.83
+ORD-10622,2025-08-21,CUST-399,Desk Lamp,Office,Highlands,4,139.79,81.86
+ORD-10623,2025-03-24,CUST-256,Laptop Pro 14,Electronics,South,4,4554.97,3634.96
+ORD-10624,2026-09-16,CUST-067,Desk Lamp,Office,South,1,31.81,18.81
+ORD-10625,2025-01-28,CUST-190,Antivirus 1Y,Software,Central,3,108.68,21.26
+ORD-10626,2025-06-25,CUST-174,Desk Lamp,Office,Highlands,3,113.89,67.24
+ORD-10627,2025-02-07,CUST-389,4K Monitor,Electronics,Mekong Delta,4,1658.58,1222.73
+ORD-10628,2025-06-19,CUST-088,Laptop Pro 14,Electronics, Highlands ,3,3825.01,2900.55
+ORD-10629,2025-11-08,CUST-081,Desk Lamp,Office,Mekong Delta,5,217.12,128.24
+ORD-10630,2026-10-20,CUST-260,Office Chair,Furniture,Central,4,801.44,459.02
+ORD-10631,2026-06-27,CUST-218,Office Chair,Furniture,Central,1,207.19,121.15
+ORD-10632,2025-09-13,CUST-235,Desk Lamp,Office,Central,2,66.26,39.46
+ORD-10633,2025-09-17,CUST-111,Laptop Pro 14,Electronics,Central,4,4685.03,3769.45
+ORD-10634,2026-01-05,CUST-303,Standing Desk,Furniture,Central,2,979.12,632.08
+ORD-10635,2026-05-31,CUST-392,Gel Pen Box,Office,Central,1,3.97,1.79
+ORD-10636,2025-12-28,CUST-042,4K Monitor,Electronics,Mekong Delta,2,933.82,666.33
+ORD-10637,2026-01-20,CUST-090,Wireless Mouse,Electronics,North,4,108.61,60.46
+ORD-10638,2025-01-12,CUST-009,Antivirus 1Y,Software,Mekong Delta,3,113.99,22.15
+ORD-10639,2025-07-09,CUST-132,Wireless Mouse,Electronics,Central,1,24.51,12.81
+ORD-10640,2025-05-15,CUST-038,Wireless Mouse,Electronics,South,1,25.25,13.95
+ORD-10641,2025-06-03,CUST-197,Office Chair,Furniture,Mekong Delta,2,380.04,219.09
+ORD-10642,2025-05-14,CUST-059,Desk Lamp,Office,Central,1,38.37,22.5
+ORD-10643,2026-11-12,CUST-157,Gel Pen Box,Office,Mekong Delta,3,13.77,6.01
+ORD-10644,2026-01-24,CUST-168,Antivirus 1Y,Software,Central,4,156.29,30.16
+ORD-10645,2026-11-19,CUST-267,Office Suite 1Y,Software,Highlands,3,362.28,94.81
+ORD-10646,2025-10-09,CUST-369,Printer Paper A4,Office,Highlands,1,6.08,2.93
+ORD-10647,2026-01-04,CUST-048,Desk Lamp,Office,Central,3,108.64,60.84
+ORD-10648,2025-06-26,CUST-341,Antivirus 1Y,Software,South,2,72.55,15.23
+ORD-10649,2025-01-06,CUST-049,Desk Lamp,Office,Highlands,3,97.88,54.27
+ORD-10650,2025-06-26,CUST-273,Wireless Mouse,Electronics,Central,3,76.32,42.8
+ORD-10651,2026-02-15,CUST-365,Office Chair,Furniture,Central,3,593.16,369.49
+ORD-10652,2026-06-28,CUST-189,Office Suite 1Y,Software,Highlands,4,381.87,93.03
+ORD-10653,2025-01-08,CUST-333,Laptop Pro 14,Electronics,South,4,5267.16,4237.75
+ORD-10654,2026-04-04,CUST-114,Office Suite 1Y,Software,North,1,97.38,25.07
+ORD-10655,2026-10-23,CUST-372,Office Chair,Furniture,North,1,225.76,139.2
+ORD-10656,2025-11-20,CUST-365,Wireless Mouse,Electronics,North,1,31.36,16.66
+ORD-10657,2025-01-09,CUST-272,Office Chair,Furniture,Mekong Delta,3,598.24,369.61
+ORD-10658,2026-09-21,CUST-041,Gel Pen Box,Office, South ,5,20.37,9.21
+ORD-10659,2025-08-10,CUST-064,4K Monitor,Electronics,Central,2,727.09,506.93
+ORD-10660,2025-05-18,CUST-260,4K Monitor,Electronics,South,3,1055.23,760.2
+ORD-10661,2026-07-20,CUST-272,Office Suite 1Y,Software,Highlands,3,306.14,78.19
+ORD-10662,2025-05-01,CUST-245,Gel Pen Box,Office,Highlands,5,19.11,8.69
+ORD-10663,2025-02-15,CUST-199,Laptop Pro 14,Electronics,North,1,1137.91,891.91
+ORD-10664,2025-05-22,CUST-244,Office Suite 1Y,Software,Mekong Delta,1,104.76,25.69
+ORD-10665,2026-01-14,CUST-020,Antivirus 1Y,Software,Central,5,202.52,41.13
+ORD-10666,2026-08-13,CUST-391,Wireless Mouse,Electronics,Highlands,2,45.98,25.53
+ORD-10667,2025-06-18,CUST-028,Antivirus 1Y,Software,North,3,125.9,25.87
+ORD-10668,2026-01-04,CUST-045,Gel Pen Box,Office,Highlands,3,10.99,4.84
+ORD-10669,2026-09-06,CUST-180,Desk Lamp,Office,Highlands,2,73.67,41.78
+ORD-10670,2026-06-15,CUST-379,Antivirus 1Y,Software,Central,4,146.93,28.61
+ORD-10671,2025-09-29,CUST-237,Office Chair,Furniture,Central,2,440.36,266.08
+ORD-10672,2025-10-14,,Wireless Mouse,Electronics,Mekong Delta,2,47.67,26.49
+ORD-10673,2025-09-18,CUST-151,Antivirus 1Y,Software,North,4,169.28,33.02
+ORD-10674,2025-04-14,CUST-394,Office Chair,Furniture,Highlands,2,437.31,249.4
+ORD-10675,2025-05-08,CUST-359,Gel Pen Box,Office,South,2,8.22,3.86
+ORD-10676,2025-11-04,CUST-179,Gel Pen Box,Office,South,4,21.0,9.41
+ORD-10677,2026-03-20,CUST-315,Office Suite 1Y,Software,South,2,214.58,55.72
+ORD-10678,2026-07-24,CUST-259,Standing Desk,Furniture,Highlands,1,475.46,308.91
+ORD-10679,2026-03-02,CUST-337,Gel Pen Box,Office,South,3,11.16,4.91
+ORD-10680,2026-07-08,CUST-177,4K Monitor,Electronics,North,3,1081.74,769.03
+ORD-10681,2025-11-04,CUST-260,Antivirus 1Y,Software,North,1,49.1,10.05
+ORD-10682,2025-08-07,CUST-007,Laptop Pro 14,Electronics,North,3,3934.09,3137.19
+ORD-10683,2026-08-23,CUST-263,Antivirus 1Y,Software,South,1,43.25,8.75
+ORD-10684,2026-06-18,CUST-107,Laptop Pro 14,Electronics,South,4,4533.07,3592.12
+ORD-10685,2026-06-23,CUST-216,Wireless Mouse,Electronics,South,2,52.61,28.08
+ORD-10686,2026-05-30,CUST-219,Standing Desk,Furniture,South,3,1463.15,990.62
+ORD-10687,2026-08-10,CUST-052,Antivirus 1Y,Software,Central,1,43.72,8.35
+ORD-10688,2025-08-10,CUST-156,4K Monitor,Electronics,North,1,361.58,272.14
+ORD-10689,2025-05-15,CUST-282,Wireless Mouse,Electronics,Highlands,2,54.59,30.45
+ORD-10690,2026-02-04,CUST-133,Laptop Pro 14,Electronics,Central,4,4940.57,4022.32
+ORD-10691,2025-07-28,CUST-150,Wireless Mouse,Electronics,Highlands,2,47.55,26.56
+ORD-10692,2025-11-24,CUST-253,Laptop Pro 14,Electronics,Highlands,3,4193.54,3195.93
+ORD-10693,2025-07-08,CUST-367,Gel Pen Box,Office, Highlands ,5,18.65,8.25
+ORD-10694,2025-02-13,CUST-076,Desk Lamp,Office,South,3,98.55,55.04
+ORD-10695,2026-04-21,CUST-050,Printer Paper A4,Office,Central,4,26.13,13.59
+ORD-10696,2026-04-23,CUST-018,Printer Paper A4,Office,Central,1,6.27,3.24
+ORD-10697,2025-02-09,CUST-016,Desk Lamp,Office,South,3,110.82,63.01
+ORD-10698,2025-11-18,CUST-398,Printer Paper A4,Office,South,1,6.85,3.47
+ORD-10699,2026-05-23,CUST-060,Antivirus 1Y,Software,Mekong Delta,1,41.69,8.07
+ORD-10700,2025-04-24,CUST-239,Office Chair,Furniture,Mekong Delta,1,203.86,118.48
+ORD-10701,2025-08-17,CUST-341,Wireless Mouse,Electronics,North,3,68.55,39.27
+ORD-10702,2026-06-20,CUST-392,Standing Desk,Furniture,Mekong Delta,2,983.59,653.07
+ORD-10703,2026-02-19,CUST-093,Wireless Mouse,Electronics,North,1,25.95,13.83
+ORD-10704,2026-07-08,CUST-242,Printer Paper A4,Office,Highlands,1,6.58,3.36
+ORD-10705,2026-11-11,CUST-137,Gel Pen Box,Office,North,3,15.53,7.24
+ORD-10706,2026-04-27,CUST-002,Desk Lamp,Office,Highlands,2,70.1,39.67
+ORD-10707,2025-12-06,CUST-011,Office Suite 1Y,Software,North,5,578.38,138.53
+ORD-10708,2025-04-11,CUST-345,Office Suite 1Y,Software,Central,4,367.75,89.13
+ORD-10709,2025-01-19,CUST-195,4K Monitor,Electronics,Highlands,4,1536.24,1122.45
+ORD-10710,2025-06-27,CUST-222,Desk Lamp,Office,Central,2,64.32,38.92
+ORD-10711,2026-06-10,CUST-325,Wireless Mouse,Electronics,Mekong Delta,3,81.34,45.41
+ORD-10712,2026-08-09,CUST-167,Printer Paper A4,Office,South,5,27.02,12.98
+ORD-10713,2025-03-07,CUST-070,Laptop Pro 14,Electronics,Highlands,5,5822.04,4673.18
+ORD-10714,2026-04-10,CUST-059,Office Suite 1Y,Software, South ,3,311.73,74.14
+ORD-10715,2025-07-13,CUST-334,Office Chair,Furniture,South,5,1014.43,627.64
+ORD-10716,2025-07-19,CUST-278,Laptop Pro 14,Electronics,Highlands,4,4453.44,3535.23
+ORD-10717,2025-05-15,CUST-139,Antivirus 1Y,Software,Central,3,123.55,24.56
+ORD-10718,2025-04-02,CUST-207,4K Monitor,Electronics,Central,1,349.59,242.46
+ORD-10719,2026-10-21,,Wireless Mouse,Electronics,South,3,71.77,38.77
+ORD-10720,2026-10-15,CUST-225,Gel Pen Box,Office,Highlands,5,21.68,9.38
+ORD-10721,2026-01-19,CUST-113,4K Monitor,Electronics,Mekong Delta,5,1841.3,1376.04
+ORD-10722,2025-03-25,CUST-388,Office Chair,Furniture,Central,3,636.68,381.59
+ORD-10723,2025-01-26,CUST-036,4K Monitor,Electronics,North,4,1612.42,1138.74
+ORD-10724,2025-05-15,CUST-018,4K Monitor,Electronics,North,3,1044.08,719.55
+ORD-10725,2025-11-26,CUST-026,Gel Pen Box,Office,South,1,4.84,2.11
+ORD-10726,2025-08-26,CUST-380,Office Suite 1Y,Software,Mekong Delta,4,367.5,92.75
+ORD-10727,2026-03-19,CUST-227,Office Suite 1Y,Software,Highlands,1,103.16,26.61
+ORD-10728,2025-10-15,CUST-213,Wireless Mouse,Electronics,Mekong Delta,3,72.36,40.45
+ORD-10729,2025-01-24,CUST-041,Wireless Mouse,Electronics,North,3,71.63,38.18
+ORD-10730,2025-01-21,CUST-251,Antivirus 1Y,Software,North,4,157.47,31.28
+ORD-10731,2025-09-01,CUST-291,Laptop Pro 14,Electronics,Central,3,3758.73,2929.34
+ORD-10732,2025-01-07,CUST-386,4K Monitor,Electronics,Mekong Delta,3,1198.44,861.08
+ORD-10733,2025-01-19,CUST-190,Standing Desk,Furniture,South,1,489.83,310.62
+ORD-10734,2025-02-28,CUST-287,Antivirus 1Y,Software,Mekong Delta,5,181.89,34.65
+ORD-10735,2026-02-18,CUST-047,Laptop Pro 14,Electronics, Central ,3,3291.53,2679.56
+ORD-10736,2026-06-27,CUST-247,Printer Paper A4,Office,Central,3,17.25,8.83
+ORD-10737,2025-03-12,CUST-316,Laptop Pro 14,Electronics,South,5,5502.67,4082.83
+ORD-10738,2026-07-05,CUST-283,Office Suite 1Y,Software,Central,3,314.9,81.46
+ORD-10739,2025-10-08,CUST-355,Gel Pen Box,Office,Central,5,21.4,9.36
+ORD-10740,2025-11-30,CUST-110,Laptop Pro 14,Electronics,North,5,6789.3,5225.06
+ORD-10741,2025-08-31,CUST-225,4K Monitor,Electronics,Mekong Delta,1,381.87,269.24
+ORD-10742,2025-05-10,CUST-136,Office Suite 1Y,Software,South,3,316.11,75.89
+ORD-10743,2025-12-14,CUST-331,Wireless Mouse,Electronics,Highlands,4,129.3,71.75
+ORD-10744,2025-08-16,CUST-157,Antivirus 1Y,Software,Central,4,145.05,27.67
+ORD-10745,2025-08-15,CUST-120,Wireless Mouse,Electronics,South,1,24.98,13.82
+ORD-10746,2026-01-25,CUST-271,Office Suite 1Y,Software,Mekong Delta,3,306.92,75.55
+ORD-10747,2026-02-08,CUST-051,Office Chair,Furniture,South,2,428.1,252.5
+ORD-10748,2025-08-16,CUST-259,Printer Paper A4,Office,South,4,22.25,11.56
+ORD-10749,2025-01-26,CUST-005,Standing Desk,Furniture,North,3,1445.89,940.51
+ORD-10750,2026-02-27,CUST-005,Desk Lamp,Office,Central,3,113.72,68.95
+ORD-10751,2025-07-17,CUST-193,Standing Desk,Furniture,Mekong Delta,1,482.96,315.71
+ORD-10752,2026-01-23,CUST-274,Printer Paper A4,Office,Mekong Delta,2,12.12,6.02
+ORD-10753,2025-07-05,CUST-159,Office Suite 1Y,Software,Highlands,1,91.84,24.05
+ORD-10754,2025-06-20,CUST-296,Gel Pen Box,Office,Mekong Delta,1,4.34,1.88
+ORD-10755,2026-04-23,CUST-340,Laptop Pro 14,Electronics,North,1,1235.51,995.93
+ORD-10756,2025-12-10,CUST-362,Standing Desk,Furniture,Mekong Delta,3,1815.07,1181.67
+ORD-10757,2025-06-23,CUST-289,Antivirus 1Y,Software,North,2,80.1,16.27
+ORD-10758,2026-01-08,CUST-204,Office Suite 1Y,Software,Central,1,90.18,21.94
+ORD-10759,2026-03-04,CUST-286,4K Monitor,Electronics,North,3,1205.39,898.28
+ORD-10760,2025-12-11,CUST-137,4K Monitor,Electronics,North,5,2450.53,1703.37
+ORD-10761,2025-12-31,CUST-349,Standing Desk,Furniture,Mekong Delta,2,1031.93,699.21
+ORD-10762,2026-05-17,CUST-225,Standing Desk,Furniture,Mekong Delta,5,2275.92,1442.05
+ORD-10763,2025-02-22,CUST-396,Office Suite 1Y,Software,South,4,400.91,98.45
+ORD-10764,2026-02-15,CUST-238,Standing Desk,Furniture,Highlands,1,428.76,265.89
+ORD-10765,2025-09-09,CUST-060,Wireless Mouse,Electronics,South,5,134.47,75.28
+ORD-10766,2025-07-01,CUST-131,Gel Pen Box,Office,North,4,17.03,7.71
+ORD-10767,2025-01-01,CUST-064,Gel Pen Box,Office,Mekong Delta,4,14.51,6.71
+ORD-10768,2025-05-18,CUST-361,4K Monitor,Electronics,North,5,1717.77,1230.75
+ORD-10769,2026-06-29,CUST-155,Desk Lamp,Office,South,3,94.64,56.27
+ORD-10770,2025-02-18,CUST-248,Laptop Pro 14,Electronics,Central,4,4609.21,3762.99
+ORD-10771,2025-10-31,CUST-317,Office Chair,Furniture,Central,5,1038.9,617.7
+ORD-10772,2026-04-21,CUST-173,Office Chair,Furniture,Central,-1,671.17,420.1
+ORD-10773,2026-01-25,CUST-136,Office Suite 1Y,Software,Highlands,2,195.71,50.58
+ORD-10774,2026-01-13,CUST-280,Office Suite 1Y,Software,South,3,311.83,79.88
+ORD-10775,2025-05-24,CUST-118,Gel Pen Box,Office,Central,4,15.99,6.84
+ORD-10776,2026-01-01,CUST-244,Office Suite 1Y,Software,Central,5,458.28,117.06
+ORD-10777,2026-06-08,CUST-167,Antivirus 1Y,Software,Mekong Delta,4,156.55,31.04
+ORD-10778,2025-09-23,CUST-001,Office Suite 1Y,Software,Mekong Delta,3,305.61,76.92
+ORD-10779,2025-12-09,CUST-244,Desk Lamp,Office,Highlands,4,185.85,105.4
+ORD-10780,2026-02-20,CUST-283,Printer Paper A4,Office,South,5,32.93,17.15
+ORD-10781,2026-06-06,CUST-339,Office Suite 1Y,Software,North,5,505.83,127.01
+ORD-10782,2025-12-31,CUST-208,Antivirus 1Y,Software,Mekong Delta,4,214.73,42.43
+ORD-10783,2025-12-16,CUST-271,Wireless Mouse,Electronics,North,4,123.31,65.47
+ORD-10784,2026-10-30,CUST-194,Office Chair,Furniture,Mekong Delta,-1,955.23,571.62
+ORD-10785,2025-04-24,CUST-119,Laptop Pro 14,Electronics,Highlands,1,1249.23,947.92
+ORD-10786,2026-07-15,CUST-062,Desk Lamp,Office,South,3,100.88,58.77
+ORD-10787,2026-09-04,CUST-055,Antivirus 1Y,Software,South,3,113.41,22.62
+ORD-10788,2026-11-04,CUST-399,Standing Desk,Furniture,South,3,1557.38,1049.11
+ORD-10789,2026-01-17,CUST-059,Antivirus 1Y,Software,Central,4,155.01,30.36
+ORD-10790,2026-10-11,CUST-199,Laptop Pro 14,Electronics,Central,4,5208.81,4068.69
+ORD-10791,2026-05-06,CUST-031,Gel Pen Box,Office,Mekong Delta,3,12.01,5.23
+ORD-10792,2025-08-10,CUST-325,4K Monitor,Electronics,North,5,2037.08,1516.15
+ORD-10793,2025-07-31,CUST-399,Standing Desk,Furniture,North,2,947.15,603.77
+ORD-10794,2025-07-14,CUST-129,Antivirus 1Y,Software,North,3,117.29,22.89
+ORD-10795,2026-05-30,CUST-019,Antivirus 1Y,Software,Highlands,4,146.36,30.13
+ORD-10796,2026-02-11,CUST-289,Gel Pen Box,Office,Mekong Delta,3,13.0,5.79
+ORD-10797,2025-12-01,CUST-156,Antivirus 1Y,Software,South,1,52.79,10.88
+ORD-10798,2025-06-08,CUST-322,Laptop Pro 14,Electronics,South,2,2201.66,1802.76
+ORD-10799,2026-08-23,CUST-125,Laptop Pro 14,Electronics,Mekong Delta,3,3875.65,3004.36
+ORD-10800,2025-07-02,CUST-052,Gel Pen Box,Office,Mekong Delta,2,8.0,3.76
+ORD-10801,2025-01-03,CUST-099,4K Monitor,Electronics,South,4,1411.53,985.71
+ORD-10802,2025-09-04,CUST-262,4K Monitor,Electronics,Central,2,733.78,548.94
+ORD-10803,2026-02-20,CUST-176,Gel Pen Box,Office,South,5,20.78,9.03
+ORD-10804,2025-07-16,CUST-385,Antivirus 1Y,Software,South,2,81.95,16.31
+ORD-10805,2026-07-31,CUST-137,4K Monitor,Electronics,Central,1,392.8,293.71
+ORD-10806,2026-09-24,CUST-257,4K Monitor,Electronics,South,4,1425.69,1074.24
+ORD-10807,2026-02-18,CUST-189,Wireless Mouse,Electronics,Central,3,73.74,38.78
+ORD-10808,2025-02-20,CUST-087,Printer Paper A4,Office,Central,5,31.83,15.56
+ORD-10809,2025-01-21,CUST-263,Printer Paper A4,Office,North,4,25.52,12.19
+ORD-10810,2025-07-12,CUST-140,Gel Pen Box,Office,South,4,15.65,7.3
+ORD-10811,2025-07-25,CUST-364,4K Monitor,Electronics,South,4,1431.9,1000.36
+ORD-10812,2026-08-26,CUST-034,Desk Lamp,Office,Mekong Delta,2,65.22,39.26
+ORD-10813,2025-02-09,CUST-365,Standing Desk,Furniture,Mekong Delta,3,1272.42,859.33
+ORD-10814,2025-09-28,CUST-096,4K Monitor,Electronics,South,4,1495.62,1036.85
+ORD-10815,2025-09-20,CUST-353,4K Monitor,Electronics,South,5,1928.81,1404.13
+ORD-10816,2025-01-26,CUST-138,Desk Lamp,Office,Highlands,2,74.07,42.2
+ORD-10817,2026-01-30,CUST-351,Antivirus 1Y,Software,North,5,191.13,39.14
+ORD-10818,2026-11-15,CUST-170,Laptop Pro 14,Electronics,North,1,1496.11,1119.65
+ORD-10819,2025-08-29,CUST-242,Wireless Mouse,Electronics,Highlands,3,81.78,44.45
+ORD-10820,2025-06-13,CUST-240,Gel Pen Box,Office,Highlands,1,3.67,1.69
+ORD-10821,2025-10-20,CUST-237,Printer Paper A4,Office,North,5,28.8,13.72
+ORD-10822,2026-05-30,CUST-353,Laptop Pro 14,Electronics,Central,3,3415.73,2713.37
+ORD-10823,2025-02-11,CUST-264,Printer Paper A4,Office,South,3,16.75,8.52
+ORD-10824,2026-09-01,CUST-293,Antivirus 1Y,Software,North,3,128.82,27.03
+ORD-10825,2026-06-05,CUST-359,Desk Lamp,Office,Mekong Delta,3,112.4,66.69
+ORD-10826,2026-07-14,CUST-373,Standing Desk,Furniture,North,5,2238.84,1457.42
+ORD-10827,2026-08-11,CUST-289,Gel Pen Box,Office,Mekong Delta,4,15.78,7.31
+ORD-10828,2026-02-24,CUST-100,Antivirus 1Y,Software,North,5,208.38,43.49
+ORD-10829,2026-09-18,CUST-264,Desk Lamp,Office,Central,2,71.03,39.83
+ORD-10830,2025-06-01,CUST-102,Desk Lamp,Office,Mekong Delta,5,182.87,105.44
+ORD-10831,2025-05-26,CUST-011,Desk Lamp,Office,Mekong Delta,4,131.29,76.23
+ORD-10832,2025-03-19,CUST-287,Laptop Pro 14,Electronics,Mekong Delta,1,1140.04,872.3
+ORD-10833,2025-05-19,CUST-298,Antivirus 1Y,Software,Central,3,110.04,21.9
+ORD-10834,2026-03-12,CUST-186,Wireless Mouse,Electronics,Central,4,96.88,52.1
+ORD-10835,2026-10-03,CUST-061,4K Monitor,Electronics,Mekong Delta,1,354.55,250.86
+ORD-10836,2025-08-05,CUST-100,Standing Desk,Furniture,Central,1,410.26,267.0
+ORD-10837,2025-08-21,CUST-117,Desk Lamp,Office,Highlands,2,72.27,43.76
+ORD-10838,2025-10-04,CUST-272,Office Chair,Furniture,Central,5,1116.74,669.46
+ORD-10839,2026-05-02,CUST-323,Desk Lamp,Office,Highlands,3,96.14,58.34
+ORD-10840,2025-12-06,CUST-334,Gel Pen Box,Office,Central,1,5.43,2.45
+ORD-10841,2026-10-03,CUST-211,4K Monitor,Electronics,North,4,1659.91,1177.09
+ORD-10842,2025-01-10,CUST-089,Gel Pen Box,Office,North,4,15.44,6.71
+ORD-10843,2026-01-24,CUST-218,Laptop Pro 14,Electronics,Highlands,1,1236.74,991.51
+ORD-10844,2025-01-11,CUST-110,Gel Pen Box,Office,South,3,10.84,4.79
+ORD-10845,2025-05-03,CUST-021,4K Monitor,Electronics,North,3,1030.59,754.35
+ORD-10846,2026-03-02,CUST-374,Desk Lamp,Office,Mekong Delta,4,148.35,82.92
+ORD-10847,2026-01-25,CUST-288,Printer Paper A4,Office,Central,5,27.37,13.53
+ORD-10848,2025-02-24,CUST-112,Office Suite 1Y,Software,Mekong Delta,3,308.04,79.08
+ORD-10849,2026-03-10,CUST-223,Antivirus 1Y,Software,North,3,120.92,24.72
+ORD-10850,2025-07-17,CUST-109,Office Chair,Furniture,Mekong Delta,3,608.31,369.53
+ORD-10851,2025-11-25,CUST-313,Office Suite 1Y,Software,Central,4,506.97,126.36
+ORD-10852,2025-02-24,CUST-176,4K Monitor,Electronics,Mekong Delta,2,788.21,584.25
+ORD-10853,2025-07-15,CUST-345,Laptop Pro 14,Electronics,Highlands,3,3731.44,2954.95
+ORD-10854,2025-01-30,CUST-383,Laptop Pro 14,Electronics,South,4,4808.01,3827.3
+ORD-10855,2025-06-13,CUST-212,Desk Lamp,Office,Central,3,100.45,56.97
+ORD-10856,2026-08-07,CUST-156,Office Suite 1Y,Software,South,2,202.11,52.07
+ORD-10857,2025-10-29,CUST-174,4K Monitor,Electronics,North,1,395.67,284.03
+ORD-10858,2026-09-05,CUST-270,Antivirus 1Y,Software,South,1,38.75,7.61
+ORD-10859,2026-01-25,CUST-066,Office Suite 1Y,Software,Highlands,2,188.39,46.94
+ORD-10860,2026-08-05,CUST-082,Wireless Mouse,Electronics,Mekong Delta,2,46.12,26.63
+ORD-10861,2025-10-12,CUST-063,Wireless Mouse,Electronics,Mekong Delta,4,90.04,47.14
+ORD-10862,2025-09-04,CUST-287,Antivirus 1Y,Software,Central,3,129.95,25.9
+ORD-10863,2026-11-04,CUST-231,Desk Lamp,Office,Mekong Delta,2,79.44,47.69
+ORD-10864,2025-10-18,CUST-102,Antivirus 1Y,Software,Mekong Delta,5,185.7,37.2
+ORD-10865,2025-12-27,CUST-379,Gel Pen Box,Office,Highlands,4,21.7,9.58
+ORD-10866,2026-08-25,CUST-054,Laptop Pro 14,Electronics,Central,3,3378.47,2716.97
+ORD-10867,2026-05-02,CUST-042,Wireless Mouse,Electronics,South,4,100.61,56.27
+ORD-10868,2025-11-13,CUST-352,Laptop Pro 14,Electronics,Highlands,5,7570.52,5911.68
+ORD-10869,2025-11-24,CUST-114,Antivirus 1Y,Software, North ,1,53.65,10.62
+ORD-10870,2025-10-06,CUST-207,Wireless Mouse,Electronics,South,2,50.45,27.55
+ORD-10871,2025-05-31,CUST-070,Gel Pen Box,Office,South,3,12.88,6.04
+ORD-10872,2025-08-06,CUST-224,Laptop Pro 14,Electronics,Highlands,2,2417.58,1817.61
+ORD-10873,2026-09-20,CUST-316,Antivirus 1Y,Software,Central,1,40.25,8.06
+ORD-10874,2026-02-23,CUST-199,Desk Lamp,Office,Central,1,33.34,19.63
+ORD-10875,2025-12-10,CUST-144,Office Chair,Furniture,North,3,723.43,420.41
+ORD-10876,2025-08-12,CUST-243,Antivirus 1Y,Software,South,1,37.42,7.27
+ORD-10877,2025-03-04,CUST-342,Antivirus 1Y,Software,South,4,172.02,34.15
+ORD-10878,2026-03-12,CUST-377,Office Chair,Furniture,North,5,1095.13,663.21
+ORD-10879,2026-11-14,CUST-267,Laptop Pro 14,Electronics,North,2,3268.15,2522.64
+ORD-10880,2025-12-31,CUST-052,Office Chair,Furniture,Mekong Delta,2,545.45,322.19
+ORD-10881,2025-03-04,CUST-265,4K Monitor,Electronics,North,2,759.69,543.26
+ORD-10882,2026-03-11,CUST-381,Laptop Pro 14,Electronics,Mekong Delta,1,1114.8,843.2
+ORD-10883,2025-02-22,CUST-363,Printer Paper A4,Office,North,3,16.93,8.16
+ORD-10884,2026-10-30,CUST-261,Gel Pen Box,Office,Central,3,11.01,4.99
+ORD-10885,2025-06-11,CUST-088,Standing Desk,Furniture,North,2,876.97,554.08
+ORD-10886,2025-02-13,CUST-396,Wireless Mouse,Electronics,Mekong Delta,3,82.44,44.99
+ORD-10887,2025-02-25,CUST-003,Office Suite 1Y,Software,South,4,382.03,90.87
+ORD-10888,2026-08-08,CUST-181,Gel Pen Box,Office,North,1,3.87,1.78
+ORD-10889,2025-09-04,CUST-165,Wireless Mouse,Electronics,South,2,53.52,29.55
+ORD-10890,2025-02-15,CUST-198,Printer Paper A4,Office,Central,1,5.58,2.82
+ORD-10891,2025-07-02,CUST-076,Wireless Mouse,Electronics,Mekong Delta,2,46.72,24.52
+ORD-10892,2025-06-24,CUST-219,Standing Desk,Furniture,Mekong Delta,3,1282.66,799.36
+ORD-10893,2026-05-13,CUST-392,Standing Desk,Furniture,North,2,849.91,542.21
+ORD-10894,2026-05-21,CUST-318,Standing Desk,Furniture,Central,5,2451.1,1619.17
+ORD-10895,2025-11-28,CUST-156,Gel Pen Box,Office,Central,4,21.62,9.59
+ORD-10896,2025-05-26,CUST-218,Desk Lamp,Office,North,4,,73.69
+ORD-10897,2026-08-08,CUST-017,Office Chair,Furniture,Mekong Delta,5,1024.56,611.19
+ORD-10898,2026-04-25,CUST-054,Printer Paper A4,Office,Highlands,4,26.04,12.71
+ORD-10899,2025-06-16,CUST-134,Standing Desk,Furniture,South,4,1715.43,1139.28
+ORD-10900,2025-05-05,CUST-267,Standing Desk,Furniture,Central,-1,2271.22,1524.74
+ORD-10901,2026-08-10,CUST-124,Standing Desk,Furniture,Mekong Delta,2,862.75,554.91
+ORD-10902,2025-12-02,CUST-386,Standing Desk,Furniture,Highlands,5,2927.06,1918.98
+ORD-10903,2025-03-23,CUST-263,Wireless Mouse,Electronics,South,2,52.89,29.66
+ORD-10904,2026-09-01,CUST-073,Antivirus 1Y,Software,Central,5,195.71,38.83
+ORD-10905,2025-05-01,CUST-325,Gel Pen Box,Office,Central,5,18.12,8.28
+ORD-10906,2025-02-10,CUST-063,Standing Desk,Furniture,North,3,1336.69,849.23
+ORD-10907,2026-05-19,CUST-187,Office Chair,Furniture,Central,2,404.01,252.67
+ORD-10908,2025-01-16,CUST-247,4K Monitor,Electronics,Highlands,3,1042.7,720.79
+ORD-10909,2026-06-12,CUST-175,Wireless Mouse,Electronics,North,4,106.72,57.05
+ORD-10910,2025-05-28,CUST-236,4K Monitor,Electronics,South,2,778.51,583.24
+ORD-10911,2025-07-23,CUST-176,Gel Pen Box,Office,Central,3,12.38,5.46
+ORD-10912,2026-04-11,CUST-039,Office Chair,Furniture,North,5,1094.52,683.99
+ORD-10913,2025-12-24,CUST-247,Desk Lamp,Office,Mekong Delta,3,126.57,75.4
+ORD-10914,2025-08-23,CUST-307,Gel Pen Box,Office,Mekong Delta,3,11.44,5.34
+ORD-10915,2025-08-08,CUST-280,Printer Paper A4,Office,Mekong Delta,5,29.9,15.4
+ORD-10916,2025-10-07,CUST-154,Printer Paper A4,Office,Highlands,5,32.98,16.52
+ORD-10917,2025-11-27,CUST-207,Wireless Mouse,Electronics,Mekong Delta,5,165.58,93.17
+ORD-10918,2025-02-04,CUST-171,Desk Lamp,Office,North,4,140.29,77.47
+ORD-10919,2025-12-14,CUST-303,Printer Paper A4,Office,Highlands,1,8.03,4.13
+ORD-10920,2025-01-01,CUST-212,Gel Pen Box,Office,North,2,7.25,3.25
+ORD-10921,2025-06-26,CUST-040,Office Chair,Furniture,Highlands,3,570.94,340.34
+ORD-10922,2026-11-12,CUST-100,Laptop Pro 14,Electronics,South,3,4534.05,3527.36
+ORD-10923,2026-02-05,CUST-164,Standing Desk,Furniture,Mekong Delta,4,1622.28,1009.25
+ORD-10924,2025-06-09,CUST-083,Gel Pen Box,Office,Highlands,3,12.06,5.62
+ORD-10925,2025-10-01,CUST-013,4K Monitor,Electronics,South,2,781.09,535.36
+ORD-10926,2025-10-03,CUST-215,Office Suite 1Y,Software,Mekong Delta,3,294.6,75.17
+ORD-10927,2026-11-19,CUST-285,Office Suite 1Y,Software,Highlands,2,237.36,59.67
+ORD-10928,2026-01-20,CUST-394,Office Chair,Furniture,Highlands,4,865.87,531.25
+ORD-10929,2025-03-29,CUST-139,Antivirus 1Y,Software,Central,4,166.38,34.67
+ORD-10930,2026-03-27,CUST-042,Office Suite 1Y,Software,North,5,458.76,114.61
+ORD-10931,2025-02-25,CUST-397,Laptop Pro 14,Electronics,Central,2,2507.37,2021.44
+ORD-10932,2026-11-16,CUST-208,Office Suite 1Y,Software,North,2,228.57,55.29
+ORD-10933,2025-03-12,CUST-029,Antivirus 1Y,Software,Mekong Delta,5,188.2,36.16
+ORD-10934,2025-01-20,CUST-298,Laptop Pro 14,Electronics,South,4,5041.04,3759.64
+ORD-10935,2025-11-06,CUST-305,Wireless Mouse,Electronics,Highlands,3,88.17,47.8
+ORD-10936,2025-06-29,CUST-046,Laptop Pro 14,Electronics,North,3,3648.64,2896.88
+ORD-10937,2025-02-19,CUST-103,Wireless Mouse,Electronics,Highlands,2,54.76,29.16
+ORD-10938,2026-05-31,CUST-134,Office Chair,Furniture,Mekong Delta,1,195.42,121.62
+ORD-10939,2026-02-21,CUST-385,4K Monitor,Electronics,Central,4,1421.64,998.58
+ORD-10940,2026-04-22,CUST-014,Desk Lamp,Office,South,5,183.13,101.62
+ORD-10941,2025-04-29,CUST-322,Desk Lamp,Office,Mekong Delta,3,102.57,59.71
+ORD-10942,2026-03-15,CUST-313,Gel Pen Box,Office,North,4,17.05,7.68
+ORD-10943,2026-05-11,CUST-183,Standing Desk,Furniture,Mekong Delta,3,1286.1,795.9
+ORD-10944,2026-02-20,CUST-320,Office Suite 1Y,Software,South,1,95.84,23.21
+ORD-10945,2026-01-02,CUST-270,Wireless Mouse,Electronics,North,-1,80.19,42.03
+ORD-10946,unknown,CUST-382,Printer Paper A4,Office,Central,3,21.51,11.17
+ORD-10947,2025-07-15,CUST-371,Office Suite 1Y,Software,Highlands,3,315.83,79.05
+ORD-10948,2025-12-10,CUST-326,Office Chair,Furniture,North,3,833.66,525.12
+ORD-10949,2025-11-27,CUST-280,Desk Lamp,Office, North ,3,139.31,78.47
+ORD-10950,2025-12-17,CUST-162,Antivirus 1Y,Software,Mekong Delta,1,53.57,10.93
+ORD-10951,2025-01-06,CUST-052,4K Monitor,Electronics,Highlands,5,1845.04,1279.24
+ORD-10952,2026-10-07,CUST-063,Laptop Pro 14,Electronics,Mekong Delta,5,6491.75,5313.85
+ORD-10953,2026-02-22,CUST-104,4K Monitor,Electronics,North,5,1742.05,1200.96
+ORD-10954,2025-12-24,CUST-324,Desk Lamp,Office,South,3,128.7,75.31
+ORD-10955,2026-01-03,CUST-328,Standing Desk,Furniture,Central,5,2334.63,1549.96
+ORD-10956,2025-08-08,CUST-140,Wireless Mouse,Electronics,South,5,112.81,62.38
+ORD-10957,2025-08-26,CUST-006,Wireless Mouse,Electronics,Highlands,1,27.2,14.99
+ORD-10958,2025-06-10,CUST-104,Antivirus 1Y,Software,South,4,170.23,34.45
+ORD-10959,2026-10-07,CUST-009,Laptop Pro 14,Electronics,Mekong Delta,3,3807.26,2939.06
+ORD-10960,2026-09-18,CUST-220,Printer Paper A4,Office,Highlands,5,30.71,14.9
+ORD-10961,2026-01-16,CUST-008,Laptop Pro 14,Electronics,Highlands,5,5470.56,4412.14
+ORD-10962,2026-10-12,CUST-041,4K Monitor,Electronics,South,5,2067.09,1484.44
+ORD-10963,2026-08-03,CUST-104,Laptop Pro 14,Electronics,North,1,1096.87,814.92
+ORD-10964,2026-02-07,CUST-324,Desk Lamp,Office,North,3,97.18,56.75
+ORD-10965,2025-06-11,CUST-138,Wireless Mouse,Electronics,Mekong Delta,1,26.15,14.77
+ORD-10966,2026-05-18,CUST-208,Standing Desk,Furniture,Central,5,2399.54,1492.38
+ORD-10967,2026-03-29,CUST-197,Wireless Mouse,Electronics,Mekong Delta,4,91.04,51.03
+ORD-10968,2025-12-23,CUST-126,Antivirus 1Y,Software,Highlands,5,,48.58
+ORD-10969,2026-01-09,CUST-356,Desk Lamp,Office,Mekong Delta,4,144.47,85.84
+ORD-10970,2025-09-24,CUST-190,Printer Paper A4,Office,Central,1,6.11,3.03
+ORD-10971,2025-07-15,CUST-163,Wireless Mouse,Electronics,Central,1,23.09,12.27
+ORD-10972,2025-05-26,CUST-068,Office Suite 1Y,Software,Highlands,3,310.28,80.64
+ORD-10973,2025-01-19,CUST-310,Wireless Mouse,Electronics,South,2,50.22,26.86
+ORD-10974,2025-03-14,CUST-336,4K Monitor,Electronics,Central,3,1234.68,858.23
+ORD-10975,2026-05-12,CUST-215,Office Chair,Furniture,South,5,1067.22,657.0
+ORD-10976,2025-06-20,CUST-261,4K Monitor,Electronics, North ,3,1107.93,772.21
+ORD-10977,2026-06-06,CUST-339,Standing Desk,Furniture,Highlands,3,1257.39,841.66
+ORD-10978,2025-12-18,CUST-008,Desk Lamp,Office,Highlands,4,167.06,97.82
+ORD-10979,2026-09-27,CUST-149,Standing Desk,Furniture,Mekong Delta,3,,826.87
+ORD-10980,2026-03-23,CUST-021,Standing Desk,Furniture,South,2,943.65,598.47
+ORD-10981,2026-06-19,CUST-375,Wireless Mouse,Electronics,North,5,125.87,65.78
+ORD-10982,2025-07-18,CUST-122,Gel Pen Box,Office,Central,3,11.23,4.92
+ORD-10983,2026-02-13,CUST-217,Gel Pen Box,Office,North,2,7.81,3.39
+ORD-10984,2025-07-17,CUST-012,Wireless Mouse,Electronics,Mekong Delta,2,48.08,27.32
+ORD-10985,2025-09-14,CUST-003,Office Suite 1Y,Software,Central,1,100.5,25.95
+ORD-10986,2025-08-02,CUST-119,Office Chair,Furniture,Central,2,403.35,237.53
+ORD-10987,2026-08-29,CUST-225,Laptop Pro 14,Electronics,North,1,1298.88,1008.88
+ORD-10988,2025-12-08,CUST-196,Gel Pen Box,Office,Highlands,2,10.11,4.71
+ORD-10989,2026-11-03,CUST-359,Laptop Pro 14,Electronics,Highlands,3,4638.06,3627.81
+ORD-10990,2026-04-15,CUST-060,4K Monitor,Electronics,South,2,772.78,574.46
+ORD-10991,2025-10-18,CUST-143,Laptop Pro 14,Electronics,South,4,4718.16,3852.89
+ORD-10992,2026-08-20,CUST-061,Gel Pen Box,Office,South,1,3.73,1.76
+ORD-10993,2025-06-12,CUST-369,Gel Pen Box,Office,South,5,21.62,9.87
+ORD-10994,2026-10-09,CUST-198,Laptop Pro 14,Electronics,South,1,1237.1,939.64
+ORD-10995,2026-07-26,CUST-179,Printer Paper A4,Office,Central,4,26.26,13.31
+ORD-10996,2026-05-07,CUST-097,Antivirus 1Y,Software,Highlands,4,171.66,35.28
+ORD-10997,2025-03-19,CUST-306,4K Monitor,Electronics,Central,1,363.92,262.68
+ORD-10998,2025-05-27,CUST-398,Antivirus 1Y,Software,North,5,184.29,36.33
+ORD-10999,2025-11-27,CUST-088,4K Monitor,Electronics,Mekong Delta,5,2372.11,1754.13
+ORD-11000,2026-04-10,CUST-182,Standing Desk,Furniture,Highlands,1,460.63,288.35
+ORD-11001,2025-10-02,CUST-344,Standing Desk,Furniture,North,3,1326.15,884.09
+ORD-11002,2026-06-03,CUST-236,Wireless Mouse,Electronics,Mekong Delta,2,50.16,26.55
+ORD-11003,2025-03-20,CUST-258,Antivirus 1Y,Software,Central,3,115.21,22.58
+ORD-11004,2026-11-08,CUST-098,Gel Pen Box,Office,Central,4,18.34,8.48
+ORD-11005,2026-08-10,CUST-013,Standing Desk,Furniture,Central,5,2355.01,1565.07
+ORD-11006,2026-08-03,CUST-094,Office Suite 1Y,Software,Highlands,4,400.02,98.18
+ORD-11007,2026-03-28,CUST-201,Desk Lamp,Office,Central,4,139.48,77.58
+ORD-11008,2025-10-17,CUST-346,Laptop Pro 14,Electronics,North,4,4455.77,3318.64
+ORD-11009,2025-01-21,CUST-273,Office Chair,Furniture,Central,1,230.57,136.34
+ORD-11010,2026-05-02,CUST-392,Printer Paper A4,Office,North,2,11.41,5.58
+ORD-11011,2025-02-18,CUST-094,Desk Lamp,Office,North,2,72.57,42.83
+ORD-11012,2025-04-17,CUST-298,Office Chair,Furniture,Central,2,442.66,252.97
+ORD-11013,2026-05-01,CUST-399,Desk Lamp,Office,South,2,76.86,43.57
+ORD-11014,2025-03-10,CUST-064,Antivirus 1Y,Software,Mekong Delta,5,206.42,39.37
+ORD-11015,2026-01-18,CUST-200,Desk Lamp,Office,South,4,142.12,85.53
+ORD-11016,2026-05-01,CUST-146,Antivirus 1Y,Software,Mekong Delta,1,42.79,8.83
+ORD-11017,2025-02-24,CUST-236,Wireless Mouse,Electronics,North,5,124.73,69.82
+ORD-11018,2026-10-15,CUST-340,Gel Pen Box,Office,Highlands,4,17.54,8.11
+ORD-11019,2025-12-15,CUST-029,Gel Pen Box,Office,Highlands,1,5.41,2.53
+ORD-11020,2026-08-25,CUST-199,Antivirus 1Y,Software,North,2,83.68,16.25
+ORD-11021,2026-11-06,CUST-086,4K Monitor,Electronics,North,1,468.79,331.84
+ORD-11022,2025-11-10,CUST-249,Laptop Pro 14,Electronics,Highlands,2,3253.81,2576.47
+ORD-11023,2026-04-28,CUST-375,Office Suite 1Y,Software,Mekong Delta,2,190.94,46.39
+ORD-11024,2025-03-14,CUST-389,Desk Lamp,Office,Central,1,37.55,22.16
+ORD-11025,2025-11-19,CUST-221,Office Chair,Furniture,South,4,1012.86,585.6
+ORD-11026,2026-01-20,CUST-179,Standing Desk,Furniture,South,3,1353.29,918.22
+ORD-11027,2026-03-17,CUST-203,4K Monitor,Electronics,North,4,1641.48,1196.38
+ORD-11028,2026-08-24,CUST-133,4K Monitor,Electronics,North,5,1784.15,1255.42
+ORD-11029,2025-11-05,CUST-213,4K Monitor,Electronics, Highlands ,1,458.47,335.0
+ORD-11030,2026-08-12,CUST-136,Office Suite 1Y,Software,North,1,102.76,24.97
+ORD-11031,2025-05-19,CUST-007,Wireless Mouse,Electronics,Central,3,67.51,35.42
+ORD-11032,2026-01-30,CUST-397,Office Chair,Furniture,North,2,455.15,267.9
+ORD-11033,2025-11-16,CUST-220,4K Monitor,Electronics,Mekong Delta,5,2538.6,1759.48
+ORD-11034,2026-04-03,CUST-167,Gel Pen Box,Office,Central,1,4.3,1.86
+ORD-11035,2026-02-01,CUST-116,Antivirus 1Y,Software,Highlands,5,186.23,38.8
+ORD-11036,2025-04-23,CUST-034,Standing Desk,Furniture,North,3,1371.4,919.12
+ORD-11037,2025-08-23,CUST-277,Standing Desk,Furniture,South,5,2418.7,1518.31
+ORD-11038,2026-11-16,,Standing Desk,Furniture,North,2,1075.78,674.24
+ORD-11039,2025-03-18,CUST-281,Gel Pen Box,Office,North,1,3.71,1.73
+ORD-11040,2026-10-11,CUST-019,Desk Lamp,Office,South,5,184.1,112.08
+ORD-11041,2025-08-29,,Desk Lamp,Office,Central,2,67.0,40.25
+ORD-11042,2025-01-04,CUST-189,Desk Lamp,Office,Central,4,132.85,79.78
+ORD-11043,2025-10-03,CUST-168,Desk Lamp,Office,Central,3,108.54,62.82
+ORD-11044,2026-09-06,CUST-310,4K Monitor,Electronics,Mekong Delta,3,1248.87,885.01
+ORD-11045,2025-09-15,CUST-337,Standing Desk,Furniture,South,5,2085.25,1299.36
+ORD-11046,2025-10-30,CUST-067,Printer Paper A4,Office,Central,3,17.45,8.5
+ORD-11047,2026-02-27,CUST-176,Desk Lamp,Office,Central,2,75.62,42.52
+ORD-11048,2025-10-18,CUST-236,Antivirus 1Y,Software,South,2,80.11,15.94
+ORD-11049,2026-01-10,CUST-386,Wireless Mouse,Electronics,Highlands,1,23.84,12.55
+ORD-11050,2026-05-05,CUST-321,Desk Lamp,Office,North,2,66.63,38.3
+ORD-11051,2025-08-07,CUST-050,Gel Pen Box,Office,South,1,4.33,1.9
+ORD-11052,2025-09-20,CUST-298,Antivirus 1Y,Software,North,5,207.27,39.93
+ORD-11053,2026-03-17,CUST-008,Laptop Pro 14,Electronics,South,2,2260.53,1812.43
+ORD-11054,2026-01-16,CUST-029,Office Chair,Furniture,Central,2,381.06,231.31
+ORD-11055,2026-08-23,CUST-368,Standing Desk,Furniture,North,2,829.94,541.07
+ORD-11056,2025-05-15,CUST-193,Laptop Pro 14,Electronics,South,2,2603.58,2013.56
+ORD-11057,2026-11-14,CUST-366,Printer Paper A4,Office,Mekong Delta,4,27.39,13.7
+ORD-11058,2025-11-29,CUST-368,Antivirus 1Y,Software,North,3,150.22,29.36
+ORD-11059,2026-03-31,CUST-295,Standing Desk,Furniture,South,3,1368.8,908.35
+ORD-11060,2025-06-29,CUST-159,Laptop Pro 14,Electronics,North,4,4324.22,3206.29
+ORD-11061,2025-02-21,CUST-187,Standing Desk,Furniture,North,4,1775.02,1127.88
+ORD-11062,2026-01-16,CUST-124,Desk Lamp,Office,Mekong Delta,4,153.93,90.04
+ORD-11063,2026-10-30,CUST-065,Office Suite 1Y,Software,South,2,212.57,54.47
+ORD-11064,2025-04-05,CUST-274,Office Chair,Furniture,Mekong Delta,1,209.63,122.94
+ORD-11065,2026-10-22,CUST-094,Laptop Pro 14,Electronics,North,5,5779.0,4366.77
+ORD-11066,2026-04-14,CUST-337,Standing Desk,Furniture,Central,3,1419.66,895.9
+ORD-11067,2025-02-01,CUST-189,Standing Desk,Furniture,Mekong Delta,3,1339.91,890.95
+ORD-11068,2026-05-19,CUST-238,Laptop Pro 14,Electronics,Central,3,3554.1,2777.05
+ORD-11069,2026-04-15,CUST-155,Printer Paper A4,Office,Mekong Delta,2,12.02,5.97
+ORD-11070,2025-06-02,CUST-095,Laptop Pro 14,Electronics,Mekong Delta,1,1200.15,941.02
+ORD-11071,2026-05-09,CUST-189,Printer Paper A4,Office,Highlands,2,11.46,5.85
+ORD-11072,2025-07-23,CUST-161,Office Suite 1Y,Software,Mekong Delta,3,277.93,71.48
+ORD-11073,2026-09-20,CUST-040,Standing Desk,Furniture,South,4,1833.7,1213.63
+ORD-11074,2025-05-02,CUST-133,Gel Pen Box,Office,Mekong Delta,4,17.04,7.29
+ORD-11075,2025-03-26,CUST-007,Laptop Pro 14,Electronics,Mekong Delta,5,5587.21,4325.33
+ORD-11076,2026-04-22,CUST-172,Gel Pen Box,Office,North,2,7.83,3.4
+ORD-11077,2026-03-29,CUST-299,Office Chair,Furniture,Highlands,1,194.74,113.36
+ORD-11078,2025-02-21,CUST-322,Office Chair,Furniture,Mekong Delta,4,777.05,487.19
+ORD-11079,2025-11-16,CUST-245,Laptop Pro 14,Electronics,North,3,4617.21,3521.73
+ORD-11080,2025-03-27,CUST-354,Antivirus 1Y,Software,Mekong Delta,3,114.51,23.27
+ORD-11081,2025-03-21,CUST-159,Desk Lamp,Office,South,5,167.77,96.75
+ORD-11082,2025-08-30,CUST-173,Office Suite 1Y,Software,Central,4,375.77,94.74
+ORD-11083,2025-12-25,CUST-317,Gel Pen Box,Office,South,4,20.22,9.26
+ORD-11084,2026-09-06,CUST-146,Office Chair,Furniture,Mekong Delta,2,390.58,236.75
+ORD-11085,2025-08-23,CUST-051,Printer Paper A4,Office,Mekong Delta,2,12.86,6.18
+ORD-11086,2026-08-05,CUST-158,Wireless Mouse,Electronics,South,4,109.99,59.17
+ORD-11087,2025-11-02,CUST-271,4K Monitor,Electronics,Highlands,3,1359.08,976.67
+ORD-11088,2026-11-13,CUST-203,Laptop Pro 14,Electronics,Highlands,2,3233.27,2521.66
+ORD-11089,2025-07-19,CUST-353,Desk Lamp,Office,Mekong Delta,4,131.04,77.6
+ORD-11090,2025-08-23,CUST-351,Office Suite 1Y,Software,South,3,,66.69
+ORD-11091,2025-03-25,CUST-016,Gel Pen Box,Office,South,4,15.89,7.47
+ORD-11092,2025-02-14,CUST-326,Antivirus 1Y,Software,North,2,83.98,17.5
+ORD-11093,2025-10-09,CUST-263,Gel Pen Box,Office,North,1,3.91,1.72
+ORD-11094,2026-04-02,CUST-190,Printer Paper A4,Office,Mekong Delta,5,29.05,14.5
+ORD-11095,2026-05-10,CUST-212,4K Monitor,Electronics,Highlands,2,727.58,530.66
+ORD-11096,2025-07-05,CUST-101,Gel Pen Box,Office, Highlands ,4,16.42,7.29
+ORD-11097,2026-05-15,CUST-211,Wireless Mouse,Electronics,North,5,128.29,73.09
+ORD-11098,2025-06-19,CUST-238,Office Chair,Furniture,Mekong Delta,1,230.32,142.35
+ORD-11099,2026-02-15,CUST-320,Printer Paper A4,Office,Highlands,1,6.34,3.23
+ORD-11100,2025-07-16,CUST-296,Printer Paper A4,Office,Mekong Delta,2,11.37,5.53
+ORD-11101,2025-06-13,CUST-208,Office Suite 1Y,Software,South,5,530.51,130.78
+ORD-11102,2025-06-03,CUST-064,Gel Pen Box,Office,North,4,14.91,6.54
+ORD-11103,2025-06-12,CUST-005,Standing Desk,Furniture,South,2,811.66,517.99
+ORD-11104,2026-03-03,CUST-248,Printer Paper A4,Office,Mekong Delta,1,6.15,3.02
+ORD-11105,2026-08-26,CUST-164,Laptop Pro 14,Electronics,Central,4,4878.88,3792.25
+ORD-11106,2026-06-14,CUST-324,Printer Paper A4,Office,North,2,12.99,6.32
+ORD-11107,2025-08-03,CUST-098,Office Suite 1Y,Software,South,4,369.12,90.74
+ORD-11108,2026-01-18,CUST-076,Gel Pen Box,Office,South,4,17.34,7.42
+ORD-11109,2026-08-13,CUST-196,Wireless Mouse,Electronics,South,2,52.04,28.9
+ORD-11110,2026-09-25,CUST-068,Office Chair,Furniture,Mekong Delta,2,417.58,253.44
+ORD-11111,2025-05-31,CUST-105,Office Chair,Furniture,Highlands,2,433.69,251.54
+ORD-11112,2026-03-28,CUST-176,Office Suite 1Y,Software,Highlands,1,104.43,26.63
+ORD-11113,2025-10-05,CUST-245,Gel Pen Box,Office,Central,5,18.94,8.27
+ORD-11114,2026-06-05,CUST-079,Office Suite 1Y,Software,Mekong Delta,4,379.47,94.74
+ORD-11115,2026-02-19,CUST-238,Printer Paper A4,Office,Mekong Delta,3,17.77,9.19
+ORD-11116,2025-11-19,CUST-252,Printer Paper A4,Office,South,5,38.51,19.13
+ORD-11117,2025-08-11,CUST-207,Gel Pen Box,Office,North,3,12.22,5.23
+ORD-11118,2025-02-16,CUST-019,Antivirus 1Y,Software,South,5,200.99,38.98
+ORD-11119,2026-09-11,CUST-225,Gel Pen Box,Office,Mekong Delta,2,7.5,3.46
+ORD-11120,2025-05-31,CUST-061,Wireless Mouse,Electronics,Central,2,48.16,25.81
+ORD-11121,2026-11-21,CUST-324,Office Chair,Furniture,Mekong Delta,1,248.31,143.91
+ORD-11122,2026-07-11,CUST-090,Gel Pen Box,Office,Central,5,19.69,8.52
+ORD-11123,2026-07-18,CUST-023,Printer Paper A4,Office,Central,3,17.19,8.64
+ORD-11124,2025-12-17,CUST-023,Office Suite 1Y,Software,Highlands,4,462.19,113.26
+ORD-11125,2025-04-10,CUST-114,Wireless Mouse,Electronics,Central,3,81.33,45.28
+ORD-11126,2025-09-24,CUST-111,Laptop Pro 14,Electronics,South,2,2401.53,1843.91
+ORD-11127,2025-11-09,CUST-239,4K Monitor,Electronics,Mekong Delta,2,951.09,665.84
+ORD-11128,2025-11-24,CUST-060,Office Chair,Furniture,Mekong Delta,3,763.87,443.4
+ORD-11129,2026-02-06,CUST-144,Desk Lamp,Office,North,3,103.25,62.48
+ORD-11130,2025-12-24,CUST-313,Laptop Pro 14,Electronics,Highlands,3,4424.68,3378.94
+ORD-11131,2025-10-12,CUST-334,Office Suite 1Y,Software,South,5,520.63,128.39
+ORD-11132,2025-01-16,CUST-222,Wireless Mouse,Electronics,Mekong Delta,5,129.73,73.69
+ORD-11133,2026-08-18,CUST-327,Gel Pen Box,Office,South,5,20.25,8.68
+ORD-11134,2026-05-28,CUST-330,Antivirus 1Y,Software,Mekong Delta,4,158.42,31.01
+ORD-11135,2025-12-18,CUST-140,Wireless Mouse,Electronics,North,3,100.06,55.65
+ORD-11136,2025-08-23,CUST-374,Desk Lamp,Office,North,4,129.27,75.74
+ORD-11137,2026-06-14,CUST-163,Office Suite 1Y,Software,Central,5,450.82,114.09
+ORD-11138,2025-03-15,CUST-173,Printer Paper A4,Office,Highlands,2,12.13,5.79
+ORD-11139,2025-10-31,CUST-312,Printer Paper A4,Office,Mekong Delta,4,22.63,11.85
+ORD-11140,2026-10-04,CUST-070,Wireless Mouse,Electronics,South,2,47.2,26.93
+ORD-11141,2025-12-12,CUST-094,Standing Desk,Furniture,North,5,2562.41,1620.16
+ORD-11142,2026-05-08,CUST-248,Office Chair,Furniture,Central,5,1063.22,665.33
+ORD-11143,2025-08-17,CUST-032,Office Chair,Furniture,Mekong Delta,2,448.14,268.44
+ORD-11144,2026-06-16,CUST-111,Printer Paper A4,Office,North,5,30.95,15.43
+ORD-11145,2025-05-30,CUST-142,Laptop Pro 14,Electronics,North,4,4380.25,3356.72
+ORD-11146,2025-08-01,CUST-182,Printer Paper A4,Office,Mekong Delta,3,17.29,9.02
+ORD-11147,2025-03-28,CUST-245,Office Suite 1Y,Software,Highlands,3,291.96,74.69
+ORD-11148,2025-07-25,CUST-298,Printer Paper A4,Office,Mekong Delta,2,11.1,5.67
+ORD-11149,2026-03-08,CUST-377,Office Chair,Furniture,North,5,1120.81,650.59
+ORD-11150,2025-06-20,CUST-077,Antivirus 1Y,Software,North,1,36.03,7.23
+ORD-11151,2026-03-30,CUST-235,Printer Paper A4,Office,North,3,17.59,8.95
+ORD-11152,2025-03-27,CUST-346,Office Chair,Furniture,Highlands,1,189.95,118.47
+ORD-11153,2026-01-31,CUST-083,Printer Paper A4,Office,Highlands,2,12.26,5.9
+ORD-11154,2025-03-24,CUST-352,Wireless Mouse,Electronics,Highlands,4,109.48,59.28
+ORD-11155,2026-06-04,CUST-397,Standing Desk,Furniture,South,4,1815.43,1141.34
+ORD-11156,2025-07-25,CUST-184,Antivirus 1Y,Software,Highlands,1,37.36,7.14
+ORD-11157,2026-10-04,CUST-297,Laptop Pro 14,Electronics,North,2,2195.02,1703.76
+ORD-11158,2025-04-08,CUST-385,Antivirus 1Y,Software,South,2,86.58,17.23
+ORD-11159,2025-09-16,CUST-135,Standing Desk,Furniture,South,2,816.82,510.9
+ORD-11160,2025-08-26,CUST-224,Standing Desk,Furniture,Central,1,413.89,268.5
+ORD-11161,2025-11-02,CUST-022,Wireless Mouse,Electronics,North,4,115.94,61.81
+ORD-11162,2026-11-04,CUST-320,Laptop Pro 14,Electronics,South,-1,3249.26,2510.35
+ORD-11163,2026-05-07,CUST-291,Standing Desk,Furniture,North,4,1845.69,1152.63
+ORD-11164,2026-03-16,CUST-226,Desk Lamp,Office,Mekong Delta,3,97.41,55.4
+ORD-11165,2025-06-30,CUST-344,4K Monitor,Electronics,Highlands,5,1885.09,1358.54
+ORD-11166,2026-01-15,CUST-042,Standing Desk,Furniture,North,2,957.94,595.4
+ORD-11167,2025-06-28,CUST-178,Standing Desk,Furniture,Highlands,2,954.73,643.9
+ORD-11168,2025-08-31,CUST-169,Office Suite 1Y,Software,Central,4,390.19,99.02
+ORD-11169,2026-02-08,CUST-350,Wireless Mouse,Electronics,Mekong Delta,2,46.55,25.27
+ORD-11170,2026-05-20,CUST-131,4K Monitor,Electronics,North,1,408.11,293.56
+ORD-11171,2026-10-22,CUST-238,Office Suite 1Y,Software,Mekong Delta,3,319.29,82.69
+ORD-11172,2026-11-11,CUST-302,Standing Desk,Furniture,Mekong Delta,2,1142.4,718.63
+ORD-11173,2026-05-20,CUST-131,Desk Lamp,Office,South,3,114.61,69.71
+ORD-11174,2026-10-17,CUST-080,Wireless Mouse,Electronics,North,2,46.12,25.51
+ORD-11175,2025-07-31,CUST-296,Desk Lamp,Office,South,5,178.8,103.17
+ORD-11176,2025-09-29,CUST-267,Printer Paper A4,Office,Mekong Delta,5,31.57,16.56
+ORD-11177,2025-06-16,CUST-333,Printer Paper A4,Office,North,4,22.86,11.49
+ORD-11178,2026-06-04,CUST-290,Laptop Pro 14,Electronics,North,4,4642.03,3668.66
+ORD-11179,2026-11-21,CUST-384,Laptop Pro 14,Electronics,North,1,1438.36,1097.44
+ORD-11180,2026-11-18,CUST-101,Office Chair,Furniture,South,3,763.4,450.94
+ORD-11181,2025-10-01,CUST-032,Gel Pen Box,Office,Mekong Delta,1,3.63,1.62
+ORD-11182,2025-12-08,CUST-035,Desk Lamp,Office,Mekong Delta,2,89.85,49.72
+ORD-11183,2025-04-11,CUST-368,Antivirus 1Y,Software,Highlands,2,74.34,15.49
+ORD-11184,2025-04-12,CUST-138,Desk Lamp,Office,South,3,110.58,62.51
+ORD-11185,2025-04-21,CUST-112,Desk Lamp,Office,Highlands,3,102.01,60.32
+ORD-11186,2025-07-05,CUST-331,Desk Lamp,Office,Mekong Delta,4,133.76,74.03
+ORD-11187,2026-08-23,CUST-339,Office Chair,Furniture,South,4,853.85,490.25
+ORD-11188,2026-06-03,CUST-299,Gel Pen Box,Office,Highlands,4,16.53,7.75
+ORD-11189,2026-06-04,CUST-250,4K Monitor,Electronics, South ,3,1175.97,880.94
+ORD-11190,2026-03-10,CUST-238,4K Monitor,Electronics,Highlands,5,1868.33,1388.12
+ORD-11191,2026-03-21,CUST-339,Office Chair,Furniture,North,3,576.74,359.89
+ORD-11192,2025-10-22,CUST-380,Standing Desk,Furniture,South,5,2217.53,1488.7
+ORD-11193,2025-08-06,CUST-196,Desk Lamp,Office,Mekong Delta,1,32.52,17.98
+ORD-11194,2025-02-17,CUST-260,Printer Paper A4,Office,South,3,18.65,9.53
+ORD-11195,2025-05-30,CUST-081,4K Monitor,Electronics,South,1,405.01,297.34
+ORD-11196,2026-10-20,CUST-076,Office Suite 1Y,Software,North,4,375.25,89.93
+ORD-11197,2025-05-12,CUST-116,Desk Lamp,Office,Mekong Delta,1,34.69,20.24
+ORD-11198,2026-07-24,CUST-391,Standing Desk,Furniture,North,2,893.47,575.62
+ORD-11199,2025-08-04,CUST-150,Standing Desk,Furniture,Highlands,2,868.63,538.68
+ORD-11200,2025-06-28,CUST-081,Printer Paper A4,Office, Central ,4,23.44,11.78
+ORD-11201,2026-05-19,CUST-064,Wireless Mouse,Electronics,North,2,48.55,25.97
+ORD-11202,2026-09-12,CUST-107,Printer Paper A4,Office,Highlands,5,31.65,15.33
+ORD-11203,2026-05-17,CUST-134,Office Chair,Furniture,North,4,834.72,523.87
+ORD-11204,2025-01-31,CUST-142,Standing Desk,Furniture,Mekong Delta,1,439.63,293.92
+ORD-11205,2025-01-05,CUST-053,Standing Desk,Furniture,Highlands,1,488.92,332.12
+ORD-11206,2026-03-22,CUST-371,4K Monitor,Electronics,North,5,1938.38,1387.67
+ORD-11207,2026-03-31,CUST-147,Office Chair,Furniture,Highlands,5,1034.66,595.46
+ORD-11208,2025-11-26,CUST-082,Printer Paper A4,Office,Highlands,5,40.83,19.66
+ORD-11209,2026-07-15,CUST-001,Wireless Mouse,Electronics,Highlands,2,53.19,30.6
+ORD-11210,2025-06-17,CUST-330,Standing Desk,Furniture,Highlands,2,873.37,564.6
+ORD-11211,2025-01-05,CUST-205,Printer Paper A4,Office,Highlands,1,6.09,2.95
+ORD-11212,2026-03-01,CUST-212,Office Suite 1Y,Software,North,5,463.15,112.22
+ORD-11213,2025-02-13,CUST-253,Gel Pen Box,Office,North,1,4.15,1.79
+ORD-11214,2025-07-23,CUST-023,Desk Lamp,Office,North,4,148.67,83.14
+ORD-11215,2025-12-24,CUST-149,Desk Lamp,Office,Highlands,5,201.1,111.54
+ORD-11216,2026-06-27,CUST-083,Gel Pen Box,Office,North,5,20.73,9.06
+ORD-11217,2025-11-08,CUST-263,Wireless Mouse,Electronics,Mekong Delta,1,31.71,16.61
+ORD-11218,2025-09-30,CUST-140,Laptop Pro 14,Electronics,North,1,1167.88,948.53
+ORD-11219,2026-08-31,CUST-250,Antivirus 1Y,Software,Central,4,148.58,30.45
+ORD-11220,2026-09-25,CUST-265,Printer Paper A4,Office,Mekong Delta,2,11.37,5.89
+ORD-11221,2025-06-22,CUST-125,Office Chair,Furniture,South,2,459.0,262.28
+ORD-11222,2026-08-09,CUST-069,Printer Paper A4,Office,Highlands,2,12.02,6.09
+ORD-11223,2026-08-27,CUST-013,Wireless Mouse,Electronics,North,2,48.63,26.48
+ORD-11224,2025-04-20,CUST-237,Antivirus 1Y,Software,Highlands,4,147.24,29.35
+ORD-11225,2025-08-14,CUST-082,Printer Paper A4,Office,Mekong Delta,4,22.13,10.71
+ORD-11226,2025-11-02,CUST-059,Standing Desk,Furniture,Highlands,1,570.4,361.47
+ORD-11227,2025-10-24,CUST-021,Standing Desk,Furniture,South,2,931.23,630.43
+ORD-11228,2025-04-05,CUST-080,Office Suite 1Y,Software,Mekong Delta,2,216.0,53.15
+ORD-11229,2026-08-04,CUST-335,Antivirus 1Y,Software,South,3,120.45,24.91
+ORD-11230,2025-11-09,CUST-119,Office Chair,Furniture,Central,4,1072.4,611.34
+ORD-11231,2026-10-26,CUST-006,Office Chair,Furniture,Central,1,212.08,128.52
+ORD-11232,2026-02-03,CUST-116,Laptop Pro 14,Electronics,Highlands,3,3939.53,3125.35
+ORD-11233,2025-11-10,CUST-388,Gel Pen Box,Office,North,1,4.79,2.12
+ORD-11234,2025-06-08,CUST-265,Gel Pen Box,Office,Mekong Delta,1,4.3,1.9
+ORD-11235,2026-04-08,CUST-104,Office Chair,Furniture,Mekong Delta,2,390.54,231.13
+ORD-11236,2025-07-05,CUST-070,Gel Pen Box,Office,Highlands,1,4.35,1.99
+ORD-11237,2025-04-18,CUST-227,4K Monitor,Electronics,Mekong Delta,5,1783.76,1239.1
+ORD-11238,2026-04-18,CUST-200,Antivirus 1Y,Software,Mekong Delta,1,42.9,8.26
+ORD-11239,2026-11-09,CUST-093,Office Chair,Furniture,Mekong Delta,1,271.78,167.18
+ORD-11240,2026-01-11,CUST-154,Standing Desk,Furniture,Mekong Delta,4,1736.76,1153.36
+ORD-11241,2026-10-18,CUST-028,Desk Lamp,Office,South,3,106.44,61.67
+ORD-11242,2025-10-11,CUST-171,Office Suite 1Y,Software,South,4,419.06,99.63
+ORD-11243,2026-01-29,CUST-271,Printer Paper A4,Office,Mekong Delta,5,30.8,15.27
+ORD-11244,2025-12-13,CUST-190,Wireless Mouse,Electronics,Central,3,94.34,53.95
+ORD-11245,2026-09-21,CUST-172,Laptop Pro 14,Electronics,Central,3,3634.6,2709.56
+ORD-11246,2026-01-16,CUST-172,Standing Desk,Furniture,Highlands,3,1406.44,933.47
+ORD-11247,2025-07-17,CUST-175,Laptop Pro 14,Electronics,Highlands,4,4945.64,3752.23
+ORD-11248,2025-02-27,CUST-334,Wireless Mouse,Electronics,Mekong Delta,3,76.58,41.88
+ORD-11249,2025-08-04,CUST-066,Laptop Pro 14,Electronics,Highlands,2,2467.99,1830.78
+ORD-11250,2025-08-25,CUST-294,Antivirus 1Y,Software,North,4,168.6,33.06
+ORD-11251,2025-10-18,CUST-389,Laptop Pro 14,Electronics,Central,2,2246.29,1676.96
+ORD-11252,2025-10-17,CUST-267,Antivirus 1Y,Software,North,1,38.1,7.28
+ORD-11253,2026-01-24,CUST-050,Desk Lamp,Office,Highlands,1,34.24,20.42
+ORD-11254,2025-07-04,CUST-249,Laptop Pro 14,Electronics,Highlands,2,2269.22,1695.88
+ORD-11255,2025-10-27,CUST-393,Printer Paper A4,Office, Highlands ,5,28.1,13.97
+ORD-11256,2025-05-11,CUST-144,Desk Lamp,Office,Mekong Delta,3,100.56,60.73
+ORD-11257,2026-07-06,,4K Monitor,Electronics,Highlands,4,1408.51,1005.87
+ORD-11258,2025-07-20,CUST-211,Printer Paper A4,Office,North,1,5.56,2.83
+ORD-11259,2025-06-27,CUST-141,4K Monitor,Electronics,Highlands,5,2048.92,1524.24
+ORD-11260,2026-02-06,CUST-347,Office Suite 1Y,Software,Highlands,4,385.05,96.42
+ORD-11261,2026-09-16,CUST-395,Printer Paper A4,Office,Central,4,22.39,11.48
+ORD-11262,2026-08-03,CUST-347,Office Chair,Furniture,Mekong Delta,2,409.33,247.66
+ORD-11263,2025-10-18,CUST-303,Wireless Mouse,Electronics,North,5,112.88,60.19
+ORD-11264,2025-03-14,CUST-356,Office Suite 1Y,Software,North,4,399.61,100.25
+ORD-11265,2026-08-14,CUST-003,Wireless Mouse,Electronics,South,3,78.74,41.68
+ORD-11266,2026-04-06,CUST-341,Printer Paper A4,Office,South,5,27.32,13.11
+ORD-11267,2025-02-13,CUST-266,Antivirus 1Y,Software,Central,5,210.34,41.71
+ORD-11268,2025-11-05,CUST-335,Antivirus 1Y,Software,Highlands,5,227.88,46.82
+ORD-11269,2026-01-15,CUST-385,Gel Pen Box,Office,Highlands,5,21.93,9.48
+ORD-11270,2025-12-22,CUST-330,Standing Desk,Furniture,North,1,618.39,385.89
+ORD-11271,2026-06-11,CUST-124,Laptop Pro 14,Electronics,North,4,4381.78,3550.68
+ORD-11272,2026-06-19,CUST-352,Office Suite 1Y,Software,Mekong Delta,5,509.9,132.65
+ORD-11273,2025-07-26,CUST-237,Office Chair,Furniture,Mekong Delta,2,401.14,245.04
+ORD-11274,2026-06-02,CUST-063,Desk Lamp,Office,Mekong Delta,5,190.83,112.54
+ORD-11275,2026-09-23,CUST-096,Gel Pen Box,Office,Highlands,1,3.9,1.78
+ORD-11276,2025-07-31,CUST-358,Antivirus 1Y,Software,Central,4,165.76,32.1
+ORD-11277,2026-10-21,CUST-020,Laptop Pro 14,Electronics,Mekong Delta,5,6562.38,4881.56
+ORD-11278,2025-07-21,CUST-304,Desk Lamp,Office,North,2,73.54,43.12
+ORD-11279,2025-04-09,CUST-173,Laptop Pro 14,Electronics,South,2,2396.74,1785.92
+ORD-11280,2025-06-20,CUST-364,Gel Pen Box,Office,South,1,4.2,1.88
+ORD-11281,2025-10-13,CUST-334,Office Suite 1Y,Software,Highlands,4,384.79,94.77
+ORD-11282,2026-07-17,CUST-320,Antivirus 1Y,Software,Mekong Delta,4,172.03,34.5
+ORD-11283,2025-06-04,CUST-276,4K Monitor,Electronics,Highlands,2,689.71,499.02
+ORD-11284,2026-08-25,CUST-035,Office Chair,Furniture,Mekong Delta,4,923.25,552.01
+ORD-11285,2026-08-21,CUST-037,Office Suite 1Y,Software,Highlands,1,93.92,24.37
+ORD-11286,2026-06-27,CUST-324,Office Suite 1Y,Software,Highlands,5,491.34,125.18
+ORD-11287,2025-04-02,CUST-359,Antivirus 1Y,Software,Highlands,2,73.83,14.95
+ORD-11288,2026-02-23,CUST-362,Gel Pen Box,Office,Central,3,12.38,5.52
+ORD-11289,2026-02-22,CUST-294,Office Chair,Furniture,Central,4,883.73,530.7
+ORD-11290,2026-08-30,CUST-282,Office Chair,Furniture,South,4,895.5,551.0
+ORD-11291,2025-12-21,CUST-258,Laptop Pro 14,Electronics,Highlands,5,6862.04,5468.29
+ORD-11292,2026-02-21,CUST-317,Standing Desk,Furniture,Central,3,1296.07,829.87
+ORD-11293,2025-10-10,CUST-121,4K Monitor,Electronics,Mekong Delta,2,789.78,581.2
+ORD-11294,2025-11-09,CUST-147,Wireless Mouse,Electronics,Central,1,29.12,15.61
+ORD-11295,2025-12-29,CUST-156,Gel Pen Box,Office,Highlands,2,10.58,4.67
+ORD-11296,2025-08-19,CUST-261,Antivirus 1Y,Software, South ,2,80.79,16.76
+ORD-11297,2025-12-20,CUST-031,Laptop Pro 14,Electronics,North,5,7460.04,5747.26
+ORD-11298,2026-02-27,CUST-109,Office Suite 1Y,Software,North,2,200.67,52.12
+ORD-11299,2026-10-12,CUST-283,Standing Desk,Furniture,North,4,1699.01,1135.87
+ORD-11300,2026-08-08,CUST-345,Gel Pen Box,Office,Mekong Delta,5,18.09,7.77
+ORD-11301,2026-07-21,CUST-264,4K Monitor,Electronics,Central,4,1544.75,1118.28
+ORD-11302,2025-11-21,CUST-241,Office Suite 1Y,Software,South,2,224.27,57.38
+ORD-11303,2026-04-10,CUST-148,Gel Pen Box,Office,Mekong Delta,5,19.33,8.89
+ORD-11304,2025-05-29,CUST-078,Wireless Mouse,Electronics,Central,1,25.69,13.59
+ORD-11305,2025-04-17,CUST-045,4K Monitor,Electronics,Central,3,1063.76,774.13
+ORD-11306,2025-01-15,CUST-285,Standing Desk,Furniture,South,1,430.29,271.96
+ORD-11307,2026-06-26,CUST-143,Office Chair,Furniture,Central,3,687.94,393.86
+ORD-11308,2025-11-27,CUST-064,Office Chair,Furniture,Mekong Delta,2,,352.3
+ORD-11309,2026-02-11,CUST-214,Laptop Pro 14,Electronics,Mekong Delta,5,6021.29,4474.71
+ORD-11310,2025-07-25,CUST-047,Gel Pen Box,Office,Central,4,17.09,7.35
+ORD-11311,2026-07-29,CUST-281,Printer Paper A4,Office,North,2,10.87,5.6
+ORD-11312,2025-07-04,CUST-352,Antivirus 1Y,Software,North,3,,24.14
+ORD-11313,2025-04-03,CUST-227,Gel Pen Box,Office,North,4,17.48,7.89
+ORD-11314,2026-03-08,CUST-106,Printer Paper A4,Office,Highlands,2,12.23,6.28
+ORD-11315,2026-08-23,CUST-213,Desk Lamp,Office,Central,4,134.2,74.02
+ORD-11316,2026-07-22,CUST-121,Wireless Mouse,Electronics,Central,4,101.23,57.45
+ORD-11317,2026-07-18,CUST-100,Wireless Mouse,Electronics,North,4,107.55,62.07
+ORD-11318,2026-08-13,CUST-124,Gel Pen Box,Office,North,2,7.6,3.44
+ORD-11319,2025-06-15,CUST-254,4K Monitor,Electronics,Highlands,-1,371.93,276.79
+ORD-11320,2026-03-09,CUST-238,4K Monitor,Electronics,South,4,1412.91,970.22
+ORD-11321,2025-07-02,CUST-215,Antivirus 1Y,Software,Highlands,3,109.37,21.59
+ORD-11322,2026-09-19,CUST-139,Desk Lamp,Office,Central,4,138.76,76.82
+ORD-11323,2025-10-24,CUST-320,Standing Desk,Furniture,Central,3,1388.09,863.94
+ORD-11324,2025-08-05,CUST-124,Standing Desk,Furniture,North,4,1625.2,1056.12
+ORD-11325,2025-08-03,CUST-090,Wireless Mouse,Electronics,South,1,25.97,14.67
+ORD-11326,2025-08-29,CUST-248,Wireless Mouse,Electronics,South,2,52.99,27.82
+ORD-11327,2026-01-05,CUST-072,Office Chair,Furniture,Mekong Delta,4,923.23,538.48
+ORD-11328,2025-09-08,CUST-138,Gel Pen Box,Office,North,4,14.91,6.71
+ORD-11329,2026-01-08,CUST-245,Gel Pen Box,Office,South,1,4.26,1.95
+ORD-11330,2026-01-29,CUST-018,Gel Pen Box,Office,Central,2,7.8,3.5
+ORD-11331,2025-03-16,CUST-273,Office Suite 1Y,Software,Mekong Delta,4,410.88,106.91
+ORD-11332,2025-03-05,CUST-151,Office Suite 1Y,Software,Mekong Delta,3,301.79,78.17
+ORD-11333,2026-07-20,CUST-029,Antivirus 1Y,Software,North,2,79.29,15.97
+ORD-11334,2025-12-18,CUST-025,Printer Paper A4,Office,Highlands,1,7.5,3.88
+ORD-11335,2026-06-25,CUST-155,Gel Pen Box,Office,Highlands,2,8.57,3.93
+ORD-11336,2025-04-28,CUST-250,Office Suite 1Y,Software,Highlands,1,91.49,22.09
+ORD-11337,2026-07-23,CUST-281,Laptop Pro 14,Electronics,Mekong Delta,3,3775.57,3086.0
+ORD-11338,2026-05-21,CUST-054,Printer Paper A4,Office,North,5,32.27,16.73
+ORD-11339,2025-04-15,CUST-227,Antivirus 1Y,Software,Mekong Delta,4,147.74,28.58
+ORD-11340,2025-02-03,CUST-182,Standing Desk,Furniture,South,2,832.4,567.79
+ORD-11341,2026-08-28,CUST-070,Laptop Pro 14,Electronics,South,2,2597.92,1969.66
+ORD-11342,2025-10-06,CUST-181,Antivirus 1Y,Software,Highlands,3,108.13,22.7
+ORD-11343,2025-12-31,CUST-331,Desk Lamp,Office,South,4,171.09,95.22
+ORD-11344,2025-10-28,CUST-201,Office Chair,Furniture,North,2,414.28,257.24
+ORD-11345,2025-06-05,CUST-146,Printer Paper A4,Office,North,4,21.73,10.47
+ORD-11346,2025-06-13,CUST-323,Gel Pen Box,Office,Highlands,3,12.93,5.76
+ORD-11347,2025-04-17,CUST-331,Gel Pen Box,Office,South,2,7.84,3.66
+ORD-11348,2026-07-02,CUST-091,Office Chair,Furniture,Central,3,603.39,377.19
+ORD-11349,2025-02-04,CUST-012,Wireless Mouse,Electronics, Central ,1,22.56,12.79
+ORD-11350,2026-05-02,CUST-250,Wireless Mouse,Electronics,Mekong Delta,3,72.87,41.51
+ORD-11351,2025-05-13,CUST-047,Laptop Pro 14,Electronics,Central,1,1087.93,813.22
+ORD-11352,2026-04-20,CUST-320,Office Suite 1Y,Software,North,1,98.83,24.33
+ORD-11353,2026-05-19,CUST-021,4K Monitor,Electronics,North,1,347.04,252.77
+ORD-11354,2025-05-02,CUST-389,Wireless Mouse,Electronics,Central,4,97.49,53.82
+ORD-11355,2026-03-17,CUST-214,Laptop Pro 14,Electronics,Central,1,1113.5,842.28
+ORD-11356,2025-07-06,CUST-334,Printer Paper A4,Office,Mekong Delta,5,29.58,15.5
+ORD-11357,2025-03-31,CUST-374,Office Suite 1Y,Software,Highlands,1,96.38,23.09
+ORD-11358,2025-11-27,CUST-105,Printer Paper A4,Office,Central,2,16.36,8.39
+ORD-11359,2025-09-24,CUST-213,Standing Desk,Furniture,Mekong Delta,3,1250.59,772.27
+ORD-11360,2025-12-12,CUST-146,4K Monitor,Electronics,North,1,492.76,339.4
+ORD-11361,2025-08-08,CUST-388,Office Chair,Furniture,North,2,398.58,239.98
+ORD-11362,2025-03-13,CUST-115,Laptop Pro 14,Electronics,South,1,1233.89,939.67
+ORD-11363,2025-08-16,CUST-110,Desk Lamp,Office,Mekong Delta,2,66.46,37.35
+ORD-11364,2025-04-22,CUST-178,Antivirus 1Y,Software,Highlands,1,37.51,7.2
+ORD-11365,2026-03-18,CUST-275,Wireless Mouse,Electronics,Highlands,3,76.68,43.33
+ORD-11366,2026-05-22,CUST-367,Desk Lamp,Office,Highlands,2,73.26,43.43
+ORD-11367,2025-09-05,CUST-337,Antivirus 1Y,Software,Central,1,,7.34
+ORD-11368,2025-12-19,CUST-018,Printer Paper A4,Office,South,3,20.27,10.33
+ORD-11369,2026-01-23,CUST-079,Office Suite 1Y,Software,Central,1,95.85,24.9
+ORD-11370,2026-03-17,CUST-241,Antivirus 1Y,Software,Mekong Delta,4,158.73,32.38
+ORD-11371,2026-11-08,CUST-225,Office Chair,Furniture,South,4,1034.2,616.06
+ORD-11372,2025-06-05,CUST-396,Desk Lamp,Office,Central,3,109.34,62.6
+ORD-11373,2025-10-25,CUST-389,Office Chair,Furniture,Central,5,952.71,589.43
+ORD-11374,2026-04-18,CUST-080,Gel Pen Box,Office,North,4,16.73,7.35
+ORD-11375,2026-03-06,CUST-020,Desk Lamp,Office,Mekong Delta,4,143.11,79.98
+ORD-11376,2026-01-05,CUST-194,Antivirus 1Y,Software,North,1,36.35,7.48
+ORD-11377,2025-04-13,CUST-385,Standing Desk,Furniture,Mekong Delta,4,1785.58,1161.31
+ORD-11378,2025-08-02,CUST-223,Standing Desk,Furniture,South,3,1265.22,836.98
+ORD-11379,2025-10-01,CUST-369,Wireless Mouse,Electronics,North,2,47.9,27.26
+ORD-11380,2025-12-04,CUST-300,Printer Paper A4,Office,Highlands,1,7.32,3.57
+ORD-11381,2025-04-18,CUST-139,Printer Paper A4,Office,Highlands,2,,5.86
+ORD-11382,2025-10-07,CUST-178,Printer Paper A4,Office,South,3,16.98,8.19
+ORD-11383,2025-12-18,CUST-341,Printer Paper A4,Office,Central,3,20.76,10.18
+ORD-11384,2025-11-20,CUST-174,4K Monitor,Electronics,Mekong Delta,3,1541.26,1145.05
+ORD-11385,2025-06-05,CUST-039,Standing Desk,Furniture,North,5,2183.44,1407.99
+ORD-11386,2025-02-28,CUST-335,Antivirus 1Y,Software,Mekong Delta,4,162.11,31.38
+ORD-11387,2025-01-26,CUST-057,Gel Pen Box,Office,North,3,,5.48
+ORD-11388,2026-03-12,CUST-385,4K Monitor,Electronics,South,5,1944.18,1446.46
+ORD-11389,2025-05-22,CUST-126,Office Chair,Furniture,South,1,207.03,129.34
+ORD-11390,2026-11-12,CUST-260,Printer Paper A4,Office,Mekong Delta,5,34.58,16.85
+ORD-11391,2026-09-03,CUST-263,Standing Desk,Furniture,North,1,417.46,276.9
+ORD-11392,2025-09-13,CUST-335,Desk Lamp,Office,North,3,96.07,53.14
+ORD-11393,2025-01-20,CUST-028,Antivirus 1Y,Software,South,1,39.69,8.01
+ORD-11394,2025-02-17,CUST-015,Antivirus 1Y,Software,Highlands,1,41.82,8.49
+ORD-11395,2026-06-02,CUST-156,4K Monitor,Electronics,Highlands,1,346.51,243.71
+ORD-11396,2025-11-14,CUST-035,Desk Lamp,Office,North,2,93.43,54.21
+ORD-11397,2026-10-31,CUST-149,Printer Paper A4,Office,Mekong Delta,2,11.6,5.93
+ORD-11398,2026-08-14,CUST-363,Office Suite 1Y,Software,Highlands,5,543.61,139.93
+ORD-11399,2026-07-10,CUST-305,Wireless Mouse,Electronics,South,2,51.44,29.61
+ORD-11400,2026-10-09,CUST-200,Antivirus 1Y,Software,Highlands,2,80.34,16.43
+ORD-11401,2025-03-03,CUST-179,Wireless Mouse,Electronics,Mekong Delta,5,,70.33
+ORD-11402,2026-08-15,CUST-063,Laptop Pro 14,Electronics,North,4,5132.11,3864.02
+ORD-11403,2026-04-23,CUST-027,Office Suite 1Y,Software,Central,1,99.12,25.29
+ORD-11404,2026-03-19,CUST-240,Antivirus 1Y,Software,South,3,113.54,23.54
+ORD-11405,2025-03-17,CUST-150,Office Chair,Furniture,North,2,428.2,265.82
+ORD-11406,2025-06-30,CUST-161,Desk Lamp,Office,Central,3,99.75,60.5
+ORD-11407,2025-12-18,CUST-338,Standing Desk,Furniture,Highlands,2,1118.14,718.0
+ORD-11408,2026-01-23,CUST-135,4K Monitor,Electronics,Central,3,1060.41,791.98
+ORD-11409,2026-09-17,CUST-134,Desk Lamp,Office,Central,5,188.33,106.87
+ORD-11410,2026-10-30,CUST-381,Antivirus 1Y,Software,Central,4,167.27,34.09
+ORD-11411,2026-06-18,CUST-041,Standing Desk,Furniture,Highlands,5,2438.67,1574.55
+ORD-11412,2026-09-02,CUST-200,Desk Lamp,Office,Central,2,67.59,39.23
+ORD-11413,2025-11-22,CUST-055,Office Suite 1Y,Software,Highlands,5,599.96,150.29
+ORD-11414,2026-10-14,CUST-347,Standing Desk,Furniture,Highlands,1,437.31,275.89
+ORD-11415,2026-01-17,CUST-183,Standing Desk,Furniture,Mekong Delta,2,936.37,581.35
+ORD-11416,2025-08-11,CUST-281,Office Chair,Furniture,Highlands,5,1004.7,590.53
+ORD-11417,2026-08-28,CUST-328,4K Monitor,Electronics,Central,4,1456.58,1070.31
+ORD-11418,2025-09-10,CUST-263,Wireless Mouse,Electronics,Highlands,5,131.33,74.96
+ORD-11419,2025-07-10,CUST-368,Wireless Mouse,Electronics,Mekong Delta,3,69.43,37.05
+ORD-11420,2026-01-15,CUST-250,Standing Desk,Furniture,North,1,433.7,284.76
+ORD-11421,2026-06-08,CUST-185,Wireless Mouse,Electronics,North,1,26.47,14.64
+ORD-11422,2026-08-29,CUST-065,Printer Paper A4,Office,North,5,28.25,14.16
+ORD-11423,2025-05-15,CUST-254,Laptop Pro 14,Electronics,Mekong Delta,1,1253.82,949.5
+ORD-11424,2025-03-31,CUST-085,Standing Desk,Furniture,South,4,1626.48,1050.23
+ORD-11425,2026-10-16,CUST-372,Desk Lamp,Office, Central ,3,105.72,61.01
+ORD-11426,2025-03-24,CUST-351,Office Chair,Furniture,North,2,436.04,262.35
+ORD-11427,2026-04-07,CUST-104,Office Chair,Furniture,North,4,887.52,507.09
+ORD-11428,2025-06-09,CUST-158,4K Monitor,Electronics,Mekong Delta,1,377.47,269.36
+ORD-11429,2025-11-01,CUST-237,Wireless Mouse,Electronics,Mekong Delta,3,86.42,48.0
+ORD-11430,2025-03-25,CUST-203,Gel Pen Box,Office,Mekong Delta,2,7.7,3.49
+ORD-11431,2025-12-08,CUST-251,Antivirus 1Y,Software,Mekong Delta,4,216.44,44.64
+ORD-11432,2025-01-13,CUST-062,Antivirus 1Y,Software,Central,2,83.04,16.91
+ORD-11433,2026-06-09,CUST-022,Standing Desk,Furniture,South,2,863.16,560.54
+ORD-11434,2025-07-02,CUST-267,Standing Desk,Furniture,Highlands,2,944.41,627.6
+ORD-11435,2025-12-19,,Standing Desk,Furniture,South,5,2932.24,1951.48
+ORD-11436,2026-05-01,CUST-107,Office Chair,Furniture,Central,4,,496.87
+ORD-11437,2026-05-23,CUST-313,Antivirus 1Y,Software,Mekong Delta,5,218.16,43.2
+ORD-11438,2026-06-12,CUST-396,Laptop Pro 14,Electronics,Central,4,4865.7,3622.73
+ORD-11439,2026-06-30,CUST-193,Wireless Mouse,Electronics,South,5,123.09,66.67
+ORD-11440,2025-03-09,CUST-186,Gel Pen Box,Office,Highlands,4,17.18,8.1
+ORD-11441,2026-09-06,CUST-006,Desk Lamp,Office,Highlands,4,133.13,73.51
+ORD-11442,2025-09-08,CUST-105,4K Monitor,Electronics,South,5,1962.62,1365.11
+ORD-11443,2026-08-09,CUST-262,Antivirus 1Y,Software,Central,2,72.2,14.4
+ORD-11444,2025-06-11,CUST-234,Wireless Mouse,Electronics,North,2,54.15,30.02
+ORD-11445,2026-08-29,CUST-080,Office Chair,Furniture,North,3,664.4,416.29
+ORD-11446,2026-04-15,CUST-235,4K Monitor,Electronics,Highlands,1,385.73,267.96
+ORD-11447,2025-05-04,CUST-082,Desk Lamp,Office,North,4,147.06,85.03
+ORD-11448,2026-09-17,CUST-260,Gel Pen Box,Office,South,4,15.07,7.1
+ORD-11449,2025-11-06,CUST-361,Office Chair,Furniture,South,2,477.17,281.79
+ORD-11450,2025-05-11,CUST-121,Wireless Mouse,Electronics,North,5,113.16,59.65
+ORD-11451,2025-07-09,CUST-123,Printer Paper A4,Office,Highlands,2,13.18,6.29
+ORD-11452,2025-12-17,CUST-069,Printer Paper A4,Office,Mekong Delta,3,20.8,10.41
+ORD-11453,2026-05-28,CUST-075,Printer Paper A4,Office,South,5,32.35,16.86
+ORD-11454,2026-04-06,CUST-104,Desk Lamp,Office,Mekong Delta,3,112.26,65.5
+ORD-11455,2026-05-13,CUST-118,Laptop Pro 14,Electronics,Mekong Delta,1,1147.19,871.57
+ORD-11456,2026-10-01,CUST-032,Laptop Pro 14,Electronics,North,5,5591.91,4516.12
+ORD-11457,2025-04-10,CUST-265,Office Chair,Furniture,South,4,903.07,539.27
+ORD-11458,2025-03-17,CUST-048,Standing Desk,Furniture,Central,2,979.98,649.11
+ORD-11459,2026-02-01,CUST-249,Standing Desk,Furniture,Highlands,4,1800.62,1217.03
+ORD-11460,2025-01-22,CUST-213,4K Monitor,Electronics,South,4,1564.14,1118.65
+ORD-11461,2026-03-08,CUST-375,Gel Pen Box,Office,Highlands,2,7.91,3.73
+ORD-11462,2025-08-31,CUST-328,Laptop Pro 14,Electronics,Highlands,5,6122.11,4621.51
+ORD-11463,2025-11-27,CUST-226,Desk Lamp,Office,North,2,83.25,50.54
+ORD-11464,2025-08-15,CUST-205,Antivirus 1Y,Software,Highlands,5,190.17,37.79
+ORD-11465,2026-07-09,CUST-308,Gel Pen Box,Office,South,2,8.8,3.86
+ORD-11466,2025-10-05,CUST-038,Antivirus 1Y,Software,Central,2,78.3,15.06
+ORD-11467,2025-07-07,CUST-329,Laptop Pro 14,Electronics,Highlands,5,5591.84,4189.61
+ORD-11468,2025-03-17,CUST-089,Gel Pen Box,Office,South,5,18.43,8.47
+ORD-11469,2025-06-27,CUST-067,Laptop Pro 14,Electronics,North,3,3606.84,2949.87
+ORD-11470,2025-07-27,CUST-165,Desk Lamp,Office,Mekong Delta,1,37.46,21.22
+ORD-11471,2026-07-12,CUST-100,4K Monitor,Electronics,North,3,1088.32,777.94
+ORD-11472,2025-05-19,CUST-364,Gel Pen Box,Office,Central,1,4.11,1.79
+ORD-11473,2026-04-28,CUST-243,Printer Paper A4,Office,North,2,12.43,6.45
+ORD-11474,2025-06-04,CUST-317,Gel Pen Box,Office,Central,3,11.43,5.25
+ORD-11475,2026-07-02,CUST-260,Wireless Mouse,Electronics,North,2,48.86,27.73
+ORD-11476,2026-06-01,CUST-136,Printer Paper A4,Office,North,2,12.31,5.89
+ORD-11477,2025-01-18,CUST-069,Laptop Pro 14,Electronics,South,2,2599.99,2060.57
+ORD-11478,2026-03-11,CUST-268,Printer Paper A4,Office,South,5,30.15,14.89
+ORD-11479,2026-02-18,CUST-217,Printer Paper A4,Office,Highlands,1,6.55,3.25
+ORD-11480,2026-05-10,CUST-353,Standing Desk,Furniture,Mekong Delta,2,834.44,529.1
+ORD-11481,2026-05-09,CUST-381,Antivirus 1Y,Software,Central,4,169.8,32.91
+ORD-11482,2025-01-08,CUST-147,Antivirus 1Y,Software,Highlands,5,192.83,38.32
+ORD-11483,2026-04-17,CUST-137,Printer Paper A4,Office,Central,4,22.26,11.57
+ORD-11484,2025-03-11,CUST-183,Gel Pen Box,Office,North,1,4.13,1.88
+ORD-11485,2026-07-23,CUST-128,Antivirus 1Y,Software,South,1,37.78,7.89
+ORD-11486,2025-09-02,CUST-223,Antivirus 1Y,Software,Central,5,199.02,38.05
+ORD-11487,2026-09-08,CUST-148,Standing Desk,Furniture,Central,1,478.63,304.25
+ORD-11488,2025-11-28,CUST-050,Desk Lamp,Office,Central,2,91.38,51.59
+ORD-11489,2026-03-06,CUST-024,Printer Paper A4,Office,North,2,13.15,6.55
+ORD-11490,2025-10-29,CUST-067,Antivirus 1Y,Software,Central,3,120.76,23.32
+ORD-11491,2025-04-17,CUST-353,Gel Pen Box,Office,South,1,4.29,1.96
+ORD-11492,2025-09-22,CUST-335,Laptop Pro 14,Electronics,Central,4,5030.3,3972.76
+ORD-11493,2025-11-07,CUST-009,Antivirus 1Y,Software,South,2,97.87,19.41
+ORD-11494,2025-08-12,CUST-170,Laptop Pro 14,Electronics,South,1,1173.47,894.72
+ORD-11495,2026-06-03,CUST-266,Laptop Pro 14,Electronics,Mekong Delta,1,1218.71,954.65
+ORD-11496,2025-05-26,CUST-318,Desk Lamp,Office,Highlands,5,160.94,88.82
+ORD-11497,2026-02-16,CUST-158,Office Suite 1Y,Software,South,5,523.96,132.28
+ORD-11498,2025-07-30,CUST-025,Wireless Mouse,Electronics,Mekong Delta,2,45.08,23.8
+ORD-11499,2026-02-26,CUST-308,Laptop Pro 14,Electronics,Central,2,2412.42,1917.8
+ORD-11500,2025-10-29,CUST-109,Wireless Mouse,Electronics,Central,1,26.39,14.42
+ORD-11501,2025-02-26,CUST-117,Office Suite 1Y,Software,Mekong Delta,5,524.57,130.01
+ORD-11502,2026-10-30,CUST-018,Antivirus 1Y,Software,Central,2,81.46,16.58
+ORD-11503,2025-08-07,CUST-010,Office Suite 1Y,Software,Mekong Delta,4,407.32,101.58
+ORD-11504,2025-07-04,CUST-157,Standing Desk,Furniture,North,5,2181.83,1413.18
+ORD-11505,2026-11-06,CUST-211,Printer Paper A4,Office,South,5,37.62,18.61
+ORD-11506,2025-05-20,CUST-142,Laptop Pro 14,Electronics,South,3,3760.49,2899.2
+ORD-11507,2026-03-02,CUST-231,Office Chair,Furniture,Highlands,3,574.67,344.97
+ORD-11508,2026-03-19,CUST-287,Laptop Pro 14,Electronics,South,3,3785.94,2916.06
+ORD-11509,2025-08-14,CUST-265,Antivirus 1Y,Software,Central,4,166.86,33.81
+ORD-11510,2025-12-17,CUST-309,Wireless Mouse,Electronics,North,3,87.94,46.71
+ORD-11511,2025-10-09,CUST-118,Printer Paper A4,Office,Central,3,18.59,9.18
+ORD-11512,2025-07-09,CUST-309,Laptop Pro 14,Electronics,North,5,6031.55,4669.03
+ORD-11513,2026-06-28,CUST-253,Office Suite 1Y,Software,South,5,462.13,113.66
+ORD-11514,2026-05-17,,Wireless Mouse,Electronics,Highlands,1,23.46,12.5
+ORD-11515,2025-03-27,CUST-147,Gel Pen Box,Office,Highlands,1,4.38,2.06
+ORD-11516,2025-11-16,CUST-014,Office Chair,Furniture,South,3,799.21,456.27
+ORD-11517,2026-08-18,CUST-037,Printer Paper A4,Office,Highlands,4,24.58,12.28
+ORD-11518,2025-03-25,CUST-103,Printer Paper A4,Office,South,4,26.27,12.69
+ORD-11519,2025-02-08,CUST-139,Standing Desk,Furniture,Mekong Delta,2,924.51,624.72
+ORD-11520,2025-12-18,CUST-396,Desk Lamp,Office,North,4,182.8,107.1
+ORD-11521,2025-02-25,CUST-031,Office Chair,Furniture,Central,4,793.24,461.75
+ORD-11522,2025-08-28,CUST-398,Office Chair,Furniture,Central,5,1022.9,608.08
+ORD-11523,2025-04-07,CUST-318,Desk Lamp,Office,South,2,67.72,38.6
+ORD-11524,2025-06-02,CUST-045,Printer Paper A4,Office,Mekong Delta,2,11.32,5.43
+ORD-11525,2025-08-13,CUST-122,Office Suite 1Y,Software,South,1,99.56,24.93
+ORD-11526,2025-11-27,CUST-259,Gel Pen Box,Office,Central,1,5.06,2.29
+ORD-11527,2025-10-30,CUST-057,Gel Pen Box,Office,South,2,7.76,3.49
+ORD-11528,2026-09-13,CUST-131,Office Suite 1Y,Software,Mekong Delta,1,102.52,24.51
+ORD-11529,2026-03-27,CUST-038,Wireless Mouse,Electronics,Mekong Delta,5,122.44,70.29
+ORD-11530,2026-09-04,CUST-170,Desk Lamp,Office,Highlands,5,166.75,97.95
+ORD-11531,2026-03-06,CUST-390,Gel Pen Box,Office,North,2,7.71,3.37
+ORD-11532,2025-03-12,CUST-050,4K Monitor,Electronics,Central,1,412.4,299.95
+ORD-11533,2026-10-16,CUST-312,Laptop Pro 14,Electronics,Central,3,3499.24,2782.84
+ORD-11534,2025-02-19,CUST-191,Antivirus 1Y,Software,South,2,85.07,17.54
+ORD-11535,2026-11-13,CUST-175,Desk Lamp,Office,Highlands,5,213.08,124.86
+ORD-11536,2025-10-18,CUST-296,Printer Paper A4,Office,Mekong Delta,4,25.2,12.41
+ORD-11537,2026-03-27,CUST-281,Antivirus 1Y,Software,Central,1,38.24,7.84
+ORD-11538,2026-02-09,CUST-168,Wireless Mouse,Electronics,Central,4,100.17,53.27
+ORD-11539,2025-06-29,CUST-044,Office Chair,Furniture,South,2,454.62,285.72
+ORD-11540,2025-10-13,CUST-289,Desk Lamp,Office,South,2,71.03,41.79
+ORD-11541,2026-05-03,CUST-352,Gel Pen Box,Office,Central,1,4.32,1.86
+ORD-11542,2025-06-30,CUST-283,Antivirus 1Y,Software,Central,2,79.91,16.14
+ORD-11543,2025-09-22,CUST-340,Printer Paper A4,Office,Highlands,5,31.64,16.16
+ORD-11544,2026-08-01,CUST-356,Office Suite 1Y,Software,Highlands,4,403.56,97.05
+ORD-11545,2026-03-13,CUST-014,Office Suite 1Y,Software,Central,5,516.48,126.39
+ORD-11546,2025-04-07,CUST-146,Office Suite 1Y,Software,South,3,321.3,77.72
+ORD-11547,2026-02-02,CUST-267,Office Chair,Furniture,North,4,822.53,496.72
+ORD-11548,2026-08-11,CUST-070,4K Monitor,Electronics,Mekong Delta,3,1162.26,859.72
+ORD-11549,2025-09-07,CUST-337,Printer Paper A4,Office,Mekong Delta,5,28.49,14.33
+ORD-11550,2026-05-02,CUST-328,Antivirus 1Y,Software,Highlands,1,37.57,7.67
+ORD-11551,2026-10-31,CUST-228,Desk Lamp,Office,South,4,153.04,91.13
+ORD-11552,2026-11-10,CUST-252,Office Suite 1Y,Software,Mekong Delta,2,252.34,59.96
+ORD-11553,2025-02-09,CUST-029,Laptop Pro 14,Electronics,South,3,3332.12,2704.82
+ORD-11554,2026-06-18,CUST-318,4K Monitor,Electronics,Mekong Delta,3,1217.14,866.82
+ORD-11555,2026-08-20,CUST-160,Desk Lamp,Office,Highlands,5,183.47,110.69
+ORD-11556,2025-05-11,CUST-211,Printer Paper A4,Office,Highlands,3,19.4,10.0
+ORD-11557,2025-02-07,CUST-229,Standing Desk,Furniture,Central,1,405.12,252.1
+ORD-11558,2026-02-12,CUST-003,Office Suite 1Y,Software,Highlands,5,516.6,135.19
+ORD-11559,2025-09-21,CUST-209,4K Monitor,Electronics,North,3,1032.22,747.17
+ORD-11560,2025-12-17,CUST-391,Printer Paper A4,Office,Mekong Delta,5,36.28,17.42
+ORD-11561,2025-12-27,CUST-032,Standing Desk,Furniture,South,2,1147.43,754.19
+ORD-11562,2026-07-14,CUST-001,Office Suite 1Y,Software,South,5,468.16,112.64
+ORD-11563,2025-04-25,CUST-072,4K Monitor,Electronics,North,3,1168.71,861.54
+ORD-11564,2025-06-02,CUST-370,4K Monitor,Electronics,North,5,1960.87,1353.28
+ORD-11565,2025-06-10,CUST-392,Wireless Mouse,Electronics, North ,3,81.93,44.53
+ORD-11566,2025-10-15,CUST-204,Office Chair,Furniture,Mekong Delta,2,402.5,234.77
+ORD-11567,2025-09-12,CUST-016,Office Suite 1Y,Software,North,3,292.8,72.34
+ORD-11568,2026-09-07,CUST-057,Office Chair,Furniture,South,5,1067.64,619.48
+ORD-11569,2025-01-09,CUST-058,Standing Desk,Furniture,North,5,2148.0,1378.99
+ORD-11570,2026-09-01,CUST-288,Wireless Mouse,Electronics,South,5,136.18,76.46
+ORD-11571,2026-04-05,CUST-245,Standing Desk,Furniture,South,1,424.53,276.77
+ORD-11572,2025-09-30,CUST-185,4K Monitor,Electronics,Central,4,1437.23,995.03
+ORD-11573,2026-10-22,CUST-102,Office Suite 1Y,Software,Mekong Delta,2,210.24,54.11
+ORD-11574,2026-10-10,CUST-253,Antivirus 1Y,Software,North,2,,16.44
+ORD-11575,2025-05-05,CUST-155,Desk Lamp,Office,Central,1,33.8,19.75
+ORD-11576,2025-12-09,CUST-307,Printer Paper A4,Office,North,5,38.82,19.37
+ORD-11577,2025-08-20,CUST-313,4K Monitor,Electronics,North,2,719.71,509.87
+ORD-11578,2026-07-26,CUST-229,Antivirus 1Y,Software,Highlands,2,73.0,13.94
+ORD-11579,2026-03-19,CUST-064,4K Monitor,Electronics,South,5,1925.91,1337.75
+ORD-11580,2026-01-24,CUST-234,Office Suite 1Y,Software,North,5,512.73,132.11
+ORD-11581,2026-09-11,CUST-177,Printer Paper A4,Office,Highlands,3,17.58,8.55
+ORD-11582,2026-06-11,CUST-160,4K Monitor,Electronics,South,4,1370.06,1022.79
+ORD-11583,2025-07-20,CUST-350,Office Suite 1Y,Software,South,2,217.71,54.2
+ORD-11584,2025-10-28,CUST-122,Antivirus 1Y,Software,Central,5,198.02,38.14
+ORD-11585,2025-10-19,CUST-185,Gel Pen Box,Office,Highlands,5,19.24,8.34
+ORD-11586,2025-07-05,CUST-284,Standing Desk,Furniture,Highlands,2,838.12,556.38
+ORD-11587,2026-06-13,CUST-317,Standing Desk,Furniture,Mekong Delta,2,827.08,549.64
+ORD-11588,2025-08-30,CUST-305,Wireless Mouse,Electronics,South,2,52.28,28.92
+ORD-11589,2026-05-22,CUST-335,Gel Pen Box,Office,Central,1,4.4,2.04
+ORD-11590,2025-09-18,CUST-342,Wireless Mouse,Electronics,Central,4,109.09,57.99
+ORD-11591,2026-02-09,CUST-069,Wireless Mouse,Electronics,Central,5,123.73,70.08
+ORD-11592,2025-02-11,CUST-167,Laptop Pro 14,Electronics,Highlands,5,6261.52,4900.86
+ORD-11593,2025-01-16,CUST-104,Wireless Mouse,Electronics,Central,3,75.06,42.25
+ORD-11594,2026-08-01,CUST-144,Wireless Mouse,Electronics,South,4,90.11,51.91
+ORD-11595,2026-09-29,CUST-179,Wireless Mouse,Electronics,South,5,120.63,65.92
+ORD-11596,2025-09-15,CUST-143,Office Chair,Furniture,North,4,767.31,449.36
+ORD-11597,2025-08-13,CUST-225,Standing Desk,Furniture,Highlands,4,1678.66,1094.03
+ORD-11598,2026-04-23,CUST-221,Standing Desk,Furniture,South,2,898.69,610.78
+ORD-11599,2025-04-01,CUST-102,Desk Lamp,Office,Highlands,4,150.75,89.12
+ORD-11600,2025-08-29,CUST-138,Laptop Pro 14,Electronics,Central,2,2162.71,1704.88
+ORD-11601,2025-10-05,CUST-019,Office Suite 1Y,Software,North,5,499.33,120.76
+ORD-11602,2026-02-02,CUST-206,Office Chair,Furniture,Mekong Delta,4,888.23,538.34
+ORD-11603,2026-07-17,CUST-364,Gel Pen Box,Office,Highlands,3,10.96,5.04
+ORD-11604,2025-05-10,CUST-079,Office Suite 1Y,Software,Central,2,186.67,46.78
+ORD-11605,2025-04-04,CUST-282,Wireless Mouse,Electronics,North,4,103.19,54.07
+ORD-11606,2026-08-12,CUST-077,4K Monitor,Electronics,Mekong Delta,2,834.28,583.99
+ORD-11607,2025-05-16,CUST-306,Office Chair,Furniture,Highlands,4,818.81,505.14
+ORD-11608,2025-12-31,CUST-250,Office Suite 1Y,Software,South,2,246.61,62.08
+ORD-11609,2025-07-20,CUST-268,Antivirus 1Y,Software,Mekong Delta,1,41.63,8.3
+ORD-11610,2025-04-09,CUST-351,Desk Lamp,Office,Mekong Delta,5,164.39,96.31
+ORD-11611,2026-01-05,CUST-117,Desk Lamp,Office,Mekong Delta,4,140.39,82.33
+ORD-11612,2026-02-26,CUST-020,Gel Pen Box,Office,South,3,11.88,5.46
+ORD-11613,2025-02-05,CUST-196,Office Suite 1Y,Software,Mekong Delta,2,213.21,53.55
+ORD-11614,2026-06-07,CUST-225,4K Monitor,Electronics,Mekong Delta,1,346.15,252.44
+ORD-11615,2026-09-22,CUST-107,Office Chair,Furniture,Mekong Delta,2,408.05,255.07
+ORD-11616,2026-09-13,CUST-096,Office Chair,Furniture,South,1,218.81,129.87
+ORD-11617,2026-03-30,CUST-191,Desk Lamp,Office,Highlands,2,71.57,42.42
+ORD-11618,2026-05-15,CUST-064,Laptop Pro 14,Electronics,North,1,1111.85,903.11
+ORD-11619,2026-07-05,CUST-132,Office Suite 1Y,Software,Central,2,182.82,44.28
+ORD-11620,2025-05-22,CUST-107,Wireless Mouse,Electronics,Highlands,2,,29.74
+ORD-11621,2026-11-10,CUST-014,Wireless Mouse,Electronics,North,4,129.68,74.23
+ORD-11622,2025-05-25,CUST-183,Office Chair,Furniture,North,4,866.83,518.91
+ORD-11623,2026-01-02,CUST-013,Antivirus 1Y,Software,North,2,79.24,16.3
+ORD-11624,2025-04-28,CUST-158,Desk Lamp,Office,Central,1,34.21,19.65
+ORD-11625,2026-03-03,CUST-233,4K Monitor,Electronics,North,4,1462.66,1092.01
+ORD-11626,2025-01-17,CUST-183,Laptop Pro 14,Electronics,South,5,5792.42,4308.83
+ORD-11627,2025-09-29,CUST-327,Laptop Pro 14,Electronics,Highlands,3,3909.77,3003.65
+ORD-11628,2025-09-23,CUST-172,Wireless Mouse,Electronics,Highlands,5,119.42,63.79
+ORD-11629,2026-09-04,CUST-115,Standing Desk,Furniture,Highlands,1,437.51,281.23
+ORD-11630,2025-05-17,CUST-257,Office Suite 1Y,Software,North,5,493.84,128.42
+ORD-11631,2026-01-13,CUST-253,Wireless Mouse,Electronics,Mekong Delta,1,23.93,12.58
+ORD-11632,2026-05-17,CUST-215,Office Chair,Furniture,Highlands,2,406.54,238.18
+ORD-11633,2025-03-31,CUST-250,Standing Desk,Furniture,North,2,816.63,554.85
+ORD-11634,2025-03-22,CUST-196,Gel Pen Box,Office,Mekong Delta,3,11.72,5.08
+ORD-11635,2025-07-10,CUST-229,Desk Lamp,Office,Central,1,36.09,21.5
+ORD-11636,2025-09-06,CUST-329,Desk Lamp,Office,North,5,163.95,91.95
+ORD-11637,2026-06-25,CUST-363,Laptop Pro 14,Electronics,Mekong Delta,5,6496.6,4965.1
+ORD-11638,2026-08-26,CUST-214,Laptop Pro 14,Electronics,South,5,6387.35,4805.71
+ORD-11639,2025-02-24,CUST-171,Printer Paper A4,Office,Central,1,6.55,3.23
+ORD-11640,2026-03-02,CUST-152,Printer Paper A4,Office,South,2,13.07,6.29
+ORD-11641,2026-06-29,CUST-310,Laptop Pro 14,Electronics,North,2,2423.72,1802.49
+ORD-11642,2026-09-21,CUST-105,Standing Desk,Furniture,North,2,812.56,540.75
+ORD-11643,2026-08-14,CUST-182,4K Monitor,Electronics,South,5,2051.33,1450.29
+ORD-11644,2025-05-17,CUST-307,Gel Pen Box,Office,South,5,20.15,8.91
+ORD-11645,2025-12-22,CUST-323,4K Monitor,Electronics,North,4,1915.99,1442.89
+ORD-11646,2026-09-18,CUST-236,Desk Lamp,Office,Mekong Delta,3,98.94,58.75
+ORD-11647,2025-03-07,,Desk Lamp,Office,Highlands,4,142.66,85.52
+ORD-11648,2025-03-21,CUST-351,Standing Desk,Furniture,South,2,893.07,557.6
+ORD-11649,2025-05-17,CUST-280,Laptop Pro 14,Electronics,Central,3,3443.58,2752.81
+ORD-11650,2026-04-22,CUST-397,Standing Desk,Furniture,South,1,419.54,284.4
+ORD-11651,2026-07-29,CUST-293,Printer Paper A4,Office,Highlands,5,30.89,14.88
+ORD-11652,2025-10-21,CUST-174,Antivirus 1Y,Software, Highlands ,1,36.72,7.14
+ORD-11653,2026-09-25,CUST-293,Office Chair,Furniture,Mekong Delta,3,677.89,415.44
+ORD-11654,2026-05-10,CUST-020,Desk Lamp,Office,Highlands,1,36.08,20.65
+ORD-11655,2025-11-23,CUST-215,Gel Pen Box,Office,South,3,14.97,6.61
+ORD-11656,2025-03-13,CUST-241,4K Monitor,Electronics,South,3,1243.93,916.33
+ORD-11657,2026-07-11,CUST-142,Printer Paper A4,Office,Highlands,4,22.14,11.05
+ORD-11658,2026-05-26,CUST-016,Wireless Mouse,Electronics,Central,3,81.09,42.39
+ORD-11659,2025-05-27,CUST-373,Office Suite 1Y,Software,Highlands,4,370.67,93.58
+ORD-11660,2026-11-13,CUST-325,Office Chair,Furniture,Mekong Delta,1,254.81,151.16
+ORD-11661,2025-12-26,CUST-176,Standing Desk,Furniture,South,3,1680.8,1084.28
+ORD-11662,2025-12-31,CUST-201,Office Chair,Furniture,North,5,1421.8,876.01
+ORD-11663,2025-07-22,CUST-159,Printer Paper A4,Office,South,2,12.7,6.04
+ORD-11664,2025-03-29,CUST-009,Standing Desk,Furniture,Central,1,490.24,327.01
+ORD-11665,2025-03-16,CUST-268,Office Suite 1Y,Software,Highlands,1,106.9,26.28
+ORD-11666,2026-01-10,CUST-265,Desk Lamp,Office,North,3,95.01,56.39
+ORD-11667,2025-05-10,CUST-393,Printer Paper A4,Office,Central,3,17.8,9.11
+ORD-11668,2026-04-11,CUST-339,Office Chair,Furniture,North,5,1075.52,651.97
+ORD-11669,2026-01-12,CUST-268,Printer Paper A4,Office,Highlands,4,21.88,11.18
+ORD-11670,2025-02-02,CUST-348,Desk Lamp,Office,Mekong Delta,3,108.62,59.97
+ORD-11671,2025-02-10,CUST-015,Office Chair,Furniture,Central,5,1018.88,590.96
+ORD-11672,2025-03-28,CUST-092,4K Monitor,Electronics,Highlands,1,401.32,285.57
+ORD-11673,2025-04-29,CUST-306,Desk Lamp,Office,North,5,161.38,92.58
+ORD-11674,2025-06-27,CUST-134,Gel Pen Box,Office,Highlands,1,4.37,2.03
+ORD-11675,2025-03-31,CUST-185,Printer Paper A4,Office,Mekong Delta,1,5.72,2.83
+ORD-11676,2025-06-24,CUST-390,4K Monitor,Electronics,Mekong Delta,4,1535.44,1109.05
+ORD-11677,2025-02-07,CUST-270,Office Chair,Furniture,North,2,387.44,241.4
+ORD-11678,2026-04-07,CUST-120,Printer Paper A4,Office,Highlands,4,22.66,11.81
+ORD-11679,2025-07-26,CUST-247,Gel Pen Box,Office,Mekong Delta,1,3.86,1.81
+ORD-11680,2025-02-20,CUST-117,Antivirus 1Y,Software,North,5,184.81,36.21
+ORD-11681,2026-09-02,CUST-264,Standing Desk,Furniture,Highlands,5,2041.49,1380.87
+ORD-11682,2025-03-20,CUST-260,Standing Desk,Furniture,Highlands,5,2452.47,1571.67
+ORD-11683,2025-01-07,CUST-214,Laptop Pro 14,Electronics,Mekong Delta,1,1315.48,977.65
+ORD-11684,2026-07-18,CUST-147,Desk Lamp,Office,Highlands,1,33.31,18.66
+ORD-11685,2026-06-30,CUST-385,Antivirus 1Y,Software,South,5,202.18,39.0
+ORD-11686,2026-05-26,CUST-247,Gel Pen Box,Office,North,5,19.76,9.25
+ORD-11687,2026-07-21,CUST-088,Office Chair,Furniture,Highlands,5,1115.35,695.17
+ORD-11688,2025-12-26,CUST-281,Gel Pen Box,Office,Central,2,9.81,4.63
+ORD-11689,2026-11-11,CUST-167,Printer Paper A4,Office,Central,1,7.52,3.91
+ORD-11690,2026-04-21,CUST-311,Laptop Pro 14,Electronics,South,5,5478.22,4442.46
+ORD-11691,2026-06-15,CUST-040,Office Chair,Furniture,Highlands,3,660.52,392.95
+ORD-11692,2026-08-27,CUST-323,4K Monitor,Electronics,Central,3,1092.98,804.75
+ORD-11693,2026-08-06,CUST-130,Gel Pen Box,Office,Highlands,5,19.28,8.33
+ORD-11694,2026-11-12,CUST-167,Gel Pen Box,Office,North,1,4.56,2.13
+ORD-11695,2025-02-03,CUST-198,Office Suite 1Y,Software,Central,5,528.49,134.79
+ORD-11696,2026-03-08,CUST-231,Office Suite 1Y,Software,Highlands,5,,114.22
+ORD-11697,2026-10-17,CUST-195,Laptop Pro 14,Electronics, Mekong Delta ,4,4869.72,3620.21
+ORD-11698,2025-02-07,CUST-131,Desk Lamp,Office,Highlands,5,182.17,103.06
+ORD-11699,2025-02-14,CUST-391,Gel Pen Box,Office,South,3,11.72,5.38
+ORD-11700,2026-08-05,CUST-089,Gel Pen Box,Office,Mekong Delta,5,20.11,8.79
+ORD-11701,2026-06-10,CUST-397,Laptop Pro 14,Electronics,Highlands,2,2540.83,1910.97
+ORD-11702,2026-06-22,CUST-169,Standing Desk,Furniture,Mekong Delta,3,1482.7,1005.7
+ORD-11703,2025-04-11,CUST-320,Gel Pen Box,Office,Highlands,3,11.88,5.28
+ORD-11704,2026-03-16,CUST-205,Standing Desk,Furniture,South,4,1977.09,1341.06
+ORD-11705,2025-10-05,CUST-021,Wireless Mouse,Electronics,Central,4,99.36,53.37
+ORD-11706,2025-05-23,CUST-364,Printer Paper A4,Office,South,5,32.84,16.7
+ORD-11707,2025-11-08,CUST-317,Office Suite 1Y,Software,North,3,397.29,102.64
+ORD-11708,2025-08-20,CUST-269,Desk Lamp,Office,Central,3,102.35,56.58
+ORD-11709,2025-10-20,CUST-382,Office Chair,Furniture,South,1,206.15,120.56
+ORD-11710,2025-08-02,CUST-127,4K Monitor,Electronics,South,3,1215.3,881.81
+ORD-11711,2025-04-21,CUST-396,Wireless Mouse,Electronics,Central,5,125.71,70.12
+ORD-11712,2026-06-16,CUST-204,Laptop Pro 14,Electronics,Highlands,3,3370.29,2595.45
+ORD-11713,2026-04-05,CUST-148,Standing Desk,Furniture,Highlands,2,888.27,573.1
+ORD-11714,2025-05-26,CUST-110,4K Monitor,Electronics,North,2,690.88,513.89
+ORD-11715,2026-06-15,CUST-170,Printer Paper A4,Office,North,4,23.7,12.28
+ORD-11716,2026-01-25,CUST-160,4K Monitor,Electronics,Mekong Delta,1,407.1,281.91
+ORD-11717,2025-07-03,CUST-146,Office Chair,Furniture,North,2,428.4,261.02
+ORD-11718,2025-04-14,CUST-134,Antivirus 1Y,Software,North,3,113.78,22.52
+ORD-11719,2026-05-25,CUST-102,Antivirus 1Y,Software,North,3,,23.57
+ORD-11720,2026-06-25,CUST-183,Printer Paper A4,Office,Highlands,3,19.14,9.84
+ORD-11721,2026-02-07,CUST-343,Office Suite 1Y,Software,Highlands,4,399.28,97.7
+ORD-11722,2025-11-03,CUST-342,Printer Paper A4,Office,North,5,35.75,18.5
+ORD-11723,2025-10-20,CUST-233,Office Suite 1Y,Software,North,5,535.49,127.55
+ORD-11724,2025-11-10,CUST-226,4K Monitor,Electronics,Highlands,2,921.77,647.4
+ORD-11725,2025-07-14,CUST-117,Office Suite 1Y,Software,North,4,406.68,103.98
+ORD-11726,2025-06-30,CUST-391,Wireless Mouse,Electronics,Central,2,51.91,27.39
+ORD-11727,2025-03-02,CUST-123,Laptop Pro 14,Electronics,Highlands,4,,4053.37
+ORD-11728,2025-10-22,CUST-349,Standing Desk,Furniture,Central,2,846.28,564.57
+ORD-11729,2025-07-23,CUST-366,Desk Lamp,Office,South,2,70.07,40.15
+ORD-11730,2025-11-10,CUST-277,Antivirus 1Y,Software,Highlands,5,267.33,52.07
+ORD-11731,2026-05-07,CUST-341,Printer Paper A4,Office,North,2,12.0,5.95
+ORD-11732,2025-04-19,CUST-294,Antivirus 1Y,Software,Mekong Delta,4,,29.99
+ORD-11733,2025-07-07,CUST-256,Antivirus 1Y,Software,Mekong Delta,1,37.56,7.4
+ORD-11734,2025-03-16,CUST-089,Gel Pen Box,Office,Central,3,12.45,5.51
+ORD-11735,2026-10-15,CUST-316,Desk Lamp,Office,North,2,63.43,37.12
+ORD-11736,2026-02-22,CUST-101,Gel Pen Box,Office,Central,4,16.17,7.32
+ORD-11737,2026-03-31,CUST-272,Office Chair,Furniture,Central,2,459.72,279.92
+ORD-11738,2026-10-05,CUST-127,Gel Pen Box,Office,Central,3,11.41,4.98
+ORD-11739,2026-06-30,CUST-161,Office Suite 1Y,Software,Mekong Delta,5,460.01,111.39
+ORD-11740,2025-11-05,CUST-274,Wireless Mouse,Electronics,Central,5,143.44,79.71
+ORD-11741,2025-08-21,CUST-103,Gel Pen Box,Office,Highlands,3,11.43,5.27
+ORD-11742,2026-09-30,CUST-350,Office Chair,Furniture,Highlands,2,400.58,242.75
+ORD-11743,2025-03-15,CUST-048,Laptop Pro 14,Electronics,Central,4,4585.6,3500.35
+ORD-11744,2025-01-31,CUST-281,Standing Desk,Furniture,Highlands,2,908.46,595.3
+ORD-11745,2025-11-30,CUST-318,Antivirus 1Y,Software,Highlands,5,238.06,46.17
+ORD-11746,2026-05-27,CUST-336,4K Monitor,Electronics,Highlands,2,796.66,547.15
+ORD-11747,2025-03-29,CUST-037,Gel Pen Box,Office,Highlands,4,16.0,7.17
+ORD-11748,2026-09-19,CUST-074,Office Chair,Furniture,Highlands,1,213.73,122.25
+ORD-11749,2025-01-30,CUST-338,Gel Pen Box,Office,North,5,19.05,8.61
+ORD-11750,2025-01-26,CUST-259,Office Suite 1Y,Software,North,1,104.49,27.29
+ORD-11751,2025-07-08,CUST-042,Office Suite 1Y,Software,South,1,89.68,22.89
+ORD-11752,2026-03-29,CUST-144,Laptop Pro 14,Electronics,South,1,1151.53,916.71
+ORD-11753,2026-03-31,CUST-183,4K Monitor,Electronics,Mekong Delta,3,1148.09,793.82
+ORD-11754,2026-09-20,CUST-153,Gel Pen Box,Office,Central,1,4.12,1.78
+ORD-11755,2026-10-24,CUST-143,Printer Paper A4,Office,South,4,23.06,11.67
+ORD-11756,2025-09-28,CUST-265,Desk Lamp,Office,South,5,190.92,112.05
+ORD-11757,2026-07-26,CUST-064,Wireless Mouse,Electronics,South,5,125.23,72.22
+ORD-11758,2026-04-26,CUST-164,Wireless Mouse,Electronics,Mekong Delta,1,26.87,15.49
+ORD-11759,2026-09-03,CUST-326,Office Suite 1Y,Software,Mekong Delta,4,360.44,89.46
+ORD-11760,2026-04-11,CUST-158,Printer Paper A4,Office,Mekong Delta,4,25.51,13.2
+ORD-11761,2025-05-14,CUST-289,Printer Paper A4,Office,Central,1,5.62,2.67
+ORD-11762,2026-07-03,CUST-119,4K Monitor,Electronics,Highlands,4,1537.42,1070.48
+ORD-11763,2026-03-06,CUST-056,Laptop Pro 14,Electronics,South,2,2306.72,1750.45
+ORD-11764,2025-03-01,CUST-249,Laptop Pro 14,Electronics,Highlands,2,2240.49,1780.42
+ORD-11765,2025-12-21,CUST-054,Office Chair,Furniture,South,2,535.21,335.02
+ORD-11766,2026-09-01,CUST-115,Laptop Pro 14,Electronics,Mekong Delta,3,3891.11,3069.65
+ORD-11767,2026-09-04,CUST-241,Gel Pen Box,Office,Mekong Delta,2,7.29,3.34
+ORD-11768,2025-10-21,CUST-103,Office Chair,Furniture,South,2,386.8,223.77
+ORD-11769,2025-06-29,CUST-358,Office Suite 1Y,Software,Highlands,2,205.57,49.65
+ORD-11770,2026-04-13,CUST-204,Wireless Mouse,Electronics,Mekong Delta,5,133.71,70.18
+ORD-11771,2026-03-16,CUST-196,Laptop Pro 14,Electronics,Central,2,2232.01,1656.38
+ORD-11772,2026-04-16,CUST-359,4K Monitor,Electronics,Central,4,1623.02,1215.68
+ORD-11773,2025-11-03,CUST-059,Office Suite 1Y,Software,Mekong Delta,2,242.47,63.21
+ORD-11774,2026-02-21,CUST-307,Office Chair,Furniture,Mekong Delta,5,987.42,618.94
+ORD-11775,2026-04-05,CUST-075,Office Suite 1Y,Software,Central,5,530.37,138.48
+ORD-11776,2025-08-19,CUST-345,4K Monitor,Electronics,North,1,346.22,240.19
+ORD-11777,2025-11-27,CUST-266,Office Chair,Furniture,Mekong Delta,3,745.33,449.85
+ORD-11778,2026-10-18,CUST-111,Laptop Pro 14,Electronics,Mekong Delta,5,5431.17,4322.05
+ORD-11779,2026-01-12,CUST-162,Desk Lamp,Office,Mekong Delta,3,111.62,65.31
+ORD-11780,2026-01-20,CUST-288,Office Chair,Furniture,North,5,1087.14,619.82
+ORD-11781,2025-06-16,CUST-072,Office Chair,Furniture,Highlands,3,663.25,391.23
+ORD-11782,2026-03-29,CUST-078,Printer Paper A4,Office,South,4,22.87,11.34
+ORD-11783,2025-06-19,CUST-288,Office Suite 1Y,Software,South,3,296.23,75.76
+ORD-11784,2026-08-20,CUST-237,Office Chair,Furniture,Highlands,5,1069.14,645.63
+ORD-11785,2025-08-09,CUST-281,Office Chair,Furniture,Mekong Delta,5,945.23,563.14
+ORD-11786,2026-10-11,CUST-034,Laptop Pro 14,Electronics,Central,3,3842.72,2970.53
+ORD-11787,2026-08-03,CUST-169,Wireless Mouse,Electronics,Mekong Delta,3,74.37,39.71
+ORD-11788,2025-06-11,CUST-391,Gel Pen Box,Office,Central,4,16.16,7.19
+ORD-11789,2026-06-03,CUST-301,Gel Pen Box,Office,Highlands,2,8.65,4.06
+ORD-11790,2025-01-24,CUST-231,Laptop Pro 14,Electronics,Mekong Delta,3,3459.33,2801.34
+ORD-11791,2026-03-22,CUST-074,Desk Lamp,Office,Central,1,33.13,19.71
+ORD-11792,2025-09-15,CUST-063,Standing Desk,Furniture,Central,5,2082.37,1302.87
+ORD-11793,2026-11-08,CUST-080,Standing Desk,Furniture,Central,2,1107.97,700.53
+ORD-11794,2026-07-05,CUST-393,Office Chair,Furniture,Highlands,3,628.57,367.43
+ORD-11795,2026-11-07,CUST-241,Laptop Pro 14,Electronics,South,3,4940.16,3897.74
+ORD-11796,2026-03-24,CUST-231,Office Chair,Furniture,Central,1,194.29,121.7
+ORD-11797,2025-04-30,CUST-094,Antivirus 1Y,Software,North,2,79.4,15.62
+ORD-11798,2025-03-14,CUST-106,Desk Lamp,Office,Central,1,38.43,23.09
+ORD-11799,2025-02-23,CUST-140,Laptop Pro 14,Electronics,Central,3,3620.88,2946.17
+ORD-11800,2026-05-23,CUST-072,Desk Lamp,Office,North,1,36.74,21.73
+ORD-11801,2025-01-19,CUST-380,Desk Lamp,Office,Mekong Delta,3,99.96,58.56
+ORD-11802,2026-01-20,CUST-119,Office Chair,Furniture,Mekong Delta,4,799.71,490.75
+ORD-11803,2025-03-29,CUST-090,Office Suite 1Y,Software,Central,5,538.33,132.34
+ORD-11804,2025-08-20,CUST-290,4K Monitor,Electronics,Mekong Delta,2,741.19,544.89
+ORD-11805,2025-05-15,CUST-017,Printer Paper A4,Office,South,5,32.67,16.2
+ORD-11806,2025-05-27,CUST-243,Desk Lamp,Office,Mekong Delta,4,138.32,83.46
+ORD-11807,2026-07-07,CUST-323,Gel Pen Box,Office,South,1,4.26,1.9
+ORD-11808,2025-02-26,CUST-018,Office Chair,Furniture,South,3,663.99,389.73
+ORD-11809,2025-06-28,CUST-272,Office Chair,Furniture,South,2,401.8,243.61
+ORD-11810,2026-09-29,CUST-103,Gel Pen Box,Office,North,3,11.3,4.88
+ORD-11811,2025-12-20,CUST-274,Antivirus 1Y,Software,Central,3,150.62,31.29
+ORD-11812,2025-08-07,CUST-389,4K Monitor,Electronics,Highlands,4,1632.89,1145.25
+ORD-11813,2025-08-26,CUST-228,4K Monitor,Electronics,Central,2,#VALUE!,521.01
+ORD-11814,2026-09-26,CUST-153,Office Chair,Furniture,Highlands,2,434.45,273.08
+ORD-11815,2025-05-20,CUST-334,Gel Pen Box,Office,Mekong Delta,5,19.57,8.97
+ORD-11816,2025-05-08,CUST-216,4K Monitor,Electronics,Mekong Delta,3,1043.22,760.55
+ORD-11817,2026-01-30,CUST-113,Antivirus 1Y,Software, Highlands ,2,80.63,15.73
+ORD-11818,2026-09-07,CUST-204,Office Suite 1Y,Software,Central,4,359.09,93.62
+ORD-11819,2025-09-15,CUST-199,Office Chair,Furniture,Highlands,5,1031.78,637.74
+ORD-11820,2026-11-10,CUST-340,Wireless Mouse,Electronics,Highlands,4,115.35,66.01
+ORD-11821,2025-12-25,CUST-311,Office Suite 1Y,Software,South,1,126.84,31.54
+ORD-11822,2025-08-14,CUST-009,Office Suite 1Y,Software,Mekong Delta,2,217.04,54.77
+ORD-11823,2025-07-27,CUST-287,4K Monitor,Electronics, Mekong Delta ,5,1850.84,1310.62
+ORD-11824,2025-07-19,CUST-384,Antivirus 1Y,Software,North,4,157.72,32.07
+ORD-11825,2026-02-23,CUST-032,Office Suite 1Y,Software,North,5,468.97,121.37
+ORD-11826,2025-03-27,CUST-166,Wireless Mouse,Electronics,Mekong Delta,3,79.68,45.07
+ORD-11827,2025-08-15,CUST-082,Office Chair,Furniture,South,2,455.35,263.31
+ORD-11828,2025-04-19,CUST-065,Antivirus 1Y,Software,Central,4,174.38,33.94
+ORD-11829,2025-05-25,CUST-122,Gel Pen Box,Office, North ,3,13.02,6.09
+ORD-11830,2026-11-12,CUST-370,Laptop Pro 14,Electronics,Central,1,1506.01,1159.75
+ORD-11831,2025-02-10,CUST-071,Gel Pen Box,Office,Mekong Delta,5,21.83,9.69
+ORD-11832,2025-09-05,CUST-067,Laptop Pro 14,Electronics,Highlands,5,5585.62,4309.41
+ORD-11833,2025-02-06,CUST-052,Laptop Pro 14,Electronics,North,1,1174.72,937.4
+ORD-11834,2025-02-17,CUST-275,Gel Pen Box,Office,Central,5,18.8,8.25
+ORD-11835,2026-06-09,,Desk Lamp,Office,South,4,141.89,78.87
+ORD-11836,2025-10-17,CUST-375,Desk Lamp,Office,Central,5,180.81,109.42
+ORD-11837,2025-05-15,CUST-328,Office Suite 1Y,Software,South,5,517.89,129.31
+ORD-11838,2025-08-10,CUST-389,Office Chair,Furniture,Mekong Delta,1,219.5,130.01
+ORD-11839,2025-10-19,CUST-309,4K Monitor,Electronics,Mekong Delta,5,1994.06,1410.09
+ORD-11840,2025-02-14,CUST-237,Printer Paper A4,Office,North,3,17.62,8.46
+ORD-11841,2025-04-26,CUST-156,Printer Paper A4,Office,Mekong Delta,4,23.53,11.59
+ORD-11842,2026-11-09,CUST-297,Desk Lamp,Office,North,2,95.36,52.59
+ORD-11843,2026-04-20,CUST-345,Standing Desk,Furniture,Highlands,3,1327.07,843.42
+ORD-11844,2025-03-16,CUST-138,Office Suite 1Y,Software,North,1,103.05,25.04
+ORD-11845,2025-11-17,CUST-333,Office Chair,Furniture,North,3,827.24,505.86
+ORD-11846,2026-03-15,CUST-148,Standing Desk,Furniture,Mekong Delta,4,1969.32,1256.53
+ORD-11847,2025-01-22,CUST-394,Antivirus 1Y,Software,South,2,76.93,15.46
+ORD-11848,2025-03-06,CUST-348,Office Chair,Furniture,Highlands,5,1009.22,577.47
+ORD-11849,2026-01-11,CUST-311,Standing Desk,Furniture,Mekong Delta,1,410.7,276.75
+ORD-11850,2026-08-13,CUST-280,Desk Lamp,Office,Highlands,2,70.95,41.05
+ORD-11851,2025-05-13,,Antivirus 1Y,Software,North,2,82.24,16.59
+ORD-11852,2025-07-16,CUST-274,Wireless Mouse,Electronics,South,2,53.28,29.01
+ORD-11853,2026-05-22,CUST-086,Wireless Mouse,Electronics,Central,3,69.96,39.14
+ORD-11854,2026-01-16,CUST-332,Office Suite 1Y,Software,South,2,198.42,47.82
+ORD-11855,2025-01-16,CUST-283,Gel Pen Box,Office,Mekong Delta,1,3.64,1.7
+ORD-11856,2026-05-26,CUST-080,Desk Lamp,Office,Highlands,5,175.89,103.8
+ORD-11857,2025-03-21,CUST-010,Desk Lamp,Office,North,5,188.84,105.93
+ORD-11858,2025-12-11,CUST-194,Desk Lamp,Office,South,5,213.19,129.6
+ORD-11859,2025-03-24,CUST-218,Printer Paper A4,Office,South,5,31.54,15.17
+ORD-11860,2025-10-14,CUST-219,Office Chair,Furniture,Mekong Delta,3,592.95,360.6
+ORD-11861,2026-02-02,CUST-077,Standing Desk,Furniture,Mekong Delta,3,1410.25,908.33
+ORD-11862,2026-04-05,CUST-199,Office Chair,Furniture,South,3,638.36,375.84
+ORD-11863,2025-04-29,CUST-054,Wireless Mouse,Electronics,Mekong Delta,3,73.29,40.64
+ORD-11864,2026-02-09,CUST-226,Printer Paper A4,Office,North,3,18.61,9.26
+ORD-11865,2026-04-29,CUST-002,Standing Desk,Furniture,Central,1,410.48,268.07
+ORD-11866,2026-08-25,CUST-393,Desk Lamp,Office,Central,4,148.28,83.16
+ORD-11867,2026-02-10,CUST-275,Printer Paper A4,Office,Mekong Delta,4,25.6,13.22
+ORD-11868,2025-07-26,CUST-285,4K Monitor,Electronics,Highlands,1,408.89,299.87
+ORD-11869,2025-12-12,CUST-254,Gel Pen Box,Office,South,1,5.14,2.22
+ORD-11870,2026-03-29,CUST-377,4K Monitor,Electronics,North,5,2035.59,1406.05
+ORD-11871,2025-07-13,CUST-211,Office Chair,Furniture,Highlands,2,448.8,281.85
+ORD-11872,2025-08-01,CUST-221,Wireless Mouse,Electronics,Central,2,52.9,30.45
+ORD-11873,2026-02-13,CUST-084,4K Monitor,Electronics,North,3,1027.8,768.3
+ORD-11874,2026-08-14,CUST-305,Standing Desk,Furniture,South,4,1902.25,1273.38
+ORD-11875,2026-10-09,CUST-286,Standing Desk,Furniture,Highlands,3,1261.49,804.21
+ORD-11876,2025-11-18,CUST-165,Laptop Pro 14,Electronics,Highlands,2,3218.23,2493.63
+ORD-11877,2026-04-15,CUST-131,Laptop Pro 14,Electronics,Highlands,4,4426.0,3604.84
+ORD-11878,2026-10-30,CUST-062,Printer Paper A4,Office,Central,1,6.57,3.15
+ORD-11879,2026-10-20,CUST-217,Wireless Mouse,Electronics,Highlands,2,53.93,29.81
+ORD-11880,2025-11-24,CUST-262,Laptop Pro 14,Electronics,South,5,7737.59,6127.81
+ORD-11881,2025-12-14,CUST-019,Antivirus 1Y,Software,Central,3,146.69,29.4
+ORD-11882,2025-07-31,CUST-179,Desk Lamp,Office,Mekong Delta,2,74.23,41.01
+ORD-11883,2025-07-15,CUST-205,Standing Desk,Furniture,Highlands,1,425.86,275.41
+ORD-11884,2026-07-12,CUST-324,Laptop Pro 14,Electronics,Mekong Delta,2,2169.22,1747.31
+ORD-11885,2026-01-15,CUST-278,Wireless Mouse,Electronics,Mekong Delta,4,105.47,60.57
+ORD-11886,2025-07-22,CUST-319,Desk Lamp,Office,South,1,36.46,22.06
+ORD-11887,2025-10-06,CUST-359,4K Monitor,Electronics,Highlands,5,2047.29,1477.99
+ORD-11888,2025-04-09,CUST-365,Laptop Pro 14,Electronics,South,1,1213.6,901.01
+ORD-11889,2026-06-21,CUST-352,Laptop Pro 14,Electronics,Central,5,5594.32,4442.59
+ORD-11890,2025-07-18,CUST-228,Office Chair,Furniture,South,2,398.18,247.51
+ORD-11891,2025-07-18,CUST-311,Office Suite 1Y,Software,Central,2,199.14,52.08
+ORD-11892,2025-01-07,CUST-225,Printer Paper A4,Office,South,2,13.03,6.55
+ORD-11893,2025-03-14,CUST-098,Wireless Mouse,Electronics,South,1,25.59,14.73
+ORD-11894,2025-09-07,CUST-055,Standing Desk,Furniture,North,3,1440.18,954.36
+ORD-11895,2026-06-01,CUST-239,Antivirus 1Y,Software,Highlands,5,190.59,36.36
+ORD-11896,2026-11-03,CUST-372,Office Suite 1Y,Software,Highlands,1,129.67,31.16
+ORD-11897,2026-10-17,CUST-058,4K Monitor,Electronics,South,2,701.05,488.74
+ORD-11898,2025-07-18,CUST-126,Printer Paper A4,Office,Mekong Delta,1,6.57,3.29
+ORD-11899,2026-05-30,CUST-367,Office Chair,Furniture,Highlands,5,1060.73,646.73
+ORD-11900,2025-09-04,CUST-260,Office Chair,Furniture,Central,4,890.26,549.74
+ORD-11901,2025-04-11,CUST-349,Desk Lamp,Office,Highlands,5,181.22,103.01
+ORD-11902,2026-09-11,CUST-122,Office Suite 1Y,Software,Mekong Delta,5,469.64,114.44
+ORD-11903,2025-10-14,CUST-269,Antivirus 1Y,Software,Mekong Delta,3,116.83,23.26
+ORD-11904,2025-05-16,CUST-317,Antivirus 1Y,Software,Highlands,4,164.09,33.81
+ORD-11905,2025-10-04,CUST-082,Office Suite 1Y,Software,Central,3,323.78,77.08
+ORD-11906,2025-07-13,CUST-249,Gel Pen Box,Office,Central,2,7.45,3.31
+ORD-11907,2026-01-04,CUST-212,Printer Paper A4,Office,Mekong Delta,2,10.8,5.33
+ORD-11908,2025-06-13,CUST-175,Standing Desk,Furniture,Mekong Delta,1,448.76,292.41
+ORD-11909,2025-01-31,CUST-143,Gel Pen Box,Office,Central,3,12.89,5.56
+ORD-11910,2026-11-10,CUST-264,Office Chair,Furniture,Highlands,4,1081.38,643.02
+ORD-11911,2026-01-06,CUST-081,Standing Desk,Furniture,South,5,2047.77,1395.99
+ORD-11912,2026-03-21,CUST-168,Standing Desk,Furniture,North,4,1700.05,1078.54
+ORD-11913,2025-04-23,CUST-075,Desk Lamp,Office,Highlands,5,162.91,95.84
+ORD-11914,2026-03-05,CUST-046,Antivirus 1Y,Software,Highlands,1,41.07,8.37
+ORD-11915,2025-05-03,CUST-035,Printer Paper A4,Office,Mekong Delta,5,31.36,15.84
+ORD-11916,2026-03-20,CUST-272,Wireless Mouse,Electronics,Mekong Delta,1,24.22,13.06
+ORD-11917,2026-09-17,CUST-331,Laptop Pro 14,Electronics,Mekong Delta,4,4714.69,3680.64
+ORD-11918,2025-09-19,CUST-003,Office Chair,Furniture,Central,3,647.28,387.54
+ORD-11919,2025-06-29,CUST-005,Wireless Mouse,Electronics,Central,4,97.85,51.2
+ORD-11920,2025-12-22,CUST-395,Wireless Mouse,Electronics,North,2,56.97,30.77
+ORD-11921,2025-09-19,CUST-052,Office Chair,Furniture,South,5,1088.8,650.68
+ORD-11922,2025-07-27,CUST-129,Laptop Pro 14,Electronics,Mekong Delta,4,5230.82,3924.86
+ORD-11923,2025-08-26,CUST-061,Office Suite 1Y,Software,North,2,186.44,46.57
+ORD-11924,2026-08-05,CUST-170,Laptop Pro 14,Electronics,South,3,3436.24,2812.17
+ORD-11925,2026-09-30,CUST-196,4K Monitor,Electronics,Highlands,2,695.54,498.63
+ORD-11926,2025-07-22,CUST-239,Standing Desk,Furniture,North,4,1940.13,1242.12
+ORD-11927,2026-11-11,CUST-147,Laptop Pro 14,Electronics,North,4,5618.74,4482.97
+ORD-11928,2025-06-07,CUST-269,Laptop Pro 14,Electronics,Highlands,4,5065.15,3806.92
+ORD-11929,2026-02-24,CUST-124,Gel Pen Box,Office,Mekong Delta,2,8.44,3.7
+ORD-11930,2025-10-07,CUST-312,Desk Lamp,Office,North,1,33.3,19.94
+ORD-11931,2025-12-16,CUST-077,Laptop Pro 14,Electronics,North,4,5791.96,4307.8
+ORD-11932,2026-02-07,CUST-196,Wireless Mouse,Electronics,Central,4,92.99,49.43
+ORD-11933,2025-03-19,CUST-090,Office Chair,Furniture,Central,2,401.21,233.75
+ORD-11934,2025-08-24,CUST-191,Gel Pen Box,Office,Central,2,7.87,3.38
+ORD-11935,2025-01-25,CUST-246,Wireless Mouse,Electronics,Highlands,4,97.0,51.38
+ORD-11936,2025-03-04,CUST-286,Office Chair,Furniture,Highlands,4,756.66,440.15
+ORD-11937,2025-02-08,CUST-397,Laptop Pro 14,Electronics,North,3,3622.57,2911.12
+ORD-11938,2026-08-02,CUST-291,4K Monitor,Electronics,Highlands,3,1197.16,898.62
+ORD-11939,2026-11-15,CUST-044,Printer Paper A4,Office,North,5,36.44,17.97
+ORD-11940,2025-01-15,CUST-212,Wireless Mouse,Electronics,Highlands,2,48.78,27.54
+ORD-11941,2025-07-09,CUST-301,Standing Desk,Furniture,South,1,453.37,303.09
+ORD-11942,2025-10-07,CUST-004,Desk Lamp,Office,Highlands,4,144.48,85.68
+ORD-11943,2026-01-27,CUST-278,Wireless Mouse,Electronics,Highlands,5,122.54,69.8
+ORD-11944,2026-07-01,CUST-218,Laptop Pro 14,Electronics,Central,4,5013.79,4023.79
+ORD-11945,2026-07-27,CUST-351,Standing Desk,Furniture,South,2,834.71,530.08
+ORD-11946,2025-04-21,CUST-157,Standing Desk,Furniture,Mekong Delta,1,422.37,263.6
+ORD-11947,2025-07-06,CUST-335,Printer Paper A4,Office,South,5,30.99,15.37
+ORD-11948,2026-09-27,CUST-393,Wireless Mouse,Electronics,Highlands,4,101.3,53.5
+ORD-11949,2026-10-31,CUST-197,Laptop Pro 14,Electronics,Highlands,2,2486.03,1973.19
+ORD-11950,2025-12-16,CUST-179,Laptop Pro 14,Electronics,South,1,1589.42,1207.18
+ORD-11951,2026-02-16,CUST-228,Antivirus 1Y,Software,Mekong Delta,2,74.51,14.53
+ORD-11952,2025-04-05,CUST-093,Standing Desk,Furniture,North,4,1841.78,1176.62
+ORD-11953,2026-07-19,CUST-094,Gel Pen Box,Office,Mekong Delta,5,21.54,9.53
+ORD-11954,2026-02-03,CUST-224,Printer Paper A4,Office,Central,4,24.44,12.34
+ORD-11955,2025-04-04,CUST-065,Standing Desk,Furniture,North,2,883.59,561.7
+ORD-11956,2026-11-02,CUST-085,Desk Lamp,Office,South,1,46.22,25.53
+ORD-11957,2026-06-29,CUST-371,Printer Paper A4,Office,Mekong Delta,1,6.49,3.35
+ORD-11958,2025-08-27,CUST-234,Office Chair,Furniture,Central,5,1147.14,675.43
+ORD-11959,2026-08-19,CUST-086,Office Suite 1Y,Software,Highlands,3,314.37,81.71
+ORD-11960,2025-03-03,CUST-160,Laptop Pro 14,Electronics,Highlands,2,2467.23,1997.52
+ORD-11961,2026-08-28,CUST-209,Desk Lamp,Office,Mekong Delta,3,109.65,61.55
+ORD-11962,2025-01-12,CUST-026,Desk Lamp,Office,Central,5,176.95,103.33
+ORD-11963,2025-09-27,CUST-227,Laptop Pro 14,Electronics,Highlands,5,5497.93,4387.53
+ORD-11964,2026-01-31,CUST-278,Office Suite 1Y,Software, North ,1,92.65,22.35
+ORD-11965,2026-02-18,CUST-008,Wireless Mouse,Electronics,Central,5,131.97,74.83
+ORD-11966,2026-06-14,CUST-319,4K Monitor,Electronics,South,3,1248.65,867.56
+ORD-11967,2025-04-04,CUST-156,Office Chair,Furniture,Central,2,428.19,248.8
+ORD-11968,2025-01-09,CUST-382,4K Monitor,Electronics,South,5,1806.22,1263.27
+ORD-11969,2025-09-25,CUST-161,4K Monitor,Electronics,Central,4,1627.38,1121.04
+ORD-11970,2025-10-02,CUST-037,Printer Paper A4,Office,Central,3,17.66,8.96
+ORD-11971,2026-01-15,CUST-114,Standing Desk,Furniture,North,4,1934.91,1292.15
+ORD-11972,2026-07-14,CUST-122,Office Chair,Furniture,North,1,225.95,131.12
+ORD-11973,2025-12-05,CUST-111,Gel Pen Box,Office,Mekong Delta,2,10.44,4.76
+ORD-11974,2025-04-11,CUST-200,Wireless Mouse,Electronics,Highlands,1,23.26,12.92
+ORD-11975,2026-06-21,CUST-118,Laptop Pro 14,Electronics,Highlands,5,5443.27,4333.38
+ORD-11976,2025-05-30,CUST-098,Desk Lamp,Office,Central,4,137.02,77.4
+ORD-11977,2025-07-28,CUST-348,Wireless Mouse,Electronics,North,3,72.29,38.52
+ORD-11978,2025-05-02,CUST-313,Standing Desk,Furniture,South,-1,2180.01,1380.01
+ORD-11979,2025-10-08,CUST-347,Office Suite 1Y,Software,Central,5,526.04,128.02
+ORD-11980,2025-07-04,CUST-200,Antivirus 1Y,Software,Highlands,2,81.93,16.27
+ORD-11981,2025-07-02,CUST-377,Standing Desk,Furniture,South,5,2265.91,1526.97
+ORD-11982,2025-11-24,CUST-164,Office Suite 1Y,Software,South,4,519.48,127.85
+ORD-11983,2025-10-31,CUST-101,Laptop Pro 14,Electronics,Highlands,4,4771.01,3893.62
+ORD-11984,2026-05-02,CUST-140,Antivirus 1Y,Software,Mekong Delta,2,81.77,15.77
+ORD-11985,2026-10-26,CUST-188,4K Monitor,Electronics,Mekong Delta,3,1210.57,847.02
+ORD-11986,2026-02-13,CUST-175,Antivirus 1Y,Software,Highlands,1,43.47,8.36
+ORD-11987,2025-02-17,CUST-349,Wireless Mouse,Electronics,Highlands,2,52.65,29.52
+ORD-11988,2026-09-17,CUST-289,Office Suite 1Y,Software,Central,1,97.98,23.99
+ORD-11989,2025-12-12,CUST-071,Wireless Mouse,Electronics,Mekong Delta,1,30.19,16.56
+ORD-11990,2025-05-29,CUST-269,Desk Lamp,Office,Central,2,72.11,42.32
+ORD-11991,2025-06-18,CUST-109,Laptop Pro 14,Electronics,Highlands,3,3510.17,2753.64
+ORD-11992,2025-04-16,CUST-067,Gel Pen Box,Office,Central,2,8.01,3.75
+ORD-11993,2026-01-04,CUST-342,Office Chair,Furniture,South,4,901.48,558.6
+ORD-11994,2025-03-31,CUST-119,Antivirus 1Y,Software,North,1,36.63,7.63
+ORD-11995,2026-05-10,CUST-311,Laptop Pro 14,Electronics,Central,4,4920.11,3864.38
+ORD-11996,2026-10-13,CUST-330,Office Chair,Furniture,Mekong Delta,4,856.28,502.52
+ORD-11997,2026-11-05,CUST-046,Desk Lamp,Office,South,5,198.27,119.39
+ORD-11998,2026-07-27,CUST-057,Office Suite 1Y,Software,North,1,96.34,25.13
+ORD-11999,2026-07-31,CUST-044,Standing Desk,Furniture,Mekong Delta,1,446.77,294.53
+ORD-10278,2025-02-05,CUST-047,Desk Lamp,Office,Central,1,#VALUE!,21.52
+ORD-10492,2026-09-28,CUST-036,Desk Lamp,Office,Central,5,161.49,97.86
+ORD-11266,2026-04-06,CUST-341,Printer Paper A4,Office,South,5,27.32,13.11
+ORD-10557,2026-10-09,CUST-312,Laptop Pro 14,Electronics,Highlands,4,4831.12,3754.18
+ORD-10871,2025-05-31,CUST-070,Gel Pen Box,Office,South,3,12.88,6.04
+ORD-11622,2025-05-25,CUST-183,Office Chair,Furniture,North,4,866.83,518.91
+ORD-10891,2025-07-02,CUST-076,Wireless Mouse,Electronics,Mekong Delta,2,46.72,24.52
+ORD-11749,2025-01-30,CUST-338,Gel Pen Box,Office,North,5,19.05,8.61
+ORD-11867,2026-02-10,CUST-275,Printer Paper A4,Office,Mekong Delta,4,25.6,13.22
+ORD-11798,2025-03-14,CUST-106,Desk Lamp,Office,Central,1,38.43,23.09
+ORD-10547,2025-03-04,CUST-073,Antivirus 1Y,Software,South,2,81.48,16.68
+ORD-11896,2026-11-03,CUST-372,Office Suite 1Y,Software,Highlands,1,129.67,31.16
+ORD-10840,2025-12-06,CUST-334,Gel Pen Box,Office,Central,1,5.43,2.45
+ORD-11920,2025-12-22,CUST-395,Wireless Mouse,Electronics,North,2,56.97,30.77
+ORD-11437,2026-05-23,CUST-313,Antivirus 1Y,Software,Mekong Delta,5,218.16,43.2
+ORD-11317,2026-07-18,CUST-100,Wireless Mouse,Electronics,North,4,107.55,62.07
+ORD-11143,2025-08-17,CUST-032,Office Chair,Furniture,Mekong Delta,2,448.14,268.44
+ORD-11306,2025-01-15,CUST-285,Standing Desk,Furniture,South,1,430.29,271.96
+ORD-11148,2025-07-25,CUST-298,Printer Paper A4,Office,Mekong Delta,2,11.1,5.67
+ORD-10581,2025-12-08,CUST-151,Desk Lamp,Office,Mekong Delta,1,41.1,24.61

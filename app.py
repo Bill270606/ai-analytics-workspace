@@ -1,19 +1,27 @@
 """Entry point. Run with:  streamlit run app.py
 
-app.py only sets up the theme and the sidebar navigation.
-Each page lives in ui/pages/ and contains display code only.
+app.py sets up the theme, the database and the sidebar navigation.
+Nobody sees the app pages before signing in: without a user in the session,
+only the login page is registered.
 """
 
 import streamlit as st
 
 from config.settings import APP_NAME
 from db.connection import init_db
+from ui.auth import login_page, logout
+from ui.state import current_user
 from ui.theme import apply_theme
 
 apply_theme()
 
 # Create the database and tables on first run (no-op afterwards).
 init_db()
+
+user = current_user()
+if user is None:
+    st.navigation([st.Page(login_page, title="Sign in", icon=":material/login:")]).run()
+    st.stop()
 
 # Pages grouped into sidebar sections. st.navigation builds the sidebar menu for us.
 pages = {
@@ -33,5 +41,8 @@ pages = {
 
 with st.sidebar:
     st.markdown(f"### {APP_NAME}")
+    st.caption(f"{user['company_name']} · {user['email']}")
+    if st.button("Sign out", icon=":material/logout:"):
+        logout()
 
 st.navigation(pages).run()

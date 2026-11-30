@@ -79,3 +79,100 @@ def log_action(conn: sqlite3.Connection, company_id: int, user_id: int | None,
         "INSERT INTO audit_log (company_id, user_id, action, details) VALUES (?, ?, ?, ?)",
         (company_id, user_id, action, details),
     )
+
+
+# ---------- Dataset files and versions ----------
+# Versions are reached through their dataset, so every query joins datasets and
+# checks company_id there.
+
+def set_dataset_path(conn: sqlite3.Connection, company_id: int, dataset_id: int, path: str) -> None:
+    conn.execute("UPDATE datasets SET original_path = ? WHERE id = ? AND company_id = ?",
+                 (path, dataset_id, company_id))
+
+
+def add_version(conn: sqlite3.Connection, company_id: int, dataset_id: int, path: str,
+                column_mapping: str | None = None, parent_version: int | None = None) -> int:
+    """Create the next version number for a dataset. Returns the new version number."""
+    if get_dataset(conn, company_id, dataset_id) is None:
+        raise PermissionError("Dataset not found for this company.")
+    row = conn.execute("SELECT COALESCE(MAX(version), 0) + 1 AS v FROM dataset_versions WHERE dataset_id = ?",
+                       (dataset_id,)).fetchone()
+    version = row["v"]
+    conn.execute(
+        "INSERT INTO dataset_versions (dataset_id, version, path, column_mapping, parent_version) "
+        "VALUES (?, ?, ?, ?, ?)",
+        (dataset_id, version, path, column_mapping, parent_version),
+    )
+    return version
+
+
+def list_versions(conn: sqlite3.Connection, company_id: int, dataset_id: int) -> list[sqlite3.Row]:
+    return conn.execute(
+        "SELECT v.* FROM dataset_versions v JOIN datasets d ON d.id = v.dataset_id "
+        "WHERE v.dataset_id = ? AND d.company_id = ? ORDER BY v.version",
+        (dataset_id, company_id),
+    ).fetchall()
+
+
+def get_version(conn: sqlite3.Connection, company_id: int, dataset_id: int,
+                version: int | None = None) -> sqlite3.Row | None:
+    """A specific version, or the latest one when version is None."""
+    sql = ("SELECT v.* FROM dataset_versions v JOIN datasets d ON d.id = v.dataset_id "
+           "WHERE v.dataset_id = ? AND d.company_id = ?")
+    params: list = [dataset_id, company_id]
+    if version is not None:
+        sql += " AND v.version = ?"
+        params.append(version)
+    return conn.execute(sql + " ORDER BY v.version DESC LIMIT 1", params).fetchone()
+
+
+def set_column_mapping(conn: sqlite3.Connection, company_id: int, version_id: int, mapping_json: str) -> None:
+    conn.execute(
+        "UPDATE dataset_versions SET column_mapping = ? WHERE id = ? AND dataset_id IN "
+        "(SELECT id FROM datasets WHERE company_id = ?)",
+        (mapping_json, version_id, company_id),
+    )
+
+
+# ---------- Quality reports and cleaning decisions ----------
+
+def save_quality_report(conn: sqlite3.Connection, version_id: int, report_json: str) -> None:
+    conn.execute("INSERT INTO quality_reports (version_id, report_json) VALUES (?, ?)",
+                 (version_id, report_json))
+
+
+def get_quality_report(conn: sqlite3.Connection, company_id: int, version_id: int) -> sqlite3.Row | None:
+    return conn.execute(
+        "SELECT q.* FROM quality_reports q JOIN dataset_versions v ON v.id = q.version_id "
+        "JOIN datasets d ON d.id = v.dataset_id WHERE q.version_id = ? AND d.company_id = ? "
+        "ORDER BY q.id DESC LIMIT 1",
+        (version_id, company_id),
+    ).fetchone()
+
+
+def record_cleaning_decision(conn: sqlite3.Connection, company_id: int, dataset_id: int, user_id: int | None,
+                             op_type: str, params_json: str, status: str) -> None:
+    """Store an approved/rejected/applied cleaning operation (the human-in-the-loop record)."""
+    if get_dataset(conn, company_id, dataset_id) is None:
+        raise PermissionError("Dataset not found for this company.")
+    conn.execute(
+        "INSERT INTO cleaning_operations (dataset_id, op_type, params, status, decided_by, decided_at) "
+        "VALUES (?, ?, ?, ?, ?, datetime('now'))",
+        (dataset_id, op_type, params_json, status, user_id),
+    )
+
+
+def list_cleaning_decisions(conn: sqlite3.Connection, company_id: int, dataset_id: int) -> list[sqlite3.Row]:
+    return conn.execute(
+        "SELECT c.* FROM cleaning_operations c JOIN datasets d ON d.id = c.dataset_id "
+        "WHERE c.dataset_id = ? AND d.company_id = ? ORDER BY c.id DESC",
+        (dataset_id, company_id),
+    ).fetchall()
+
+
+def list_audit_log(conn: sqlite3.Connection, company_id: int, limit: int = 200) -> list[sqlite3.Row]:
+    return conn.execute(
+        "SELECT a.*, u.email FROM audit_log a LEFT JOIN users u ON u.id = a.user_id "
+        "WHERE a.company_id = ? ORDER BY a.id DESC LIMIT ?",
+        (company_id, limit),
+    ).fetchall()

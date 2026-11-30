@@ -3,7 +3,7 @@
 An AI-powered business data analytics workspace: upload company datasets, check data quality,
 explore KPIs and charts, and ask an AI Data Analyst (Claude + tool calling) questions in plain language.
 
-Built step by step in 10 phases. Current state: **Phase 3** (environment + database).
+Built step by step in 10 phases. Current state: **Phase 4** (upload, data quality, cleaning with approval).
 
 ## Setup
 
@@ -44,3 +44,12 @@ streamlit run app.py
 | `db/` | SQLite schema, connection, queries (always filtered by `company_id`) |
 | `config/` | Settings and environment variables |
 | `storage/` | Runtime data, git-ignored |
+
+## Try it with sample data
+
+```bash
+python sample_data/generate_samples.py   # regenerates the two sample files
+```
+
+Create a company workspace on the sign-in page, then upload `sample_data/company_a_sales.csv`
+(English columns, deliberate data problems) or `sample_data/company_b_sales.xlsx` (Vietnamese columns, clean).
