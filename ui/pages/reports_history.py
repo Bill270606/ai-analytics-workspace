@@ -12,7 +12,7 @@ import streamlit as st
 from db import repositories as repo
 from db.connection import get_connection
 from ui.state import company_id
-from ui.theme import card, chat_bubble, page_header
+from ui.theme import card, chat_bubble, page_header, user_bubble
 
 page_header("Reports & History",
             "Saved reports, past conversations and every approval decision.",
@@ -59,6 +59,9 @@ with tab_chats:
         with get_connection() as conn:
             messages = repo.list_chat_messages(conn, company_id(), session_id)
         for m in messages:
+            if m["role"] == "user":
+                user_bubble(m["content"], str(m["created_at"])[:16])
+                continue
             with chat_bubble(m["role"], f"hist_{m['id']}"):
                 st.markdown(m["content"])
                 meta = json.loads(m["tool_calls"]) if m["tool_calls"] else None

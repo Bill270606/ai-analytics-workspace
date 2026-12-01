@@ -247,3 +247,23 @@ def test_login_page_shows_when_signed_out(workspace):
     app.run()
     assert not app.exception
     assert any("Sign in" in t.label for t in app.tabs)
+
+
+def test_ai_page_follow_up_chips_and_chart_card(workspace):
+    """An answer with a chart shows a chart card and follow-up chips that ask the next question."""
+    a = onboard("company_a_sales.csv", "Company A", "a@demo.test")
+    app = AppTest.from_file(str(ROOT / "ui" / "pages" / "ai_analyst.py"), default_timeout=60)
+    app.session_state["user"] = {"id": a["user_id"], "company_id": a["company_id"],
+                                 "company_name": "Company A", "email": "a@demo.test", "role": "admin"}
+    app.session_state["active_dataset_id"] = a["dataset_id"]
+    app.run()
+    app.chat_input[0].set_value("Which region performs best?").run()
+    assert not app.exception
+    assert any(t.label == "Table" for t in app.toggle)          # chart card controls
+    chips = [b for b in app.button if b.label == "Break down revenue by product"]
+    assert chips and not any(b.label == "Compare revenue by region" for b in app.button)  # already answered
+    chips[0].click().run()
+    assert not app.exception
+    with get_connection() as conn:
+        sessions = repo.list_chat_sessions(conn, a["company_id"])
+    assert sessions[0]["messages"] == 4

@@ -99,6 +99,39 @@ CSS = """
 [class*="st-key-umsg"] [data-testid="stChatMessageAvatarCustom"] [data-testid="stIconMaterial"] {
     color: %(brand)s !important;}
 [data-testid="stChatInput"] {border-radius: 14px; box-shadow: 0 4px 16px rgba(16, 24, 40, .08);}
+[data-testid="stChatInputSubmitButton"] {background: %(brand)s !important; color: #ffffff !important;
+                                         border-radius: 10px !important;}
+[data-testid="stChatInputSubmitButton"]:disabled {background: #c9d3e3 !important;}
+
+/* ---------- AI assistant chat ---------- */
+.aw-status {display: inline-flex; align-items: center; gap: .45rem; color: %(muted)s; font-size: .9rem;}
+.aw-badge {display: inline-flex; align-items: center; gap: .3rem; border-radius: 999px; padding: .15rem .6rem;
+           font-size: .78rem; font-weight: 600; background: #eaf2fd; color: %(brand)s;}
+.aw-badge-demo {background: #fff4e0; color: #8a5300;}
+.aw-urow {display: flex; justify-content: flex-end; align-items: flex-start; gap: .6rem; margin: .4rem 0 1rem;}
+.aw-ucol {max-width: 72%%; display: flex; flex-direction: column; align-items: flex-end;}
+.aw-ububble {background: #eaf0fd; border: 1px solid #d6e2fa; color: %(ink)s; padding: .7rem 1rem;
+             border-radius: 16px 16px 4px 16px; line-height: 1.5; overflow-wrap: anywhere;}
+.aw-time {font-size: .75rem; color: %(muted)s; margin-top: .3rem;}
+.aw-uavatar {width: 2.1rem; height: 2.1rem; border-radius: 50%%; flex: none; display: grid; place-items: center;
+             background: #dbe7f8; color: %(brand)s;}
+.aw-uavatar .material-symbols-rounded {font-family: 'Material Symbols Rounded'; font-size: 1.2rem; font-style: normal;}
+.aw-hero {text-align: center; margin: 2.2rem auto 1.2rem; max-width: 560px;}
+.aw-hero-icon {width: 3.4rem; height: 3.4rem; margin: 0 auto .8rem; border-radius: 50%%; display: grid;
+               place-items: center; color: #ffffff; background: linear-gradient(135deg, #338ced, #6a4ce2);}
+.aw-hero-icon .material-symbols-rounded {font-family: 'Material Symbols Rounded'; font-size: 1.8rem; font-style: normal;}
+.aw-hero h3 {margin: 0 0 .3rem; padding: 0 !important; color: %(ink)s;}
+.aw-hero p {color: %(muted)s; margin: 0;}
+[class*="st-key-chartcard"] {background: #ffffff; border: 1px solid %(border)s !important; border-radius: 14px !important;
+                             box-shadow: 0 1px 2px rgba(16, 24, 40, .04);}
+.aw-chart-title {font-weight: 600; color: %(ink)s; font-size: .95rem;}
+.aw-chart-value {font-size: 1.6rem; font-weight: 700; color: %(ink)s; letter-spacing: -.02em;
+                 font-variant-numeric: tabular-nums; line-height: 1.2; margin-top: .15rem;}
+.aw-chart-note {font-size: .82rem; color: %(muted)s;}
+[class*="st-key-chips"] .stButton > button {border-radius: 999px; font-weight: 500; font-size: .85rem;
+                                            background: #ffffff; border: 1px solid #cfdcf0; color: %(brand)s;
+                                            box-shadow: none; padding: .25rem .85rem; min-height: 2rem;}
+[class*="st-key-chips"] .stButton > button:hover {background: #eaf2fd; border-color: %(brand)s;}
 </style>
 """ % {"brand": BRAND, "ink": INK, "muted": INK_MUTED, "border": BORDER}
 
@@ -171,7 +204,7 @@ def sidebar_user(name: str, email: str, company: str) -> None:
     )
 
 
-AVATARS = {"user": ":material/person:", "assistant": ":material/auto_awesome:"}
+AVATARS = {"user": ":material/person:", "assistant": ":material/smart_toy:"}
 
 
 def chat_bubble(role: str, key: str):
@@ -182,3 +215,16 @@ def chat_bubble(role: str, key: str):
     """
     prefix = "umsg" if role == "user" else "amsg"
     return st.container(key=f"{prefix}_{key}").chat_message(role, avatar=AVATARS.get(role))
+
+
+def user_bubble(text: str, time: str = "") -> None:
+    """The user's message: right-aligned bubble with the time and an avatar on the right.
+
+    The text is HTML-escaped, so anything the user types is shown as plain text.
+    """
+    time_html = f'<div class="aw-time">{html.escape(time)}</div>' if time else ""
+    st.markdown(
+        f'<div class="aw-urow"><div class="aw-ucol"><div class="aw-ububble">{html.escape(text).replace(chr(10), "<br>")}</div>'
+        f'{time_html}</div><div class="aw-uavatar"><span class="material-symbols-rounded">person</span></div></div>',
+        unsafe_allow_html=True,
+    )
