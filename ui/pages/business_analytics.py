@@ -3,6 +3,7 @@
 import streamlit as st
 
 from core.analytics import MissingColumnsError
+from core.analytics.compare import complete_periods
 from core.analytics.customers import top_customers
 from core.analytics.products import top_products
 from core.analytics.profit import profit_by
@@ -49,14 +50,20 @@ with tab_rev:
     def revenue_tab():
         freq = st.segmented_control("Granularity", ["Week", "Month", "Quarter"], default="Month",
                                     key="rev_freq")
-        series = revenue_over_time(df, {"Week": "W", "Month": "M", "Quarter": "Q"}[freq or "Month"])
-        st.plotly_chart(charts.line_over_time(series, "period", "revenue"), width="stretch")
+        code = {"Week": "W", "Month": "M", "Quarter": "Q"}[freq or "Month"]
+        # A half-covered first or last period would look like a fake dip, so it is left out.
+        series, trimmed = complete_periods(revenue_over_time(df, code), df, code)
+        date_format = {"W": "Week of %d %b %Y", "M": "%b %Y", "Q": "Q%q %Y"}[code]
+        st.plotly_chart(charts.line_over_time(series, "period", "revenue", date_format=date_format),
+                        width="stretch", config=charts.CONFIG)
+        if trimmed:
+            st.caption("Periods the data only partly covers are left out of this line.")
         dim = st.selectbox("Break down by", list(DIMENSION_LABELS), format_func=DIMENSION_LABELS.get,
                            key="rev_dim")
         table = revenue_by(df, dim)
         left, right = st.columns([3, 2])
         left.plotly_chart(charts.horizontal_bar(table.head(15), dim, "revenue", "Revenue"),
-                          width="stretch")
+                          width="stretch", config=charts.CONFIG)
         right.dataframe(table, hide_index=True, width="stretch",
                         column_config=COLUMNS)
     show(revenue_tab)
@@ -68,7 +75,8 @@ with tab_profit:
         table = profit_by(df, dim)
         left, right = st.columns([3, 2])
         left.plotly_chart(charts.horizontal_bar(table.head(15), dim, "margin_pct", "Profit margin",
-                                                value_format=".1f", suffix="%"), width="stretch")
+                                                value_format=".1f", suffix="%"),
+                          width="stretch", config=charts.CONFIG)
         right.dataframe(table, hide_index=True, width="stretch",
                         column_config=COLUMNS)
     show(profit_tab)
@@ -81,7 +89,7 @@ with tab_cust:
         st.caption(f"The top {len(table)} customers bring {top:.1f}% of revenue in the selected period.")
         left, right = st.columns([3, 2])
         left.plotly_chart(charts.horizontal_bar(table, "customer_id", "revenue", "Revenue"),
-                          width="stretch")
+                          width="stretch", config=charts.CONFIG)
         right.dataframe(table, hide_index=True, width="stretch",
                         column_config=COLUMNS)
     show(customers_tab)
@@ -93,7 +101,7 @@ with tab_prod:
         table = top_products(df, 15, by=by or "revenue")
         left, right = st.columns([3, 2])
         left.plotly_chart(charts.horizontal_bar(table, "product", by or "revenue", (by or "revenue").title()),
-                          width="stretch")
+                          width="stretch", config=charts.CONFIG)
         right.dataframe(table, hide_index=True, width="stretch",
                         column_config=COLUMNS)
     show(products_tab)

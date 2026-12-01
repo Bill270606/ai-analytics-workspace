@@ -16,7 +16,7 @@ from db.connection import get_connection
 
 HERO = """
 <div class="aw-hero">
-  <div class="aw-hero-brand"><img src="app/static/logo_icon.svg" alt="" width="36"> AI Analytics Workspace</div>
+  <div class="aw-hero-brand"><span class="aw-hero-mark"><span class="material-symbols-rounded">bar_chart</span></span> AI Analytics Workspace</div>
   <h1>Turn your sales data into decisions.</h1>
   <p>Upload a spreadsheet, clean it with one click, and ask an AI analyst questions
      in plain English or Vietnamese. Every number it gives you is checked against your data.</p>
@@ -36,25 +36,31 @@ LOGIN_CSS = """
 <style>
 [data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"] {display: none;}
 .block-container {max-width: 1180px; padding-top: 4rem;}
-.aw-hero {background: radial-gradient(120% 120% at 0% 0%, #1f4f99 0%, #0f1b2d 55%, #0b1424 100%);
-          color: #dbe3ef; border-radius: 22px; padding: 2.4rem 2.4rem 2rem; min-height: 560px;
-          box-shadow: 0 20px 50px rgba(15, 27, 45, .25);}
+.aw-hero {background-color: #0f172a; color: #cbd5e1; border-radius: 16px; padding: 2.4rem 2.4rem 2rem;
+          min-height: 560px; text-align: left;
+          background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+                            linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+          background-size: 28px 28px;}
+.aw-hero-mark {width: 2rem; height: 2rem; border-radius: 8px; background: #ffffff; color: #0f172a;
+               display: inline-grid; place-items: center;}
+.aw-hero-mark .material-symbols-rounded {font-size: 1.2rem; background: none !important; color: #0f172a !important;
+                                         padding: 0 !important;}
 .aw-hero-brand {display: flex; align-items: center; gap: .6rem; font-weight: 700; color: #fff;
                 font-size: 1rem; margin-bottom: 2.2rem;}
-.aw-hero h1 {color: #ffffff; font-size: 2.3rem; line-height: 1.15; letter-spacing: -.02em;
-             font-weight: 700; margin: 0 0 .9rem; padding: 0;}
+.aw-hero h1 {color: #ffffff; font-size: 2.2rem; line-height: 1.12; letter-spacing: -.035em;
+             font-weight: 650; margin: 0 0 .9rem; padding: 0;}
 .aw-hero p {color: #b7c4d6; font-size: 1.02rem; line-height: 1.6; margin-bottom: 1.6rem;}
 .aw-hero ul {list-style: none; padding: 0; margin: 0; display: grid; gap: 1.05rem;}
 .aw-hero li {display: flex; gap: .85rem; align-items: flex-start; font-size: .93rem; line-height: 1.45;
              color: #b7c4d6;}
 .aw-hero li b {color: #ffffff; font-weight: 600;}
 .aw-hero li .material-symbols-rounded {font-family: 'Material Symbols Rounded'; font-size: 1.3rem;
-             color: #84b9f3; background: rgba(132, 185, 243, .12); border-radius: 10px; padding: .45rem;
+             color: #e2e8f0; border: 1px solid rgba(255, 255, 255, .12); border-radius: 8px; padding: .4rem;
              line-height: 1; font-style: normal;}
 .aw-hero-foot {margin-top: 2rem; padding-top: 1.1rem; border-top: 1px solid rgba(255, 255, 255, .1);
                font-size: .83rem; color: #93a3b8;}
-.aw-login-title {font-size: 1.6rem; font-weight: 700; color: #1d2433; letter-spacing: -.02em; margin-top: .6rem;}
-.aw-login-sub {color: #5b6474; margin: .25rem 0 1.2rem;}
+.aw-login-title {font-size: 1.6rem; font-weight: 650; color: #0f172a; letter-spacing: -.03em; margin-top: .6rem;}
+.aw-login-sub {color: #64748b; margin: .25rem 0 1.2rem;}
 </style>
 """
 

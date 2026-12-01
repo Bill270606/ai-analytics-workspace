@@ -22,25 +22,28 @@ gatherUsageStats = false
 # computer is in dark mode.
 [theme]
 base = "light"
-primaryColor = "#1b64be"              # brand blue: buttons, links, active tab (white text passes 4.5:1)
-backgroundColor = "#f5f7fb"           # page canvas: very light gray-blue
-secondaryBackgroundColor = "#eef2f8"  # inputs, code, hover
-textColor = "#1d2433"
+primaryColor = "#1b64be"              # brand blue: toggles, links, focus (white text passes 4.5:1)
+backgroundColor = "#f8f9fb"           # page canvas: barely-there gray
+secondaryBackgroundColor = "#f1f4f8"  # code, hover, chips
+textColor = "#0f172a"
 linkColor = "#1b64be"
-borderColor = "#e3e8f0"
+borderColor = "#e6e8ec"
 showWidgetBorder = true
-baseRadius = "10px"
-buttonRadius = "10px"
-font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
-headingFontWeights = [700, 650, 600, 600, 600, 600]
-headingFontSizes = ["2rem", "1.35rem", "1.1rem", "1rem", "0.95rem", "0.9rem"]
-dataframeHeaderBackgroundColor = "#f1f4f9"
-dataframeBorderColor = "#e3e8f0"
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap, Inter, sans-serif"
+codeFont = "Geist Mono:https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap, monospace"
+baseFontSize = 15
+headingFontWeights = [650, 600, 600, 600, 600, 600]
+headingFontSizes = ["1.7rem", "1.2rem", "1.02rem", ".95rem", ".9rem", ".85rem"]
+dataframeHeaderBackgroundColor = "#f8fafc"
+dataframeBorderColor = "#e6e8ec"
 chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
 
+# Light, quiet sidebar (the dark navy one felt heavy next to white cards).
 [theme.sidebar]
-backgroundColor = "#0f1b2d"           # deep navy sidebar, like most analytics products
-secondaryBackgroundColor = "#1a2940"
-textColor = "#dbe3ef"
-primaryColor = "#6aabf1"
-borderColor = "#22344f"
+backgroundColor = "#fbfcfd"
+secondaryBackgroundColor = "#f1f4f8"
+textColor = "#334155"
+primaryColor = "#1b64be"
+borderColor = "#e6e8ec"

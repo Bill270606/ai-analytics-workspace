@@ -202,7 +202,8 @@ def chart_card(spec: dict, n: int, i: int) -> None:
         if table:
             st.dataframe(named, hide_index=True, width="stretch")
         else:
-            st.plotly_chart(charts.chart_from_spec(spec), width="stretch", key=f"{key}_chart_{n}_{i}")
+            st.plotly_chart(charts.chart_from_spec(spec), width="stretch", key=f"{key}_chart_{n}_{i}",
+                            config=charts.CONFIG)
 
 
 def follow_ups(result, n: int) -> None:
@@ -269,7 +270,7 @@ def plan_card() -> None:
 # ---------- conversation ----------
 
 if not chat["messages"]:
-    st.markdown('<div class="aw-hero"><div class="aw-hero-icon"><span class="material-symbols-rounded">'
+    st.markdown('<div class="aw-empty"><div class="aw-empty-icon"><span class="material-symbols-rounded">'
                 'smart_toy</span></div><h3>Ask anything about your data</h3>'
                 '<p>Revenue, profit, customers, products, risks. Every number comes from your dataset '
                 'and links to its evidence.</p></div>', unsafe_allow_html=True)
