@@ -9,23 +9,70 @@ import sqlite3
 import streamlit as st
 
 from config import settings
-from config.settings import APP_NAME
 from core.services import auth_service
 from db import repositories as repo
 from db.connection import get_connection
 
 
+HERO = """
+<div class="aw-hero">
+  <div class="aw-hero-brand"><img src="app/static/logo_icon.svg" alt="" width="36"> AI Analytics Workspace</div>
+  <h1>Turn your sales data into decisions.</h1>
+  <p>Upload a spreadsheet, clean it with one click, and ask an AI analyst questions
+     in plain English or Vietnamese. Every number it gives you is checked against your data.</p>
+  <ul>
+    <li><span class="material-symbols-rounded">dashboard</span><div><b>Live dashboards</b><br>
+        Revenue, profit, customers and products, filtered in seconds.</div></li>
+    <li><span class="material-symbols-rounded">cleaning_services</span><div><b>Data quality you control</b><br>
+        See every problem and approve each fix. Your original file never changes.</div></li>
+    <li><span class="material-symbols-rounded">verified</span><div><b>An AI analyst with evidence</b><br>
+        Answers cite the exact analysis behind them, and you approve reports before they are saved.</div></li>
+  </ul>
+  <div class="aw-hero-foot">Each company's data is kept separate and private.</div>
+</div>
+"""
+
+LOGIN_CSS = """
+<style>
+[data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"] {display: none;}
+.block-container {max-width: 1180px; padding-top: 4rem;}
+.aw-hero {background: radial-gradient(120% 120% at 0% 0%, #1f4f99 0%, #0f1b2d 55%, #0b1424 100%);
+          color: #dbe3ef; border-radius: 22px; padding: 2.4rem 2.4rem 2rem; min-height: 560px;
+          box-shadow: 0 20px 50px rgba(15, 27, 45, .25);}
+.aw-hero-brand {display: flex; align-items: center; gap: .6rem; font-weight: 700; color: #fff;
+                font-size: 1rem; margin-bottom: 2.2rem;}
+.aw-hero h1 {color: #ffffff; font-size: 2.3rem; line-height: 1.15; letter-spacing: -.02em;
+             font-weight: 700; margin: 0 0 .9rem; padding: 0;}
+.aw-hero p {color: #b7c4d6; font-size: 1.02rem; line-height: 1.6; margin-bottom: 1.6rem;}
+.aw-hero ul {list-style: none; padding: 0; margin: 0; display: grid; gap: 1.05rem;}
+.aw-hero li {display: flex; gap: .85rem; align-items: flex-start; font-size: .93rem; line-height: 1.45;
+             color: #b7c4d6;}
+.aw-hero li b {color: #ffffff; font-weight: 600;}
+.aw-hero li .material-symbols-rounded {font-family: 'Material Symbols Rounded'; font-size: 1.3rem;
+             color: #84b9f3; background: rgba(132, 185, 243, .12); border-radius: 10px; padding: .45rem;
+             line-height: 1; font-style: normal;}
+.aw-hero-foot {margin-top: 2rem; padding-top: 1.1rem; border-top: 1px solid rgba(255, 255, 255, .1);
+               font-size: .83rem; color: #93a3b8;}
+.aw-login-title {font-size: 1.6rem; font-weight: 700; color: #1d2433; letter-spacing: -.02em; margin-top: .6rem;}
+.aw-login-sub {color: #5b6474; margin: .25rem 0 1.2rem;}
+</style>
+"""
+
+
 def login_page() -> None:
-    """Shown instead of the app when nobody is logged in."""
-    _, center, _ = st.columns([1, 1.2, 1])
+    """Shown instead of the app when nobody is logged in: product panel + sign-in card."""
+    st.markdown(LOGIN_CSS, unsafe_allow_html=True)
+    hero, _, center = st.columns([1.15, 0.08, 1], vertical_alignment="center")
+    hero.markdown(HERO, unsafe_allow_html=True)
     with center:
-        st.title(APP_NAME)
-        st.caption("Business analytics with an AI data analyst.")
+        st.markdown('<div class="aw-login-title">Welcome back</div>'
+                    '<div class="aw-login-sub">Sign in to your company workspace, or create a new one.</div>',
+                    unsafe_allow_html=True)
         sign_in, sign_up = st.tabs(["Sign in", "Create company workspace"])
 
         with sign_in, st.form("sign_in"):
-            email = st.text_input("Email")
-            password = st.text_input("Password", type="password")
+            email = st.text_input("Email", placeholder="you@company.com")
+            password = st.text_input("Password", type="password", placeholder="Your password")
             if st.form_submit_button("Sign in", type="primary", width="stretch"):
                 wait = auth_service.seconds_locked(email)
                 if wait:
@@ -47,8 +94,8 @@ def login_page() -> None:
                          icon=":material/info:")
 
         with sign_up, st.form("sign_up"):
-            company = st.text_input("Company name")
-            email = st.text_input("Admin email")
+            company = st.text_input("Company name", placeholder="e.g. Saigon Retail Co")
+            email = st.text_input("Admin email", placeholder="you@company.com")
             password = st.text_input("Password (at least 8 characters)", type="password")
             if st.form_submit_button("Create workspace", width="stretch"):
                 if not company.strip() or "@" not in email or len(password) < 8:

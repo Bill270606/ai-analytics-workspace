@@ -9,15 +9,17 @@ from core.services import dataset_service as svc
 from db import repositories as repo
 from db.connection import get_connection
 from ui.state import active_dataset_id, company_id, current_user, set_active_dataset
-from ui.theme import page_header
+from ui.theme import card, kpi_card, page_header
 
 NOT_MAPPED = "— not mapped —"
 
-page_header("Data Management", "Upload CSV/Excel files and manage dataset versions.")
+page_header("Data Management",
+            "Upload CSV or Excel files, map their columns and manage versions.",
+            eyebrow="Data")
 cid, user_id = company_id(), current_user()["id"]
 
 # ---------- Upload ----------
-with st.container(border=True):
+with card("upload"):
     st.subheader("Upload a dataset")
     uploaded = st.file_uploader("CSV or Excel (.xlsx)", type=["csv", "xlsx"])
     if uploaded is not None and st.button("Upload", type="primary", icon=":material/upload:"):
@@ -51,9 +53,10 @@ with get_connection() as conn:
     saved_mapping = svc.get_mapping(conn, cid, chosen)
 
 col_a, col_b, col_c = st.columns(3)
-col_a.metric("Rows", f"{len(df):,}")
-col_b.metric("Columns", len(df.columns))
-col_c.metric("Current version", f"v{versions[-1]['version']}")
+kpi_card(col_a, "Rows", f"{len(df):,}", "table_rows")
+kpi_card(col_b, "Columns", f"{len(df.columns)}", "view_column")
+kpi_card(col_c, "Current version", f"v{versions[-1]['version']}", "history",
+         note="original file kept unchanged")
 
 tab_preview, tab_mapping, tab_versions = st.tabs(["Preview", "Column mapping", "Versions"])
 

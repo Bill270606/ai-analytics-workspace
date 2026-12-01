@@ -12,9 +12,11 @@ import streamlit as st
 from db import repositories as repo
 from db.connection import get_connection
 from ui.state import company_id
-from ui.theme import page_header
+from ui.theme import card, chat_bubble, page_header
 
-page_header("Reports & History", "Saved reports, chat history and the approval log.")
+page_header("Reports & History",
+            "Saved reports, past conversations and every approval decision.",
+            eyebrow="AI")
 
 with get_connection() as conn:
     reports = repo.list_reports(conn, company_id())
@@ -35,7 +37,7 @@ with tab_reports:
         report_id = st.selectbox("Report", list(labels), format_func=labels.get)
         with get_connection() as conn:
             report = repo.get_report(conn, company_id(), report_id)
-        with st.container(border=True):
+        with card(f"report_{report_id}"):
             st.markdown(report["content"])
         evidence = json.loads(report["evidence_json"] or "{}")
         with st.expander(f"Evidence behind this report ({len(evidence)} tool results)",
@@ -57,7 +59,7 @@ with tab_chats:
         with get_connection() as conn:
             messages = repo.list_chat_messages(conn, company_id(), session_id)
         for m in messages:
-            with st.chat_message(m["role"]):
+            with chat_bubble(m["role"], f"hist_{m['id']}"):
                 st.markdown(m["content"])
                 meta = json.loads(m["tool_calls"]) if m["tool_calls"] else None
                 if meta:

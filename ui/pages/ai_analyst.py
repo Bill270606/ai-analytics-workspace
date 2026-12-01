@@ -21,7 +21,7 @@ from core.visualization import charts
 from db.connection import get_connection
 from ui.components.dashboard import load_standard_data
 from ui.state import company_id, current_user
-from ui.theme import page_header
+from ui.theme import card, chat_bubble, page_header
 
 EXAMPLES = [
     "Why did revenue decrease last month?",
@@ -46,7 +46,9 @@ STEP_LABELS = {
     "generate_business_report": "Assemble a business report draft",
 }
 
-page_header("AI Data Analyst", "Ask business questions about your active dataset in natural language.")
+page_header("AI Data Analyst",
+            "Ask questions about your data in plain language. Every answer shows its evidence.",
+            eyebrow="AI")
 data = load_standard_data()
 dataset_id = st.session_state["active_dataset_id"]
 user = current_user()
@@ -155,7 +157,7 @@ def show_details(result, n: int) -> None:
 def plan_card() -> None:
     """Show the waiting steps with Approve / Reject buttons."""
     pending = chat["pending"]
-    with st.container(border=True):
+    with card("plan"):
         if pending.kind == "report":
             st.markdown("**:material/approval: Approval needed: the analyst wants to create a business report.**")
         else:
@@ -184,7 +186,7 @@ def plan_card() -> None:
 # ---------- conversation ----------
 
 if not chat["messages"]:
-    st.markdown("**Try one of these questions:**")
+    st.markdown("#### Try one of these questions")
     cols = st.columns(3)
     for i, example in enumerate(EXAMPLES):
         if cols[i % 3].button(example, key=f"example_{i}", width="stretch"):
@@ -192,7 +194,7 @@ if not chat["messages"]:
             st.rerun()
 
 for n, message in enumerate(chat["messages"]):
-    with st.chat_message(message["role"]):
+    with chat_bubble(message["role"], f"{key}_{n}"):
         st.markdown(message["content"])
         if message.get("result") is not None:
             show_details(message["result"], n)
@@ -210,9 +212,9 @@ if question and chat["pending"] is None:
             chat["session_id"] = chat_service.start_session(conn, company_id(), user["id"], dataset_id, question)
         chat_service.save_question(conn, company_id(), chat["session_id"], question)
     chat["messages"].append({"role": "user", "content": question})
-    with st.chat_message("user"):
+    with chat_bubble("user", f"{key}_new_q"):
         st.markdown(question)
-    with st.chat_message("assistant"):
+    with chat_bubble("assistant", f"{key}_new_a"):
         try:
             with st.spinner("Planning..." if review_plan else "Analyzing your data..."):
                 handle(ask(question, chat["history"], chat["ctx"], review_plan=review_plan))

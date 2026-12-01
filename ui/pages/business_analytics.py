@@ -10,9 +10,11 @@ from core.analytics.revenue import revenue_by
 from core.analytics.trends import monthly_totals, revenue_over_time
 from core.visualization import charts
 from ui.components.dashboard import filter_bar, load_standard_data
-from ui.theme import page_header
+from ui.theme import card, page_header
 
-page_header("Business Analytics", "Revenue, profit, customer and product analysis with filters.")
+page_header("Business Analytics",
+            "Break revenue, profit, customers and products down in detail.",
+            eyebrow="Dashboard")
 df = filter_bar(load_standard_data(), key="analytics")
 
 DIMENSION_LABELS = {"region": "Region", "category": "Category", "product": "Product"}
@@ -34,7 +36,8 @@ COLUMNS = {
 def show(builder) -> None:
     """Run a block; turn a missing-column error into a hint."""
     try:
-        builder()
+        with card(builder.__name__):
+            builder()
     except MissingColumnsError as exc:
         st.info(str(exc))
 
