@@ -83,3 +83,42 @@ def test_complete_periods_drops_partial_edges(sales):
     assert changed and len(trimmed) == len(weekly) - 2
     monthly, changed = complete_periods(kpi_series(sales, "M"), sales, "M")
     assert not changed and len(monthly) == 2   # Jan starts on the 5th but trimming would leave 1 point
+
+
+def test_rfm_segments_follow_the_rules():
+    from core.analytics.rfm import segment
+    assert segment(5, 5, 5) == "Champions"
+    assert segment(1, 4, 5) == "At risk"
+    assert segment(2, 1, 1) == "Hibernating"
+    assert segment(3, 4, 2) == "Loyal"
+    assert segment(5, 1, 1) == "New"
+    assert segment(3, 3, 3) == "Potential"
+
+
+def test_rfm_table_hand_calculation(sales):
+    from core.analytics.rfm import rfm_table, segment_summary
+    rfm = rfm_table(sales).set_index("customer_id")
+    # Data ends 28 Feb. c1: orders o1 (5 Jan) and o3 (10 Feb) -> 2 orders, 600 revenue, 18 days ago.
+    assert rfm.loc["c1", "orders"] == 2 and rfm.loc["c1", "revenue"] == 600
+    assert rfm.loc["c1", "recency_days"] == 18
+    assert rfm.loc["c3", "recency_days"] == 0 and rfm.loc["c3", "r"] == 5   # most recent buyer
+    summary = segment_summary(rfm_table(sales))
+    assert summary["customers"].sum() == 3
+    assert summary["share_pct"].sum() == pytest.approx(100)
+
+
+def test_revenue_grid_sums_match(sales):
+    from core.analytics.rfm import revenue_grid
+    grid = revenue_grid(sales, "region")
+    assert list(grid.columns) == ["South", "North"]              # South 800 > North 200
+    assert grid.loc[pd.Timestamp("2025-01-01"), "South"] == 300
+    assert grid.to_numpy().sum() == 1000
+
+
+def test_3d_charts_build(sales):
+    from core.analytics.rfm import SEGMENTS, revenue_grid, rfm_table
+    from core.visualization import charts
+    fig = charts.customers_3d(rfm_table(sales), SEGMENTS)
+    assert sum(len(t.x) for t in fig.data) == 3                       # one dot per customer
+    surface = charts.revenue_surface(revenue_grid(sales, "region"), "Region")
+    assert surface.data[0].z.shape == (2, 2)                          # 2 regions x 2 months

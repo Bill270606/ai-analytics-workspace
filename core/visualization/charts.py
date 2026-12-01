@@ -104,3 +104,74 @@ def chart_from_spec(spec: dict) -> go.Figure:
         return line_over_time(data.dropna(subset=["x"]), "x", "y", label=label)
     suffix = "%" if spec.get("y_label") == "margin_pct" else ""
     return horizontal_bar(data, "x", "y", label=label, suffix=suffix)
+
+
+# ---------- 3D (Business Analytics > 3D Explorer) ----------
+# Sequential single-hue scale (light -> dark blue) for magnitude.
+BLUES = [[0, "#eaf2fd"], [0.5, "#6fa8ec"], [1, "#12478c"]]
+
+
+def _scene(x_title: str, y_title: str, z_title: str, axes: dict | None = None) -> dict:
+    """Shared 3D scene: quiet panes and grid, axis titles, a slightly raised camera."""
+    axes = axes or {}
+    def axis(title, **extra):
+        return dict(title=dict(text=title, font=dict(color=TEXT_MUTED, size=12)), backgroundcolor="#f8fafc",
+                    gridcolor="#e2e8f0", zerolinecolor="#cbd5e1", showspikes=False,
+                    tickfont=dict(color=TEXT_MUTED, size=11), **extra)
+    return dict(xaxis=axis(x_title, **axes.get("x", {})), yaxis=axis(y_title, **axes.get("y", {})),
+                zaxis=axis(z_title, **axes.get("z", {})), aspectmode="manual", aspectratio=dict(x=1.15, y=1, z=.75),
+                camera=dict(eye=dict(x=1.45, y=1.35, z=.65), center=dict(x=0, y=0, z=-.18)))
+
+
+def customers_3d(rfm: pd.DataFrame, segments: list[str]) -> go.Figure:
+    """One dot per customer: days since last order x orders x revenue, colored by segment.
+
+    Colors follow the fixed segment order (never re-assigned when a segment is missing),
+    and the legend names every color, so identity never depends on color alone.
+    """
+    fig = go.Figure()
+    for i, name in enumerate(segments):
+        part = rfm[rfm["segment"] == name]
+        if part.empty:
+            continue
+        fig.add_scatter3d(
+            x=part["recency_days"], y=part["orders"], z=part["revenue"], mode="markers", name=name,
+            marker=dict(size=5, color=SERIES[i % len(SERIES)], opacity=.9, line=dict(color="white", width=.5)),
+            customdata=part[["customer_id"]],
+            hovertemplate=("<b>%{customdata[0]}</b> · " + name + "<br>Last order %{x} days ago"
+                           "<br>%{y} orders · revenue %{z:,.0f}<extra></extra>"))
+    fig.update_layout(scene=_scene("Days since last order", "Orders", "Revenue", {"z": {"tickformat": "~s"}}))
+    return _layout_3d(fig)
+
+
+def revenue_surface(grid: pd.DataFrame, dimension_label: str) -> go.Figure:
+    """Revenue as a surface over month (x) and dimension value (y). Height and color = revenue."""
+    months = [m.strftime("%b %Y") for m in grid.index]
+    names = [str(c) for c in grid.columns]
+    z = grid.to_numpy().T   # rows = dimension values, columns = months
+    fig = go.Figure(go.Surface(
+        x=list(range(len(months))), y=list(range(len(names))), z=z, colorscale=BLUES,
+        customdata=[[[m, n] for m in months] for n in names],
+        contours=dict(z=dict(show=True, usecolormap=True, project=dict(z=True), width=1)),
+        colorbar=dict(title=dict(text="Revenue", font=dict(color=TEXT_MUTED, size=12)), thickness=10, len=.6, x=.92,
+                      tickformat="~s", outlinewidth=0, tickfont=dict(color=TEXT_MUTED, size=11)),
+        hovertemplate="<b>%{z:,.0f}</b> revenue<br>%{customdata[1]} · %{customdata[0]}<extra></extra>",
+        lighting=dict(ambient=.75, diffuse=.6, specular=.08, roughness=.9)))
+    step = max(1, len(months) // 6)
+    fig.update_layout(scene=_scene(
+        "Month", dimension_label, "Revenue",
+        {"x": {"tickvals": list(range(0, len(months), step)), "ticktext": months[::step]},
+         "y": {"tickvals": list(range(len(names))), "ticktext": names},
+         "z": {"tickformat": "~s"}}))
+    return _layout_3d(fig)
+
+
+def _layout_3d(fig: go.Figure, height: int = 560) -> go.Figure:
+    fig.update_layout(
+        height=height, margin=dict(l=0, r=0, t=10, b=0), paper_bgcolor="rgba(0,0,0,0)",
+        font=dict(family=FONT, size=12, color=TEXT),
+        hoverlabel=dict(bgcolor=TEXT, bordercolor=TEXT, font=dict(family=FONT, color="#f8fafc", size=12)),
+        legend=dict(orientation="h", yanchor="bottom", y=1.0, xanchor="left", x=0, title=None,
+                    font=dict(color=TEXT_MUTED, size=12), itemsizing="constant"),
+    )
+    return fig

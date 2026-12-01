@@ -8,10 +8,11 @@ from core.analytics.customers import top_customers
 from core.analytics.products import top_products
 from core.analytics.profit import profit_by
 from core.analytics.revenue import revenue_by
+from core.analytics.rfm import SEGMENTS, revenue_grid, rfm_table, segment_summary
 from core.analytics.trends import monthly_totals, revenue_over_time
 from core.visualization import charts
 from ui.components.dashboard import filter_bar, load_standard_data
-from ui.theme import card, page_header
+from ui.theme import card, card_title, page_header
 
 page_header("Business Analytics",
             "Break revenue, profit, customers and products down in detail.",
@@ -43,8 +44,8 @@ def show(builder) -> None:
         st.info(str(exc))
 
 
-tab_rev, tab_profit, tab_cust, tab_prod, tab_month = st.tabs(
-    ["Revenue", "Profit", "Customers", "Products", "Monthly table"])
+tab_rev, tab_profit, tab_cust, tab_prod, tab_3d, tab_month = st.tabs(
+    ["Revenue", "Profit", "Customers", "Products", "3D Explorer", "Monthly table"])
 
 with tab_rev:
     def revenue_tab():
@@ -105,6 +106,44 @@ with tab_prod:
         right.dataframe(table, hide_index=True, width="stretch",
                         column_config=COLUMNS)
     show(products_tab)
+
+with tab_3d:
+    st.caption("Drag to rotate, scroll to zoom, double-click to reset. Hover a point for its exact numbers.")
+
+    def customer_map_3d():
+        card_title("Customer map (RFM)",
+                   "Each dot is a customer: days since last order, number of orders, total revenue")
+        rfm = rfm_table(df)
+        left, right = st.columns([3, 2])
+        left.plotly_chart(charts.customers_3d(rfm, SEGMENTS), width="stretch", config=charts.CONFIG)
+        with right:
+            summary = segment_summary(rfm)
+            st.dataframe(summary[["segment", "customers", "share_pct", "avg_orders", "avg_recency_days",
+                                  "meaning"]], hide_index=True, width="stretch",
+                         column_config={**COLUMNS, "segment": "Segment", "customers": "Customers",
+                                        "avg_orders": st.column_config.NumberColumn("Avg orders", format="%.1f"),
+                                        "avg_recency_days": st.column_config.NumberColumn(
+                                            "Avg days since order", format="%.0f"),
+                                        "meaning": st.column_config.TextColumn("What it means", width="large")})
+            st.caption("Scores 1-5 rank customers against each other within the selected period; "
+                       "recency is counted from the last date in the data.")
+            st.download_button("Download customer segments", rfm.to_csv(index=False).encode("utf-8"),
+                               file_name="customer_segments.csv", mime="text/csv",
+                               icon=":material/download:", key="rfm_csv")
+    show(customer_map_3d)
+
+    def revenue_surface_3d():
+        card_title("Revenue surface", "Monthly revenue for each region or category; peaks are strong months. "
+                   "Months the data only partly covers are left out.")
+        dim = st.segmented_control("Across", ["region", "category"], default="region",
+                                   format_func=DIMENSION_LABELS.get, key="surface_dim") or "region"
+        grid = revenue_grid(df, dim)
+        if len(grid) < 2 or grid.shape[1] < 2:
+            st.info("A surface needs at least two months and two values to draw. Pick a longer period.")
+            return
+        st.plotly_chart(charts.revenue_surface(grid, DIMENSION_LABELS[dim]), width="stretch",
+                        config=charts.CONFIG)
+    show(revenue_surface_3d)
 
 with tab_month:
     def monthly_tab():
