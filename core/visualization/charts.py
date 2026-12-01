@@ -15,7 +15,7 @@ SERIES = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a
 TEXT = "#191919"
 TEXT_MUTED = "#666666"
 GRID = "#ececec"
-FONT = "Source Sans Pro, Inter, system-ui, sans-serif"
+FONT = "Inter, Source Sans Pro, system-ui, sans-serif"
 
 
 def _layout(fig: go.Figure, height: int = 340, y_title: str = "", x_title: str = "") -> go.Figure:

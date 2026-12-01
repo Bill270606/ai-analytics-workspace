@@ -7,12 +7,11 @@ only the login page is registered.
 
 import streamlit as st
 
-from config.settings import APP_NAME
 from db.connection import init_db
 from scripts.seed_demo import seed_if_empty
 from ui.auth import login_page, logout
 from ui.state import current_user
-from ui.theme import apply_theme
+from ui.theme import apply_theme, sidebar_user
 
 apply_theme()
 
@@ -42,10 +41,10 @@ pages = {
     ],
 }
 
+st.logo("static/logo.svg", icon_image="static/logo_icon.svg", size="large")
 with st.sidebar:
-    st.markdown(f"### {APP_NAME}")
-    st.caption(f"{user['company_name']} · {user['email']}")
-    if st.button("Sign out", icon=":material/logout:"):
+    sidebar_user(user["email"], user["email"], user["company_name"])
+    if st.button("Sign out", icon=":material/logout:", width="stretch"):
         logout()
 
 st.navigation(pages).run()

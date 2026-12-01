@@ -8,9 +8,11 @@ from core.services import dataset_service as svc
 from db import repositories as repo
 from db.connection import get_connection
 from ui.state import company_id, current_user, require_active_dataset
-from ui.theme import page_header
+from ui.theme import kpi_card, page_header
 
-page_header("Data Quality", "Quality report and cleaning operations waiting for your approval.")
+page_header("Data Quality",
+            "Review problems in your data and approve the fixes you want.",
+            eyebrow="Data")
 cid, user_id = company_id(), current_user()["id"]
 dataset_id = require_active_dataset()
 
@@ -24,11 +26,14 @@ st.caption(f"Dataset #{dataset_id}, version v{version}")
 
 # ---------- Summary ----------
 m1, m2, m3, m4, m5 = st.columns(5)
-m1.metric("Quality score", f"{report['quality_score']}/100")
-m2.metric("Rows", f"{report['rows']:,}")
-m3.metric("Duplicate rows", f"{report['duplicate_rows']:,}")
-m4.metric("Missing cells", f"{report['missing_cells']:,}")
-m5.metric("Invalid values", f"{report['invalid_cells']:,}")
+score = report["quality_score"]
+# A label goes with the color, so the meaning never depends on color alone.
+status = ("Good", "up") if score >= 90 else ("Needs attention", "down") if score < 70 else ("Fair", "")
+kpi_card(m1, "Quality score", f"{score}/100", "health_and_safety", note=status[0], trend=status[1])
+kpi_card(m2, "Rows", f"{report['rows']:,}", "table_rows")
+kpi_card(m3, "Duplicate rows", f"{report['duplicate_rows']:,}", "content_copy")
+kpi_card(m4, "Missing cells", f"{report['missing_cells']:,}", "check_box_outline_blank")
+kpi_card(m5, "Invalid values", f"{report['invalid_cells']:,}", "error")
 
 for issue in report.get("business_issues", []):
     st.warning(issue["message"], icon=":material/warning:")

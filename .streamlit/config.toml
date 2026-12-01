@@ -5,6 +5,8 @@ headless = true
 # Same limit as MAX_UPLOAD_MB in config/settings.py (the app checks it again itself).
 maxUploadSize = 50
 enableXsrfProtection = true
+# Serve files in static/ (logo) at app/static/...
+enableStaticServing = true
 
 [client]
 # Show only the error type to users, never Python tracebacks (they can reveal internals).
@@ -13,3 +15,32 @@ toolbarMode = "minimal"
 
 [browser]
 gatherUsageStats = false
+
+# ---------- Look and feel ----------
+# One light theme for the whole product. Charts use the matching light palette
+# (core/visualization/charts.py), so they stay readable even when the visitor's
+# computer is in dark mode.
+[theme]
+base = "light"
+primaryColor = "#1b64be"              # brand blue: buttons, links, active tab (white text passes 4.5:1)
+backgroundColor = "#f5f7fb"           # page canvas: very light gray-blue
+secondaryBackgroundColor = "#eef2f8"  # inputs, code, hover
+textColor = "#1d2433"
+linkColor = "#1b64be"
+borderColor = "#e3e8f0"
+showWidgetBorder = true
+baseRadius = "10px"
+buttonRadius = "10px"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+headingFontSizes = ["2rem", "1.35rem", "1.1rem", "1rem", "0.95rem", "0.9rem"]
+dataframeHeaderBackgroundColor = "#f1f4f9"
+dataframeBorderColor = "#e3e8f0"
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+
+[theme.sidebar]
+backgroundColor = "#0f1b2d"           # deep navy sidebar, like most analytics products
+secondaryBackgroundColor = "#1a2940"
+textColor = "#dbe3ef"
+primaryColor = "#6aabf1"
+borderColor = "#22344f"
