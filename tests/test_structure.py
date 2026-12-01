@@ -7,11 +7,11 @@ from config import settings
 
 PACKAGES = [
     "config.settings", "core.services", "core.data", "core.analytics",
-    "core.visualization", "agent", "agent.tools", "db", "ui",
+    "core.visualization", "core.research", "agent", "agent.tools", "db", "ui",
 ]
 PAGES = [
     "overview", "data_management", "data_quality",
-    "business_analytics", "ai_analyst", "reports_history",
+    "business_analytics", "ai_analyst", "reports_history", "company_research",
 ]
 
 

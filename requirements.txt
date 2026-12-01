@@ -8,4 +8,5 @@ openpyxl==3.1.5         # lets pandas read .xlsx files
 anthropic==2.14.0       # official Claude API client
 python-dotenv==1.2.4    # loads .env into environment variables
 bcrypt==5.0.0           # password hashing for login
+yfinance==1.8.0         # free public market data for Company Research (no key)
 pytest==9.2.0           # tests
