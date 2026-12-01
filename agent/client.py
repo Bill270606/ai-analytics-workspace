@@ -24,15 +24,19 @@ def create_client() -> anthropic.Anthropic:
     return anthropic.Anthropic(api_key=settings.get_anthropic_api_key(), timeout=90.0, max_retries=3)
 
 
-def create_message(client, *, system: str, messages: list, tools: list[dict]):
-    """One Messages API call with our defaults. Returns the SDK response object."""
+def create_message(client, *, system: str, messages: list, tools: list[dict] | None = None):
+    """One Messages API call with our defaults. Returns the SDK response object.
+
+    tools may be empty (a plain question/answer call, e.g. Company Research analysis).
+    """
+    extra = {"tools": tools} if tools else {}
     try:
         return client.beta.messages.create(
             model=settings.CHAT_MODEL,
             max_tokens=16000,
             system=system,
             messages=messages,
-            tools=tools,
+            **extra,
             output_config={"effort": settings.CHAT_EFFORT},
             betas=[FALLBACK_BETA],
             fallbacks="default",

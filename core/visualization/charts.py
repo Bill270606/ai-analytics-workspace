@@ -35,25 +35,29 @@ def _layout(fig: go.Figure, height: int = 320, y_title: str = "", x_title: str =
                      linecolor=AXIS, ticks="", tickfont=dict(color=TEXT_MUTED))
     fig.update_yaxes(title=dict(text=y_title, font=dict(color=TEXT_MUTED, size=12)), gridcolor=GRID,
                      griddash="dot", zeroline=True, zerolinecolor=AXIS, linecolor=AXIS, ticks="",
-                     tickfont=dict(color=TEXT_MUTED), tickformat="~s")
+                     tickfont=dict(color=TEXT_MUTED), exponentformat="B")
     return fig
 
 
 def line_over_time(data: pd.DataFrame, x: str, y: str, label: str = "Revenue",
-                   date_format: str = "%b %Y") -> go.Figure:
+                   date_format: str = "%b %Y", fill: bool = True) -> go.Figure:
     """A single 2px line with a soft fill; markers appear on hover with a vertical crosshair."""
     fig = go.Figure(go.Scatter(
         x=data[x], y=data[y], mode="lines", name=label,
         line=dict(color=SERIES[0], width=2),
-        fill="tozeroy",
-        fillgradient=dict(type="vertical", colorscale=[[0, "rgba(37,125,224,0)"], [1, "rgba(37,125,224,0.16)"]]),
+        fill="tozeroy" if fill else None,
+        fillgradient=dict(type="vertical", colorscale=[[0, "rgba(37,125,224,0)"], [1, "rgba(37,125,224,0.16)"]])
+        if fill else None,
         hovertemplate=f"<b>%{{y:,.0f}}</b>  {label}<br>%{{x|{date_format}}}<extra></extra>",
     ))
     fig.update_layout(hovermode="x", showlegend=False)
     fig.update_traces(hoveron="points")
     fig.update_xaxes(showspikes=True, spikecolor="#94a3b8", spikethickness=1, spikedash="dot",
                      spikemode="across", spikesnap="data")
-    return _layout(fig)
+    fig = _layout(fig)
+    if not fill:   # prices: zoom to the actual range instead of starting at zero
+        fig.update_yaxes(zeroline=False, tickformat=",.2~f")
+    return fig
 
 
 def horizontal_bar(data: pd.DataFrame, category: str, value: str, label: str,
@@ -69,7 +73,7 @@ def horizontal_bar(data: pd.DataFrame, category: str, value: str, label: str,
     ))
     fig.update_layout(showlegend=False, bargap=0.38)
     fig = _layout(fig, height=height or max(240, 30 * len(data) + 50))
-    fig.update_xaxes(showgrid=True, gridcolor=GRID, griddash="dot", tickformat="~s", showline=False)
+    fig.update_xaxes(showgrid=True, gridcolor=GRID, griddash="dot", exponentformat="B", showline=False)
     # Leave room on the right so the value labels at the bar ends are not cut off.
     low, high = min(0, data[value].min()), max(0, data[value].max())
     fig.update_xaxes(range=[low * 1.25, high * 1.22 if high else 1])
@@ -140,7 +144,7 @@ def customers_3d(rfm: pd.DataFrame, segments: list[str]) -> go.Figure:
             customdata=part[["customer_id"]],
             hovertemplate=("<b>%{customdata[0]}</b> · " + name + "<br>Last order %{x} days ago"
                            "<br>%{y} orders · revenue %{z:,.0f}<extra></extra>"))
-    fig.update_layout(scene=_scene("Days since last order", "Orders", "Revenue", {"z": {"tickformat": "~s"}}))
+    fig.update_layout(scene=_scene("Days since last order", "Orders", "Revenue", {"z": {"exponentformat": "B"}}))
     return _layout_3d(fig)
 
 
@@ -154,7 +158,7 @@ def revenue_surface(grid: pd.DataFrame, dimension_label: str) -> go.Figure:
         customdata=[[[m, n] for m in months] for n in names],
         contours=dict(z=dict(show=True, usecolormap=True, project=dict(z=True), width=1)),
         colorbar=dict(title=dict(text="Revenue", font=dict(color=TEXT_MUTED, size=12)), thickness=10, len=.6, x=.92,
-                      tickformat="~s", outlinewidth=0, tickfont=dict(color=TEXT_MUTED, size=11)),
+                      exponentformat="B", outlinewidth=0, tickfont=dict(color=TEXT_MUTED, size=11)),
         hovertemplate="<b>%{z:,.0f}</b> revenue<br>%{customdata[1]} · %{customdata[0]}<extra></extra>",
         lighting=dict(ambient=.75, diffuse=.6, specular=.08, roughness=.9)))
     step = max(1, len(months) // 6)
@@ -162,7 +166,7 @@ def revenue_surface(grid: pd.DataFrame, dimension_label: str) -> go.Figure:
         "Month", dimension_label, "Revenue",
         {"x": {"tickvals": list(range(0, len(months), step)), "ticktext": months[::step]},
          "y": {"tickvals": list(range(len(names))), "ticktext": names},
-         "z": {"tickformat": "~s"}}))
+         "z": {"exponentformat": "B"}}))
     return _layout_3d(fig)
 
 
@@ -174,4 +178,38 @@ def _layout_3d(fig: go.Figure, height: int = 560) -> go.Figure:
         legend=dict(orientation="h", yanchor="bottom", y=1.0, xanchor="left", x=0, title=None,
                     font=dict(color=TEXT_MUTED, size=12), itemsizing="constant"),
     )
+    return fig
+
+
+# ---------- Company Research ----------
+
+def bars_by_year(data: pd.DataFrame, x: str, series: dict[str, str], y_title: str = "") -> go.Figure:
+    """Grouped bars per fiscal year for measures sharing ONE unit (e.g. revenue and net income)."""
+    fig = go.Figure()
+    labels = data[x].astype(str)
+    for i, (column, label) in enumerate(series.items()):
+        if column not in data:
+            continue
+        fig.add_bar(x=labels, y=data[column], name=label, marker=dict(color=SERIES[i], cornerradius=3),
+                    hovertemplate=f"<b>%{{y:,.0f}}</b>  {label}<br>FY%{{x}}<extra></extra>")
+    fig.update_layout(barmode="group", bargroupgap=0.12, showlegend=len(fig.data) > 1)
+    fig = _layout(fig, y_title=y_title)
+    fig.update_xaxes(type="category")
+    return fig
+
+
+def lines_by_year(data: pd.DataFrame, x: str, series: dict[str, str], suffix: str = "%") -> go.Figure:
+    """A few ratios over fiscal years on ONE axis (all in %), with direct labels at the line ends."""
+    fig = go.Figure()
+    labels = data[x].astype(str)
+    for i, (column, label) in enumerate(series.items()):
+        if column not in data or data[column].dropna().empty:
+            continue
+        fig.add_scatter(x=labels, y=data[column], name=label, mode="lines+markers",
+                        line=dict(color=SERIES[i], width=2), marker=dict(size=8),
+                        hovertemplate=f"<b>%{{y:.1f}}{suffix}</b>  {label}<br>FY%{{x}}<extra></extra>")
+    fig.update_layout(showlegend=True, hovermode="closest")
+    fig = _layout(fig)
+    fig.update_xaxes(type="category")
+    fig.update_yaxes(tickformat=".0f", ticksuffix=suffix)
     return fig

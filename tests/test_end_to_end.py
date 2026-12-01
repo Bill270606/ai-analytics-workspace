@@ -212,7 +212,8 @@ def test_mapping_with_missing_required_columns_is_refused(workspace):
 
 # ---------- every page opens without an error ----------
 
-PAGES = ["overview", "business_analytics", "data_management", "data_quality", "ai_analyst", "reports_history"]
+PAGES = ["overview", "business_analytics", "data_management", "data_quality", "ai_analyst", "reports_history",
+         "company_research"]
 
 
 @pytest.mark.parametrize("page", PAGES)
@@ -267,3 +268,21 @@ def test_ai_page_follow_up_chips_and_chart_card(workspace):
     with get_connection() as conn:
         sessions = repo.list_chat_sessions(conn, a["company_id"])
     assert sessions[0]["messages"] == 4
+
+
+def test_company_research_sample_company_and_analysis(workspace):
+    """Works offline with the built-in sample: KPIs, charts, and an analysis whose numbers all check out."""
+    a = onboard("company_a_sales.csv", "Company A", "a@demo.test")
+    app = AppTest.from_file(str(ROOT / "ui" / "pages" / "company_research.py"), default_timeout=60)
+    app.session_state["user"] = {"id": a["user_id"], "company_id": a["company_id"],
+                                 "company_name": "Company A", "email": "a@demo.test", "role": "admin"}
+    app.session_state["research_symbol"] = "DEMO"
+    app.run()
+    assert not app.exception
+    assert any("Sample data" in i.value for i in app.info)
+    [b for b in app.button if b.label == "Analyze DEMO"][0].click().run()
+    assert not app.exception
+    assert any("numbers match the evidence" in c.value for c in app.caption)
+    with get_connection() as conn:
+        actions = [r["action"] for r in repo.list_audit_log(conn, a["company_id"])]
+    assert "company_research" in actions

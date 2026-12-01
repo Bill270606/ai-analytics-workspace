@@ -48,7 +48,7 @@ h1, h2, h3, h4 {letter-spacing: -.02em;}
     border-radius: 12px !important;
     box-shadow: 0 1px 2px rgba(15, 23, 42, .03);
 }
-[class*="st-key-card"] {padding: 1.1rem 1.2rem 1rem !important;}
+[class*="st-key-card"], [data-testid="stForm"] {padding: 1.1rem 1.2rem 1rem !important;}
 [data-testid="stExpander"] summary:hover {background: #f8fafc;}
 
 /* ---------- inputs: white fields with a hairline border ---------- */

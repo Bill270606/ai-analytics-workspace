@@ -37,6 +37,7 @@ pages = {
     ],
     "AI": [
         st.Page("ui/pages/ai_analyst.py", title="AI Data Analyst", icon=":material/smart_toy:"),
+        st.Page("ui/pages/company_research.py", title="Company Research", icon=":material/travel_explore:"),
         st.Page("ui/pages/reports_history.py", title="Reports & History", icon=":material/history:"),
     ],
 }
